@@ -29,12 +29,12 @@ window.CONTENT = {
      raw:   main raw materials, for materials made from chemicals or pulp */
   overview: [
     { mat: "polyester", status: "Growing, higher cost",
-      facts: [["World production", "82.5 million t", "Up 6% in a year", "2025"], ["Price, staple fibre in China", "¥8.50 per kg", "Up 2% in a week", "18 Dec 2026"], ["Largest producer", "China, over 65%", "High dependence", "2024"], ["Used in home textiles", "About 18%", "15 million t a year", "2025, read from a chart"], ["Recycled share", "12%", "Flat", "2025, 97% from bottles"]],
+      facts: [["World production", "82.5 million t", "Up 6% in a year", "2025"], ["Price, staple fibre in China", "7,734 yuan per tonne", "Down 15% since October", "29 Dec 2026, futures"], ["Largest producer", "China, over 65%", "High dependence", "2024"], ["Used in home textiles", "About 18%", "15 million t a year", "2025, read from a chart"], ["Recycled share", "12%", "Flat", "2025, 97% from bottles"]],
       chart: { title: "World production, million t", data: [["2023", 71], ["2024", 77.7], ["2025", 82.5]] },
       now: "Polyester is the largest fibre by far, at 59% of all fibre, and it keeps growing. Virgin supply is plentiful, but raw material costs pushed the price to a yearly high in October 2026. Recycled polyester comes almost entirely from bottles. Fibre recycled from old textiles is still scarce, and large purchase deals have proved fragile.",
       raw: "Polyester is made from about 73% PTA and 27% MEG by weight, both mostly from oil. In China, part of the MEG is made from coal.",
       watch: ["Whether the new recycling plant in India starts as planned", "Duty reviews in Indonesia, which change the cost by country of origin", "EU ecodesign rules for textiles: consultation open until 9 March 2027"],
-      src: [["Textile Exchange", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["Fibre2Fashion", "https://www.fibre2fashion.com/industry-article/prime-articles/12028/brent-up-6-19-per-cent-chinas-pta-down-4-12-per-cent-will-polyester-prices-rise"], ["Polyestertime", "https://www.polyestertime.com/polyester-staple-fiber-price-surge/"]] },
+      src: [["Textile Exchange", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["CEIC, Zhengzhou exchange", "https://www.ceicdata.com/en/china/zhengzhou-commodity-exchange-commodity-futures-settlement-price-daily/cn-settlement-price-zce-polyester-staple-fiber-1st-month"], ["Polyestertime", "https://www.polyestertime.com/polyester-staple-fiber-price-surge/"]] },
     { mat: "foam", status: "Ample, weak demand in Europe",
       facts: [["Production, Asia-Pacific", "About 2.7 million t", "Up slightly in a year", "2025, calculated from industry shares"], ["Production, Europe, Middle East, Africa", "2 million t", "Flat", "2025"], ["Production, China", "About 1.5 million t", "Largest in Asia", "2025, calculated from industry shares"], ["Key chemical TDI", "China, about 55%", "High dependence", "Share of world capacity"], ["Recycled share", "No figure", "Unknown", "No global data found"]],
       now: "Flexible polyurethane foam is made close to where it is used, so there is no single world market for it. The chemicals behind it are global, and more than half of the capacity is in China. Demand in Europe is weak, while Asia grows. Recycled polyol from old mattresses is available from a few suppliers.",
@@ -55,11 +55,11 @@ window.CONTENT = {
       watch: ["Whether prices keep easing in early 2027", "Plant closures in Japan, Southeast Asia and Europe", "US duties on rugs, which differ by country"],
       src: [["Trading Economics", "https://tradingeconomics.com/commodity/polypropylene"], ["Rhodium Group", "https://rhg.com/wp-content/uploads/2026/11/Chinas-Chemicals-Capacity-Buildout.pdf"], ["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"]] },
     { mat: "bast", status: "Jute restricted, linen growing, hemp scarce",
-      facts: [["Jute, world production", "2.9 million t (FAO), 3.7 million t (Textile Exchange)", "Down 5% in a year (FAO)", "FAO 2024/25, Textile Exchange 2025"], ["Jute, crop in India", "1.7 million t", "Up 7% in a year", "2025/26, including mesta"], ["Jute, price in India", "Up 49%", "Up within two months", "July to September 2026"], ["Linen, area in Western Europe", "220,000 hectares", "Up 10% in a year", "2026"], ["Linen, price of long fibre", "€5.89 per kg", "Up 8% in three months", "March 2026"], ["Linen, world production", "0.3 million t", "Flat", "2025"], ["Hemp, world production", "0.4 million t", "Small market", "2025, all fibre uses"]],
+      facts: [["Jute, world production", "2.9 million t (FAO), 3.7 million t (Textile Exchange)", "Down 5% in a year (FAO)", "FAO 2024/25, Textile Exchange 2025"], ["Jute, crop in India", "1.7 million t", "Up 7% in a year", "2025/26, including mesta"], ["Raw jute, price in India", "13,200 rupees per 100 kg", "Up 45% in two months, after halving in July", "End of September 2026"], ["Linen, area in Western Europe", "220,000 hectares", "Up 10% in a year", "2026"], ["Linen, price of long fibre", "€5.89 per kg", "Up 8% in three months", "March 2026"], ["Linen, world production", "0.3 million t", "Flat", "2025"], ["Hemp, world production", "0.4 million t", "Small market", "2025, all fibre uses"]],
       chart: { title: "World jute production (FAO), million t", data: [["22/23", 3.3], ["23/24", 3.1], ["24/25", 2.9]] },
       now: "Jute depends on Bangladesh and India, and trade between them is getting harder: Bangladesh controls raw jute exports and India has raised its duties. Linen comes mainly from northern France, Belgium and the Netherlands, where the growing area has reached another record. Hemp is widely grown, but few plants can turn it into yarn.",
       watch: ["Bangladesh's export rules for raw jute", "Yield and quality of the 2026 flax harvest", "New lines that make hemp ready for spinning"],
-      src: [["PACRA jute study", "https://www.pacra.com/view/storage/app/Jute%20sector%20report%202026_1791874313.pdf"], ["Safilin on flax", "https://www.safilin.fr/2026-flax-harvest/?lang=en"], ["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["Government of India on jute", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2307586&reg=48&lang=2"]] },
+      src: [["W. G. Clasen on jute prices", "https://www.wgc.de/media/pages/produkte/jute/3d817bbcdf-1791452919/en_jute-marketreport_09.2026.pdf"], ["PACRA jute study", "https://www.pacra.com/view/storage/app/Jute%20sector%20report%202026_1791874313.pdf"], ["Safilin on flax", "https://www.safilin.fr/2026-flax-harvest/?lang=en"], ["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["Government of India on jute", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2307586&reg=48&lang=2"]] },
     { mat: "down", status: "Balanced, prices down",
       facts: [["World production", "0.70 million t", "Up 6% in a year", "2025"], ["Price, white duck down in China", "About 400 yuan per kg", "Down 19% since June", "December 2026"], ["Largest producer", "China, about 80%", "High dependence", "Estimate"], ["Certified down", "14%", "Up from 4% in 2024", "2025, share of new down"], ["Recycled share", "1%", "Flat", "2025"]],
       chart: { title: "World production, million t", data: [["2020", 0.53], ["2021", 0.57], ["2022", 0.6], ["2023", 0.63], ["2024", 0.66], ["2025", 0.7]] },
@@ -80,10 +80,10 @@ window.CONTENT = {
       watch: ["Coarse wool prices at the New Zealand auctions", "The switch from the RWS certificate to the new Materials Matter Standard during 2027", "Washable wool without a plastic coating, still in research"],
       src: [["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["Australian Wool Innovation", "https://www.wool.com/market-intelligence/weekly-price-reports/20262027/week-23-december-2026/"], ["B2B News", "https://b2bnews.co.nz/news/nz-wool-prices-up-130-percent-as-supply-shrinks-faster-than-demand-grows/"]] },
     { mat: "leather", status: "Ample raw hides",
-      facts: [["Raw cattle hides", "9.5 million t", "Up 1% in a year", "2025"], ["All hides and skins", "14 million t", "Up 1% in a year", "2025"], ["Hides not used for leather", "30–40%", "High", "2025, estimate"], ["Price, US steer hide", "$20 per animal", "Low", "July 2026"], ["Largest source", "China 16%", "Spread over many countries", "2025"], ["Recycled share", "No figure", "Unknown", "No global data found"]],
+      facts: [["Raw cattle hides", "9.5 million t", "Up 1% in a year", "2025"], ["All hides and skins", "14 million t", "Up 1% in a year", "2025"], ["Hides not used for leather", "30–40%", "High", "2025, estimate"], ["Price, US dairy cow hide", "$7 to $7.50 each", "Very low", "December 2026"], ["Largest source", "China 16%", "Spread over many countries", "2025"], ["Recycled share", "No figure", "Unknown", "No global data found"]],
       now: "Hides are a by-product of beef and dairy, so supply does not follow demand for leather. Raw hides are plentiful and cheap, and about a third are never made into leather. The value is added in tanning, where Italy, Brazil and China are large. The EU took leather out of its deforestation law in September 2026, which lowers the paperwork but not the questions about origin.",
       watch: ["Chrome-free tanning, which is moving from research to supply", "EU ecodesign rules for furniture, planned for 2028", "Customer questions on deforestation, even without the EU duty"],
-      src: [["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["Refashion, FAO shares", "https://pro.refashion.fr/en/resource/practical-guide/leather"], ["Wyoming Livestock Roundup", "https://www.wylr.net/2026/07/24/byproduct-value-is-important-to-cattle-prices/"]] }
+      src: [["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["Refashion, FAO shares", "https://pro.refashion.fr/en/resource/practical-guide/leather"], ["USDA hide report", "https://www.ams.usda.gov/mnreports/ams_3641.pdf"]] }
   ],
 
   /* ------------------------------------------------ SOURCING: one row per fibre or material. mat = material group */
@@ -139,7 +139,7 @@ window.CONTENT = {
       concentration: "High", supply: "Restricted", supplyNote: "Bangladesh controls raw jute exports, and India taxes Bangladeshi jute goods.",
       made: "Bangladesh and India together grow about 96% of the world's jute.",
       processed: "Bangladesh exports about 80% of the world's traded jute products. India uses most of its own.",
-      limits: "Raw jute has needed export approval in Bangladesh since September 2025. Indian prices rose about 49% between the end of July and the end of September 2026.",
+      limits: "Raw jute has needed export approval in Bangladesh since September 2025. Indian prices halved in July 2026 and then rose about 45% by the end of September.",
       quality: "Good", qualityNote: "Based on FAO data. India expects a larger 2026/27 crop of 1.6–1.8 million t.",
       src: [["PACRA jute study 2026", "https://www.pacra.com/view/storage/app/Jute%20sector%20report%202026_1791874313.pdf"], ["Jute market report, W. G. Clasen", "https://www.wgc.de/media/pages/produkte/jute/3d817bbcdf-1791452919/en_jute-marketreport_09.2026.pdf"]]
     },
@@ -196,7 +196,7 @@ window.CONTENT = {
       processed: "China is the largest processor of raw wool. India and Türkiye are important for rugs.",
       limits: "Supply is spread over many countries, so the risk is less about one source and more about shrinking flocks.",
       quality: "Good", qualityNote: "Based on wool industry (IWTO) data. FAO figures rank China first instead of Australia. The Türkiye share is calculated from the remainder.",
-      src: [["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["FAO-based ranking", "https://statspanda.com/wool-production-by-country"]]
+      src: [["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["FAO statistics", "https://www.fao.org/faostat/en/#data/QCL"]]
     },
     {
       id: "leather", name: "Leather", uses: ["rug", "sofas"],
@@ -315,7 +315,7 @@ window.CONTENT = {
       what: "The two-year Sambandh project with Sweden's Lixea will spin pulp from wheat straw and sugar cane residue on Birla's pilot lines.",
       why: "Farm residue could reduce the dependence on wood and its deforestation risk.",
       open: "Both fibres have been spun in the lab. Pilot results are still to come.", next: "Monitor",
-      src: [["Sourcing Journal", "https://wwd.com/sourcing-journal/sustainability/birla-cellulose-lixea-wheat-straw-bagasse-lyocell-viscose-1239483554/"]]
+      src: [["Just Style", "https://www.just-style.com/news/birla-cellulose-lixea-crop-waste-pulp-textile-fibres/"]]
     },
     {
       stream: "innovation", kind: "Journal paper", date: "2026-12-02", mats: ["polyester"], uses: ["home", "bedding"],
@@ -399,7 +399,7 @@ window.CONTENT = {
     },
     /* ---------- business */
     {
-      stream: "business", kind: "Capacity", date: "2026-11-13", region: "Asia", mats: ["polyester"], uses: ["home", "mattress", "bedding", "sofas"],
+      stream: "business", company: "Filatex", kind: "Capacity", date: "2026-11-13", region: "Asia", mats: ["polyester"], uses: ["home", "mattress", "bedding", "sofas"],
       title: "Indian polyester textile recycling plant nears start", route: "chemical",
       what: "Filatex plans to start its 27,000-tonne chemical recycling plant for polyester textiles from the end of December 2026.",
       why: "Would add an Asian source of textile-based recycled polyester besides China.",
@@ -415,7 +415,7 @@ window.CONTENT = {
       src: [["Polyestertime", "https://www.polyestertime.com/waste-textile-recycling-data-reality/"]]
     },
     {
-      stream: "business", kind: "Company", date: "2026-10-01", region: "Global", mats: ["polyester"], uses: ["home", "mattress", "bedding", "sofas"],
+      stream: "business", company: "Reju", kind: "Company", date: "2026-10-01", region: "Global", mats: ["polyester"], uses: ["home", "mattress", "bedding", "sofas"],
       title: "Reju expects its first full-size plant around 2029", route: "chemical",
       what: "The polyester recycler expects its first commercial plant, in the Netherlands, by the end of 2028 or in 2029. Plants in New York State and France come later.",
       why: "Large volumes of textile-based polyester from Europe are at least two years away.",
@@ -439,7 +439,7 @@ window.CONTENT = {
       src: [["Textile World", "https://www.textileworld.com/textile-world/fiber-world/2026/12/ind-hemp-adds-cottonizing-line/"], ["Cannabis Aficionado on Renaissance", "https://cannabisaficionado.com/renaissance-fiber-hemp-textile-financing-2026/"]]
     },
     {
-      stream: "business", kind: "Supply", date: "2026-07-15", dateText: "2026 harvest", region: "Europe", mats: ["bast"], label: "Linen", uses: ["home", "sofas"],
+      stream: "business", farm: true, kind: "Supply", date: "2026-07-15", dateText: "2026 harvest", region: "Europe", mats: ["bast"], label: "Linen", uses: ["home", "sofas"],
       title: "European flax area hits a third record",
       what: "At least 220,000 hectares were expected in France, Belgium and the Netherlands in 2026, up from about 200,000 in 2025.",
       why: "More fibre could ease linen prices, which rose again in early 2026.",
@@ -456,11 +456,11 @@ window.CONTENT = {
     },
     {
       stream: "business", kind: "Trade", date: "2026-12-26", region: "Asia", mats: ["bast"], label: "Jute", uses: ["home", "rug"],
-      title: "India adds jute duties after imports nearly double",
-      what: "Bangladesh sold $77.9 million of jute goods to India from July to October, up from $42.7 million. India then added a duty of about $101–140 per tonne on 26 December.",
+      title: "India adds a second duty on jute from Bangladesh",
+      what: "On 26 December India put a duty of about $102–140 per tonne on jute goods from Bangladesh for five years, to offset subsidies. It comes on top of the anti-dumping duties.",
       why: "Bangladeshi mills may look for other customers, which could help rug buyers outside India.",
       next: "Monitor",
-      src: [["bdnews24", "https://bdnews24.com/business/w2pghdknod"], ["Prothom Alo", "https://en.prothomalo.com/business/local/xzk4d2ivos"]]
+      src: [["Prothom Alo", "https://en.prothomalo.com/business/local/xzk4d2ivos"]]
     },
     {
       stream: "business", company: "H&M", kind: "Company", date: "2026-12-22", region: "Global", mats: ["polyester"], uses: ["home", "mattress", "rug", "bedding", "sofas"],
@@ -468,10 +468,10 @@ window.CONTENT = {
       what: "H&M is selling its stake in the textile-to-textile recycler and ending a seven-year purchase agreement. Syre dropped a planned US plant and still pursues one in Vietnam.",
       why: "Announced purchase deals are not secured supply. Check plans that count on textile-based polyester before 2030.",
       open: "The reasons given are general: differing views on strategy.", next: "Monitor",
-      src: [["FashionUnited", "https://fashionunited.com/news/business/h-m-group-exits-syre-and-scraps-600-million-dollar-recycled-polyester-deal/2026122276436"], ["Sourcing Journal", "https://finance.yahoo.com/economy/policy/articles/h-m-exits-syre-ending-222021819.html"]]
+      src: [["FashionUnited", "https://fashionunited.com/news/business/h-m-group-exits-syre-and-scraps-600-million-dollar-recycled-polyester-deal/2026122276436"]]
     },
     {
-      stream: "business", kind: "Company", date: "2026-12-21", region: "Global", mats: ["polyester"], uses: ["home", "sofas"],
+      stream: "business", company: "On", kind: "Company", date: "2026-12-21", region: "Global", mats: ["polyester"], uses: ["home", "sofas"],
       title: "Swiss brand On launches 90% textile-to-textile shirt", route: "chemical",
       what: "On's first high-volume product arrives in January 2027 with fibre from Cyclone. It also signed a multi-year deal with Loop Industries.",
       why: "More than one supplier can deliver volume, even after the Syre setback.",
@@ -479,7 +479,7 @@ window.CONTENT = {
       src: [["Just Style", "https://www.just-style.com/news/on-textile-to-textile-recycling-apparel/"]]
     },
     {
-      stream: "business", kind: "Supply risk", date: "2026-12-21", region: "Europe", mats: ["down"], uses: ["bedding", "sofas"],
+      stream: "business", farm: true, kind: "Supply risk", date: "2026-12-21", region: "Europe", mats: ["down"], uses: ["bedding", "sofas"],
       title: "Bird flu hits Hungarian breeding ducks",
       what: "H5N1 was confirmed in a flock of about 18,500 breeding ducks, which are being culled. Restriction zones are in place.",
       why: "Hungary is one of the certified down sources outside China.",
@@ -487,23 +487,23 @@ window.CONTENT = {
       src: [["Xinhua", "https://english.news.cn/20261222/ebb5483bbd1141fd9a4f09a09afbcb09/c.html"]]
     },
     {
-      stream: "business", kind: "Prices", date: "2026-12-18", region: "Asia", mats: ["polyester"], uses: ["home", "mattress", "bedding", "sofas"],
-      title: "Polyester fibre rises while raw material falls",
-      what: "Standard staple fibre rose 2.4% to ¥8.50 per kg in China in a week, while the raw material PTA fell 4.1%. Fibre fell in India and Pakistan.",
-      why: "Chinese producers widened their margin, so there may be room to negotiate.",
-      open: "This is a spinning grade. Fibre for fillings is priced separately.", next: "Monitor",
-      src: [["Fibre2Fashion", "https://www.fibre2fashion.com/industry-article/prime-articles/12028/brent-up-6-19-per-cent-chinas-pta-down-4-12-per-cent-will-polyester-prices-rise"]]
+      stream: "business", kind: "Prices", date: "2026-12-29", region: "Asia", mats: ["polyester"], uses: ["home", "mattress", "bedding", "sofas"],
+      title: "Polyester fibre 15% below its October record",
+      what: "On the futures exchange in Zhengzhou, staple fibre closed at 7,734 yuan per tonne on 29 December. The record of 9,122 yuan was set on 9 October.",
+      why: "Suppliers who raised prices in the autumn may have room to lower them again.",
+      open: "These are futures prices for a standard spinning grade. Fibre for fillings is priced separately.", next: "Monitor",
+      src: [["CEIC, Zhengzhou exchange", "https://www.ceicdata.com/en/china/zhengzhou-commodity-exchange-commodity-futures-settlement-price-daily/cn-settlement-price-zce-polyester-staple-fiber-1st-month"]]
     },
     {
       stream: "business", kind: "Prices", date: "2026-12-18", region: "Oceania", mats: ["wool"], uses: ["home", "mattress", "rug", "bedding", "sofas"],
-      title: "Australian wool ends 2026 far above last year",
-      what: "The main price indicator closed about 220 Australian cents per kg higher than a year ago, despite slower Chinese buying. Coarser crossbred types weakened at the last sales.",
+      title: "Australian wool eases in the last sales of 2026",
+      what: "The main price indicator fell for a second week to 1,760 Australian cents per kg. Good fine Merino held up better, while coarser crossbred types weakened.",
       why: "Fine wool for textiles costs more. Coarse wool for rugs follows its own market, led by New Zealand.",
       next: "Monitor",
-      src: [["The Land", "https://www.theland.com.au/story/9411771/australian-wool-prices-end-2026-220ckg-higher-than-last-year/"], ["IndexBox", "https://www.indexbox.io/blog/australian-wool-market-ends-2026-on-a-steadier-subdued-note/"]]
+      src: [["Global Cotton on the AWI report", "https://onglobalcotton.com/australian-wool-market-closes-2026-on-subdued-note-amid-weaker-prices/"], ["Elders", "https://elders.com.au/for-farmers/market-insights/latest-wool-market-update/"]]
     },
     {
-      stream: "business", kind: "Company", date: "2026-12-14", region: "Europe", mats: ["cotton", "mmcf"], uses: ["home"],
+      stream: "business", company: "Circulose", kind: "Company", date: "2026-12-14", region: "Europe", mats: ["cotton", "mmcf"], uses: ["home"],
       title: "Circulose turns cotton-rich waste into viscose pulp", route: "chemical",
       what: "The European Commission profiled the Swedish company, which removes dyes and polyester from cotton-rich textiles and sells the rest as pulp for new fibres.",
       why: "A route to recycled content in viscose bed linen and curtains.",
@@ -559,7 +559,7 @@ window.CONTENT = {
       src: [["Kohan Textile Journal", "https://kohantextilejournal.com/the-best-turkish-carpet-brands/"]]
     },
     {
-      stream: "business", kind: "Company", date: "2026-08-11", region: "Europe", mats: ["mmcf"], uses: ["home", "mattress", "bedding"],
+      stream: "business", company: "Lenzing", kind: "Company", date: "2026-08-11", region: "Europe", mats: ["mmcf"], uses: ["home", "mattress", "bedding"],
       title: "Lenzing closes two pioneering lyocell plants",
       what: "Fibre production in Heiligenkreuz, Austria stops by the end of 2026, and in Grimsby, UK by the end of 2027. Volumes move to Lenzing's larger sites.",
       why: "Fewer European lyocell sources. Confirm which site supplies you.",
@@ -567,12 +567,13 @@ window.CONTENT = {
       src: [["Textalks", "https://textalks.com/lenzing-to-close-historic-lyocell-plants-as-strategy-shifts-to-premium-fibres-and-nonwovens/"]]
     },
     {
-      stream: "business", kind: "Prices", date: "2026-07-24", region: "North America", mats: ["leather"], uses: ["sofas"],
-      title: "US cattle hides bring only $20 per animal",
-      what: "A steer hide brought about $20 per animal in July, behind tallow at $51 and tongue at $25. Hides used to be the most valuable by-product.",
+      stream: "business", kind: "Prices", date: "2026-12-28", region: "North America", mats: ["leather"], uses: ["sofas"],
+      title: "US cow hides sell for $2 to $8 each",
+      what: "In the week before Christmas, branded cow hides brought about $2 each and dairy cow hides $7 to $7.50, according to the US farm ministry.",
       why: "Raw hides are cheap, so leather prices depend mostly on tanning and finishing.",
+      open: "The report changes every week and showed no steer hides this time.",
       next: "Monitor", background: true,
-      src: [["Wyoming Livestock Roundup", "https://www.wylr.net/2026/07/24/byproduct-value-is-important-to-cattle-prices/"]]
+      src: [["USDA hide report", "https://www.ams.usda.gov/mnreports/ams_3641.pdf"]]
     },
     {
       stream: "business", kind: "Prices", date: "2026-05-05", region: "Oceania", mats: ["wool"], uses: ["rug", "sofas"],
@@ -619,10 +620,10 @@ window.CONTENT = {
     {
       stream: "business", company: "Victoria and Balta", kind: "Finance", date: "2026-12-21", region: "EU", mats: [], uses: ["rug"],
       title: "Balta owner Victoria borrows £50 million at 15%",
-      what: "The flooring group reports first-half sales of £553.9 million, up 4.8%, but lower underlying profit. It is moving Balta rug production from Belgium to Türkiye, where the plant now meets its volume targets. It wants a new financing plan by 22 January 2027.",
+      what: "The flooring group reports first-half sales of £553.9 million, up 4.8%, but lower underlying profit. It is moving Balta production from Belgium to Türkiye, where output is getting close to the planned volume. It wants a new financing plan by 22 January 2027.",
       why: "A large European rug supplier is under financial pressure. Buyers may want a second source.",
       next: "Request data", added: "2026-12-29",
-      src: [["InteriorDaily", "https://www.interiordaily.com/article/9904630/victoria-plc-secures-ps50m-lifeline-as-flooring-giant-battles-mounting-financial-pressure/"]]
+      src: [["Victoria half-year report", "https://www.investegate.co.uk/announcement/rns/victoria--vcp/half-year-report/9942329"], ["AskTraders on the loan", "https://www.asktraders.com/analysis/victoria-raises-50m-from-noteholders-at-15-interest/"]]
     },
     {
       stream: "business", company: "Oriental Weavers", kind: "Results", date: "2026-11-20", region: "Global", mats: [], uses: ["rug"],
@@ -642,20 +643,12 @@ window.CONTENT = {
       src: [["Interior Design", "https://interiordesign.net/designwire/on-the-move-december-2026-edition"]]
     },
     {
-      stream: "business", company: "Hilding Anders", kind: "Closure", date: "2026-12-10", region: "EU", mats: [], uses: ["mattress"],
+      stream: "business", company: "Hilding Anders", kind: "Closure", date: "2026-12-09", region: "EU", mats: [], uses: ["mattress"],
       title: "Hilding Anders closes its Belgian mattress factory",
-      what: "The Belgian branch filed for bankruptcy after the parent group demanded payment. About 100 people work at the Zingem factory. The company names weak demand in France, Chinese competition and higher raw material and transport costs.",
+      what: "The Swedish group stopped production in Zingem and filed for bankruptcy there. More than 100 people lose their jobs. The company names weak demand in France, Chinese competition and higher raw material and transport costs.",
       why: "Confirms how thin margins are in European mattress production.",
       next: "Monitor", added: "2026-12-29",
-      src: [["InteriorDaily, citing Nieuwsblad", "https://www.interiordaily.com/article/9901288/mattress-manufacturer-hilding-anders-belgium-has-gone-into-administration-100-employees-are-to-lose-their-jobs/"]]
-    },
-    {
-      stream: "business", company: "Silentnight and Airsprung", kind: "Acquisition", date: "2026-12-14", region: "UK", mats: [], uses: ["mattress"],
-      title: "Silentnight buys the Airsprung brand",
-      what: "Silentnight paid £330,000 for the trademarks and some assets of the bed maker, which went into administration in May. The factory business itself was not rescued.",
-      why: "Another UK mattress producer is gone, and the brand continues without its factory.",
-      next: "Monitor", added: "2026-12-29",
-      src: [["InteriorDaily", "https://www.interiordaily.com/article/9902167/silentnight-adds-another-heritage-brand-to-its-growing-portfolio-through-acquisition/"]]
+      src: [["VRT (Dutch)", "https://www.vrt.be/vrtnws/nl/2026/12/09/kruisem-matrassenfabrikant-hilding-anders-belgium-failliet/"], ["Vraag & Aanbod (Dutch)", "https://vraagenaanbod.be/2026/12/16/matrassenfabrikant-hilding-anders-uit-kruisem-vraagt-faillissement-aan/"]]
     },
     {
       stream: "business", company: "Somnigroup", kind: "Acquisition", date: "2026-11-09", region: "North America", mats: [], uses: ["mattress"],
@@ -672,7 +665,7 @@ window.CONTENT = {
       why: "A well-known sofa supplier is restructuring. Trading of its shares in New York was due to resume on 21 December.",
       open: "The plan does not say which factories are affected.",
       next: "Monitor", added: "2026-12-29",
-      src: [["Natuzzi press release", "https://www.financialcontent.com/article/bizwire-2026-12-15-natuzzi-announces-third-quarter-2026-financial-results-and-outlines-the-strategic-priorities-of-its-20272031-business-plan"], ["InteriorDaily", "https://www.interiordaily.com/article/9903637/natuzzi-makes-major-wall-street-comeback-as-shares-return-to-nyse/"]]
+      src: [["Natuzzi press release", "https://www.financialcontent.com/article/bizwire-2026-12-15-natuzzi-announces-third-quarter-2026-financial-results-and-outlines-the-strategic-priorities-of-its-20272031-business-plan"]]
     },
     {
       stream: "business", company: "DFS", kind: "Results", date: "2026-11-13", region: "UK", mats: [], uses: ["sofas"],
@@ -749,13 +742,13 @@ window.CONTENT = {
       src: [["Maisons du Monde press release", "https://www.manilatimes.net/2026/10/23/tmt-newswire/globenewswire/maisons-du-monde-3rd-quarter-and-9-month-sales-2026-highlights/2452182"]]
     },
     {
-      stream: "business", company: "Polipol", kind: "Closure", date: "2026-11-19", region: "EU", mats: [], uses: ["sofas"],
+      stream: "business", company: "Polipol", kind: "Closure", date: "2026-11-07", region: "EU", mats: [], uses: ["sofas"],
       title: "German Polipol group to close Polish sofa factory",
-      what: "The Maripol factory in northern Poland is due to close by the end of December 2026. It has 259 employees and apprentices. The reasons given are fewer orders and little prospect of investment.",
+      what: "Polipol is closing the Maripol factory for upholstered furniture in Kobylnica in northern Poland. All 259 people there lose their jobs.",
       why: "Poland is a main source of sofas for Europe, and capacity there is shrinking.",
-      open: "A move of production to another Polish site is reported but not confirmed.",
+      open: "The report does not say where the production will go.",
       next: "Request data", added: "2026-12-29",
-      src: [["InteriorDaily", "https://www.interiordaily.com/article/9894325/polish-furniture-factory-closure-puts-259-jobs-at-risk/"]]
+      src: [["Lębork24 (Polish)", "https://www.lebork24.info/2026/11/07/fabryka-mebli-pod-slupskiem-do-likwidacji-259-osob-straci-prace/"]]
     },
     {
       stream: "business", company: "Wayfair", kind: "Results", date: "2026-11-04", region: "North America", mats: [], uses: ["home", "mattress", "rug", "sofas"],
@@ -776,7 +769,7 @@ window.CONTENT = {
       src: [["Official Journal", "https://eur-lex.europa.eu/eli/C/2026/6281/oj/eng"], ["PUdaily", "https://www.pudaily.com/news/68545/from-polyols-to-mattresses-europe-expands-its-anti-dumping-offensive"]]
     },
     {
-      stream: "business", kind: "Capacity", date: "2026-11-26", region: "Asia", mats: ["polyester"], uses: ["home", "mattress", "bedding", "sofas"],
+      stream: "business", company: "Carbios and Wankai", kind: "Capacity", date: "2026-11-26", region: "Asia", mats: ["polyester"], uses: ["home", "mattress", "bedding", "sofas"],
       title: "Plan for Chinese enzyme recycling plant dropped", route: "chemical",
       what: "Carbios and the Chinese polyester producer Wankai ended their partnership. It was to build China's first industrial plant that recycles polyester with enzymes. Wankai wants to focus on new polyester.",
       why: "Another large recycling plan is gone. Enzyme recycling at scale moves further away.",
@@ -789,12 +782,12 @@ window.CONTENT = {
       title: "Polyester prices fall across Asia in November",
       what: "In two weeks the raw material paraxylene fell about 11% and PTA up to 9.6%. Filament yarn fell by up to 7.4%. Lower oil prices and weak demand from weaving mills were the main reasons.",
       why: "Shows how quickly polyester follows the oil price.",
-      open: "Staple fibre prices rose again in December.",
+      open: "The report covers the first half of November.",
       next: "Monitor", added: "2026-12-29",
       src: [["Polyestertime", "https://www.polyestertime.com/polyester-chain-prices-fall-asia-markets/"]]
     },
     {
-      stream: "business", kind: "Supply deal", date: "2026-11-16", region: "North America", mats: ["pp"], uses: ["rug", "sofas"],
+      stream: "business", company: "PureCycle", kind: "Supply deal", date: "2026-11-16", region: "North America", mats: ["pp"], uses: ["rug", "sofas"],
       title: "PureCycle secures old polypropylene for three years", route: "general",
       what: "The US recycler signed a three-year contract with waste company WM for about 2 million pounds of polypropylene bales a month, roughly 11,000 tonnes a year.",
       why: "Steady supply of waste is a condition for recycled polypropylene of high purity.",
@@ -803,13 +796,13 @@ window.CONTENT = {
       src: [["Resource Recycling", "https://resource-recycling.com/plastics/2026/11/16/purecycle-wm-sign-rare-3-year-bales-contract/"]]
     },
     {
-      stream: "business", kind: "Capacity", date: "2026-11-19", region: "EU", mats: ["bast"], label: "Linen and hemp", uses: ["home", "sofas"],
+      stream: "business", company: "Nau Verde", kind: "Capacity", date: "2026-11-26", region: "EU", mats: ["bast"], label: "Linen and hemp", uses: ["home", "sofas"],
       title: "Large flax and hemp spinning mill opens in Portugal",
-      what: "Nau Verde in Santo Tirso was due to open on 26 November. The €30 million mill belongs to four Portuguese companies and China's Kingdom Holdings, and is described as the largest of its kind in Europe.",
+      what: "Nau Verde opened in Santo Tirso on 26 November with 140 employees. From January 2027 it plans to make nine tonnes of yarn a day, which the company puts at about 3% of the linen used in Europe.",
       why: "Brings a step back to Europe that now happens mostly in Asia: spinning flax and hemp into yarn.",
-      open: "The article appeared before the opening. Volumes were not given.",
+      open: "The volumes are a target from the company.",
       next: "Request data", added: "2026-12-29",
-      src: [["FashionNetwork", "https://ww.fashionnetwork.com/news/Nau-verde-to-inaugurate-a-textile-factory-in-portugal-the-largest-of-its-kind-in-europe,1886712.html"]]
+      src: [["Portuguese government (Portuguese)", "https://recuperarportugal.gov.pt/2026/11/26/prr-apoia-regresso-da-fiacao-de-linho-a-portugal-com-o-projeto-lusitano/"], ["ECO (Portuguese)", "https://eco.sapo.pt/2026/11/26/textil-unica-com-250-trabalhadores-vai-produzir-3-do-linho-europeu/"]]
     },
     {
       stream: "business", kind: "Trade", date: "2026-12-11", region: "Global", mats: ["leather"], uses: ["sofas"],
@@ -825,10 +818,10 @@ window.CONTENT = {
       what: "Research institute CSIL puts retail sales of upholstered furniture at about €40 billion in 2025. Value is up more than 20% since 2019, but the number of pieces is only back at the level before the pandemic.",
       why: "Growth comes from higher prices. Demand for foam, covers and leather has not grown with it.",
       next: "Monitor", added: "2026-12-29",
-      src: [["InteriorDaily on CSIL", "https://www.interiordaily.com/article/9880339/"]]
+      src: [["CSIL", "https://www.worldfurnitureonline.com/news/europe-upholstered-furniture-market-consolidation-imports-2026/"]]
     },
     {
-      stream: "business", kind: "Capacity", date: "2026-07-06", region: "Asia", mats: ["foam"], uses: ["mattress", "sofas"],
+      stream: "business", company: "KPX Chemical", kind: "Capacity", date: "2026-07-06", region: "Asia", mats: ["foam"], uses: ["mattress", "sofas"],
       title: "South Korean firm plans foam recycling plant", route: "chemical",
       what: "KPX Chemical will turn soft foam scrap into recycled polyol with technology from the German company H&S. Operations are planned from June 2027. The company says it can replace up to 30% of new polyol.",
       why: "Would be the first use of this German technology in Asia.",
@@ -845,13 +838,13 @@ window.CONTENT = {
       src: [["Lenzing press release", "https://www.finanzwire.com/press-release/lenzing-ag-etr-lenzing-improves-profitability-in-the-first-nine-months-of-2026-KnmmpsstYhT"]]
     },
     {
-      stream: "business", company: "Hilding Anders", kind: "Closure", date: "2026-11-30", region: "EU", mats: [], uses: ["mattress"],
+      stream: "business", company: "Hilding Anders", kind: "Closure", date: "2026-11-12", region: "EU", mats: [], uses: ["mattress"],
       title: "Hilding Anders also stops in Italy",
-      what: "The mattress factory in Pove del Grappa with 48 employees is heading for liquidation. Orders had fallen, and much of the production had already moved to Croatia.",
+      what: "The mattress factory in Pove del Grappa with 48 employees applied for liquidation on 4 November. Production costs were high, orders had fallen, and much of the work had already moved to Croatia.",
       why: "Part of a wider retreat: the Belgian factory followed in December.",
-      open: "The outcome of the court hearing was not reported.",
+      open: "The decision of the court was not reported.",
       next: "Monitor", added: "2026-12-29",
-      src: [["InteriorDaily", "https://www.interiordaily.com/article/9897533/"]]
+      src: [["L'Eco Vicentino (Italian)", "https://www.ecovicentino.it/bassano-del-grappa/pove-del-grappa/hilding-anders-nulla-di-fatto-in-regione-chiusura-e-licenziamenti-confermati/"]]
     },
     {
       stream: "business", company: "A.H. Beard", kind: "Investment", date: "2026-11-09", region: "Australia", mats: [], uses: ["mattress"],
@@ -862,12 +855,12 @@ window.CONTENT = {
       src: [["BedTimes", "https://bedtimesmagazine.com/2026/11/a-h-beard-secures-investment-to-continue-127-years-of-australian-manufacturing/"]]
     },
     {
-      stream: "business", company: "Belysse", kind: "Results", date: "2026-10-26", region: "EU", mats: [], uses: ["rug"],
+      stream: "business", company: "Belysse", kind: "Results", date: "2026-10-23", region: "EU", mats: [], uses: ["rug"],
       title: "Belysse grows in the USA and shrinks in Europe",
       what: "The Belgian carpet maker reports third-quarter sales of €64.4 million, up 6.3%. Sales rose 19.6% in the USA and fell 13.9% in Europe.",
       why: "Carpet demand in Europe stays weak, and producers move their focus to the USA.",
       next: "Monitor", added: "2026-12-29",
-      src: [["InteriorDaily", "https://www.interiordaily.com/article/9886160/"]]
+      src: [["Belysse press release", "https://www.belysse.com/public/20261023_Belysse_3Q26_PR_EN.pdf"]]
     },
     {
       stream: "business", company: "Tarkett", kind: "Product range", date: "2026-11-16", region: "North America", mats: [], uses: ["rug"],
@@ -878,36 +871,29 @@ window.CONTENT = {
       src: [["Floor Covering News", "https://www.fcnews.net/2026/11/tarkett-scales-back-residential-flooring-offerings/"]]
     },
     {
-      stream: "business", company: "Mohawk", kind: "Prices", date: "2026-10-06", region: "North America", mats: [], uses: ["rug"],
-      title: "Mohawk announces price rise of up to 7%",
-      what: "The increase covers all flooring, including carpet, for shipments from 4 January 2027. Mohawk names raw materials, transport, energy and labour.",
-      why: "A signal for carpet prices in 2027, as Mohawk is one of the largest producers.",
-      next: "Monitor", added: "2026-12-29",
-      src: [["InteriorDaily", "https://www.interiordaily.com/article/9880328/"]]
-    },
-    {
       stream: "business", company: "Pacific Lifestyle", kind: "Acquisition", date: "2026-10-30", region: "UK", mats: [], uses: ["home"],
       title: "Pacific Lifestyle buys home textiles brand Walton & Co",
       what: "The British family business takes over the brand and its product ranges. Walton & Co goes back to 1785 and supplies shops across the UK.",
       why: "Small home textiles brands in the UK are being bought up.",
       next: "Monitor", added: "2026-12-29",
-      src: [["InteriorDaily", "https://www.interiordaily.com/article/9887889/"]]
+      src: [["Furniture News", "https://furniturenews.net/news/pacific-lifestyle-acquires-yorkshire-home-textiles-brand"]]
     },
     {
-      stream: "business", company: "Westbridge", kind: "Closure", date: "2026-11-06", region: "UK", mats: [], uses: ["sofas"],
-      title: "British sofa maker Westbridge closes for good",
-      what: "Westbridge made sofas for Marks & Spencer, John Lewis and Next. It went into administration in March, and all of its about 297 employees have now lost their jobs.",
-      why: "UK shops have lost a local sofa supplier.",
+      stream: "business", company: "Westbridge", kind: "Insolvency", date: "2026-03-23", region: "UK", mats: [], uses: ["sofas"],
+      title: "British sofa maker Westbridge goes into administration",
+      what: "Westbridge makes sofas for Marks & Spencer, John Lewis and Next and employs about 300 people. Its sister company Belfield Leisure, with about 200, is in administration as well.",
+      why: "UK shops may lose a local sofa supplier.",
+      open: "What happened to the factory since then could not be confirmed.",
       next: "Monitor", added: "2026-12-29",
-      src: [["InteriorDaily", "https://www.interiordaily.com/article/9890223/"]]
+      src: [["GB News", "https://www.gbnews.com/money/westbridge-furniture-limited-belfield-leisure-administration-jobs-at-risk"]]
     },
     {
-      stream: "business", company: "Gruber Polstermöbel", kind: "Closure", date: "2026-10-07", region: "EU", mats: [], uses: ["sofas"],
-      title: "German sofa maker Gruber stops after 99 years",
-      what: "The family business in Sonnefeld with 85 employees ends production after no investor was found.",
+      stream: "business", company: "Gruber Polstermöbel", kind: "Closure", date: "2026-10-02", region: "EU", mats: [], uses: ["sofas"],
+      title: "German sofa maker Gruber stops after almost 100 years",
+      what: "The family business in Sonnefeld ends production because no investor was found. It had 85 jobs when it filed for insolvency in August.",
       why: "Shows how hard the market is for small European sofa makers.",
       next: "Monitor", added: "2026-12-29",
-      src: [["InteriorDaily", "https://www.interiordaily.com/article/9880058/"]]
+      src: [["Fränkischer Tag on the closure (German)", "https://www.fraenkischertag.de/lokales/landkreis-coburg/wirtschaft/gruber-polstermoebel-insolvenzverfahren-wird-eroeffnet-art-590356"], ["Fränkischer Tag on the insolvency (German)", "https://www.fraenkischertag.de/lokales/landkreis-coburg/wirtschaft/gruber-polstermoebel-insolvent-80-arbeitsplaetze-in-gefahr-trump-iran-konsum-flaute-corona-inflation-art-578871"]]
     },
     {
       stream: "innovation", kind: "Pilot project", date: "2026-11-23", region: "North America", mats: ["polyester", "cotton"], uses: ["home"],
@@ -953,6 +939,112 @@ window.CONTENT = {
       open: "Costs at industrial scale are not settled.",
       next: "Monitor", added: "2026-12-29",
       src: [["Materials", "https://doi.org/10.3390/ma19204425"]]
+    },
+    /* ---------- farming: crops, herds and flocks */
+    {
+      stream: "business", farm: true, kind: "Harvest", date: "2026-11-26", region: "Asia", mats: ["cotton"], uses: ["home", "mattress", "rug", "bedding", "sofas"],
+      title: "India expects its smallest cotton crop since 2009",
+      what: "The farm ministry puts the 2026/27 crop at 4.2 million tonnes, 11% less than last year. The Cotton Association of India expects 4.8 million tonnes. June rain came late, and farmers are planting less cotton because of pests and better-paid crops.",
+      why: "India is the second largest grower. Its mills need more imported cotton, which supports world prices.",
+      open: "Both are first estimates and will be revised.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Indian government", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2342093&lang=1&reg=3"], ["Cotton Association estimate", "https://www.textilesresources.com/news/india-cotton-crop-estimate-2026-27/"], ["StartupOriginals on the causes", "https://startuporiginals.substack.com/p/indias-cotton-crop-is-set-to-fall"]]
+    },
+    {
+      stream: "business", farm: true, kind: "Exports", date: "2026-12-11", region: "South America", mats: ["cotton"], uses: ["home", "mattress", "rug", "bedding", "sofas"],
+      title: "Brazil heads for record cotton exports",
+      what: "Brazil shipped 2.99 million tonnes from January to November, 16% more than a year earlier. Growers plan to plant 4.1% more for 2026/27.",
+      why: "Brazil is now the largest cotton exporter and fills gaps left by India and China.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["UkrAgroConsult", "https://ukragroconsult.com/en/news/brazil-set-for-record-cotton-exports-despite-reduced-purchases/"]]
+    },
+    {
+      stream: "business", farm: true, kind: "Harvest", date: "2026-10-31", region: "Asia", mats: ["cotton"], uses: ["home", "mattress", "rug", "bedding", "sofas"],
+      title: "Xinjiang grows 96% of China's cotton",
+      what: "The China Cotton Association expects a slightly higher yield despite the hottest summer since 1961, on 3.9% less land. Xinjiang's share of the national crop is estimated at 95.9%.",
+      why: "Cotton grown in China comes almost entirely from the region that the US import ban targets.",
+      open: "Xinhua is the Chinese state news agency. The figures are estimates from the industry association.",
+      next: "Request data", added: "2026-12-29",
+      src: [["Xinhua", "https://english.news.cn/20261031/71c68a48f8f94ada821e1c23fe068b19/c.html"]]
+    },
+    {
+      stream: "business", farm: true, kind: "Harvest", date: "2026-11-17", region: "Asia", mats: ["cotton"], uses: ["home", "mattress", "rug", "bedding", "sofas"],
+      title: "Pakistan's cotton harvest runs 7% ahead",
+      what: "Ginning factories had received 4.74 million bales by the end of October, against 4.44 million a year earlier.",
+      why: "More local cotton helps the mills that make much of the bed linen and towels for Europe and the USA.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["24News", "https://www.24newshd.tv/17-Nov-2026/pakistan-cotton-arrivals-rise-7pc-nearly-5-million-bales"]]
+    },
+    {
+      stream: "business", farm: true, kind: "Standard", date: "2026-10-13", region: "Global", mats: ["cotton"], uses: ["home", "mattress", "rug", "bedding", "sofas"],
+      title: "Better Cotton becomes a regenerative farming standard",
+      what: "Farmers in the programme now have to use regenerative methods that suit their region, for example for soil health. Brands can use the standard for sourcing targets and product claims.",
+      why: "Changes what a \"Better Cotton\" claim stands for.",
+      open: "Regenerative does not mean organic: the two standards have different rules.",
+      next: "Request data", added: "2026-12-29",
+      src: [["FashionUnited", "https://fashionunited.uk/news/business/better-cotton-initiative-is-now-regenerative-standard-system/2026101390825"]]
+    },
+    {
+      stream: "business", farm: true, kind: "Wool clip", date: "2026-12-03", region: "Australia", mats: ["wool"], uses: ["home", "rug", "sofas"],
+      title: "Less Australian wool reaches the market",
+      what: "In early December, 13.4% less Australian wool had been offered at auction than a year earlier. The number of sheep shorn this season is forecast at 56.3 million, 4.7% fewer.",
+      why: "Australia is the main source of fine wool. Fewer sheep means less wool for years, not months.",
+      open: "The sheep forecast is from August.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Australian Wool Innovation, week 23", "https://www.wool.com/market-intelligence/weekly-price-reports/20262027/week-23-december-2026/"], ["AWTA forecast", "https://awtawooltesting.com.au/news/historically-low-sheep-numbers-drive-modest-decline-in-2026-27-wool-production/"]]
+    },
+    {
+      stream: "business", farm: true, kind: "Harvest", date: "2026-12-14", region: "EU", mats: ["bast"], label: "Linen", uses: ["home", "sofas"],
+      title: "European flax harvest beats last year",
+      what: "France, Belgium and the Netherlands harvested 222,578 hectares. The yield of long fibre is expected to be 1.1 tonnes per hectare, up from 1.0. The industry body expects a record supply until mid-2027.",
+      why: "Good news for linen buyers after a dry summer.",
+      open: "The yields are estimates from fibre producers.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Alliance for European Flax-Linen and Hemp", "https://allianceflaxlinenhemp.eu/en/flax-linen-hemp-economic-observatory"]]
+    },
+    {
+      stream: "business", farm: true, kind: "Prices", date: "2026-10-01", region: "Asia", mats: ["bast"], label: "Jute", uses: ["home", "rug"],
+      title: "Indian jute prices halve, then climb again",
+      what: "Raw jute fell from 18,300 rupees per 100 kg on 9 July to 9,100 on 1 August, before the new crop. By the end of September it was back at 13,200.",
+      why: "Such swings make fixed prices for jute rugs risky for both sides.",
+      open: "Prices are quotes from the traders' association for one grade (TD-5).",
+      next: "Monitor", added: "2026-12-29",
+      src: [["The Hans India", "https://www.thehansindia.com/business/raw-jute-prices-drop-by-50-in-west-bengal-1104299"], ["W. G. Clasen market report", "https://www.wgc.de/media/pages/produkte/jute/3d817bbcdf-1791452919/en_jute-marketreport_09.2026.pdf"]]
+    },
+    {
+      stream: "business", farm: true, kind: "Animal health", date: "2026-12-25", region: "North America", mats: ["leather"], uses: ["sofas"],
+      title: "Cattle parasite spreads to three US states",
+      what: "The New World screwworm, a fly whose larvae eat living flesh, reached Texas in June, then New Mexico and Arizona. More than 300 animals were infected by December.",
+      why: "Leather depends on how many cattle are slaughtered, and the US herd was already at a record low in May.",
+      open: "An effect on hide supply has not been reported.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["DTN", "https://dtnpf.com/agriculture/web/ag/livestock/article/2026/12/25/new-world-screwworm-arrives-us-soil"], ["Dallas Fed on the herd", "https://www.dallasfed.org/research/swe/2026/swe2612"]]
+    },
+    {
+      stream: "business", farm: true, kind: "Animal health", date: "2026-12-08", region: "EU", mats: ["down"], uses: ["bedding", "sofas"],
+      title: "Bird flu picks up in Europe during autumn",
+      what: "From 29 August to 20 November, 65 outbreaks in kept birds and 354 cases in wild birds were reported in 27 European countries. The numbers were still rising in November.",
+      why: "Outbreaks at duck and goose farms can cut the supply of down.",
+      open: "The figures cover all poultry, not only ducks and geese.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["ECDC and EFSA overview", "https://www.ecdc.europa.eu/en/publications-data/avian-influenza-overview-september-november-2026"]]
+    },
+    /* ---------- cotton companies */
+    {
+      stream: "business", company: "Welspun", kind: "Results", date: "2026-11-02", region: "Asia", mats: ["cotton"], uses: ["home", "bedding", "rug"],
+      title: "Welspun grows with towels, bed linen and US pillows",
+      what: "The Indian home textiles maker reports quarterly sales of 28.7 billion rupees, up 16.9%. Exports of home textiles rose 18.3%, and its pillow business in the USA grew 2.4 times.",
+      why: "One of the largest makers of towels and bed linen is moving into filled bedding made in the USA.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Textile Insights", "https://textileinsights.in/welspun-living-achieves-net-cash-position-as-growth-and-margins-strengthen/"]]
+    },
+    {
+      stream: "business", company: "Trident", kind: "Results", date: "2026-11-03", region: "Asia", mats: ["cotton"], uses: ["home"],
+      title: "Trident sells less but earns almost twice as much",
+      what: "The Indian maker of yarn, towels and bed linen reports quarterly income of 17.4 billion rupees, down 3.7%. Net profit rose 93% to 1.8 billion rupees.",
+      why: "Better margins despite weaker sales, just before Indian cotton gets scarcer.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Trident investor presentation", "https://www.bseindia.com/xml-data/corpfiling/AttachHis/36307813-f06a-4b76-8522-fb0b33c8596b.pdf"]]
     }
   ],
 
@@ -1009,7 +1101,7 @@ window.CONTENT = {
     { date: "2027-05-26", until: "2027-05-28", dateText: "26–28 May 2027", place: "Shanghai, China", title: "DOMOTEX asia/CHINAFLOOR", what: "Asia's main fair for carpets, rugs and flooring.", mats: ["polyester", "pp", "bast", "wool", "cotton"], uses: ["rug"], src: [["DOMOTEX asia", "https://www.domotexasiachinafloor.com/en/"]] },
     { date: "2027-06-16", until: "2027-06-17", dateText: "16–17 June 2027", place: "Brussels, Belgium", title: "Textiles Recycling Expo", what: "International fair and conference on textile recycling.", mats: ["polyester", "cotton", "pp", "bast", "mmcf", "wool"], uses: ["home", "mattress", "rug", "bedding", "sofas"], src: [["EURATEX", "https://euratex.eu/news/textiles-recycling-expo-2026-builds-on-successful-debut-with-record-attendance-global-participation-and-expanded-industry-collaboration/"]] },
     { date: "2027-09-01", until: "2027-09-03", dateText: "1–3 September 2027", place: "Shanghai, China", title: "All China Leather Exhibition", what: "China's main leather fair.", mats: ["leather"], uses: ["sofas"], src: [["World Footwear", "https://www.worldfootwear.com/news/acle-2026-records-all-time-high-in-visits/11799.html"]] },
-    { date: "2027-09-16", until: "2027-09-22", dateText: "16–22 September 2027", place: "Hannover, Germany", title: "ITMA", what: "The world's largest textile machinery fair, held every four years. Includes recycling and research areas.", mats: ["polyester", "cotton", "pp", "bast", "mmcf", "wool"], uses: ["home", "mattress", "rug", "bedding", "sofas"], src: [["Deutsche Messe", "https://www.messe.de/en/messen/details/itma-2027"], ["ITMA", "https://www.itma.com/"]] }
+    { date: "2027-09-16", until: "2027-09-22", dateText: "16–22 September 2027", place: "Hannover, Germany", title: "ITMA", what: "The world's largest textile machinery fair, held every four years. Includes recycling and research areas.", mats: ["polyester", "cotton", "pp", "bast", "mmcf", "wool"], uses: ["home", "mattress", "rug", "bedding", "sofas"], src: [["Deutsche Messe", "https://www.messe.de/en/messen/details/itma-2027"]] }
   ],
 
   /* ------------------------------------------------ LEGAL TRACKER: WORLDWIDE */
@@ -1072,10 +1164,10 @@ window.CONTENT = {
     },
     {
       region: "North America", title: "US import duties on goods from 60 economies", status: "In force", date: "2026-07-24", dateLabel: "Since",
-      what: "Section 301 duties of 10% or 12.5% apply. India and Pakistan pay 10%, EU goods 10% in total. A tariff tracker lists 12.5% for Türkiye and 37.5% for rugs from China.",
+      what: "Section 301 duties of 10% or 12.5% apply. India and Pakistan pay 10%, EU goods 10% in total. A tariff tracker puts rugs from China at 37.5% in total, together with older duties.",
       why: "Changes which origin is cheapest for rugs and textiles sold in the USA.",
       materials: ["All materials"], uses: ["home", "mattress", "rug", "bedding", "sofas"], check: "official",
-      src: [["Federal Register", "https://www.federalregister.gov/citation/91-FR-47318"], ["Tariff tracker for rugs", "https://koalagains.com/industry-tariff-report/chapters/57-carpets-and-floor-coverings/tariff-updates"]]
+      src: [["Federal Register", "https://www.federalregister.gov/citation/91-FR-47318"], ["Tariffs Tool on rugs", "https://www.tariffstool.com/tariffs-on-carpets-from-china"]]
     },
     {
       region: "Global", title: "Materials Matter Standard replaces GRS, RCS and RWS", status: "Voluntary standard", date: "2026-12-31", dateLabel: "Starts",
