@@ -84,7 +84,7 @@ article .small{margin:0 0 4px}article .small b{color:var(--ink)}article .src{mar
 .why b{color:var(--red)}
 /* overview */
 .now2{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px clamp(28px,4vw,56px)}
-.now2 h2{margin-bottom:10px}.now2 h3{margin-bottom:8px}
+.now2 h2{margin-bottom:4px}.chk{margin-bottom:12px}.now2 h3{margin-bottom:8px}
 .facts2{width:100%;border-collapse:collapse;margin-top:18px}.facts2 td{padding:9px 14px 9px 0;border-top:1px solid var(--line);vertical-align:top;font-size:15.5px}
 .facts2 td:nth-child(2){font-weight:650}.facts2 .small{display:block}
 .gi{margin-top:12px;padding:9px 13px;background:var(--panel);border-inline-start:4px solid var(--red-fill);font-size:14.5px;line-height:1.45}.gi+.src{margin-top:9px}
@@ -315,7 +315,7 @@ function overview(){
   const ids=inView().map(m=>m.id),list=C.overview.filter(o=>ids.includes(o.mat));
   if(list.length===1){
     const o=list[0],m=M[o.mat],news=[...newsList('market').slice(0,2),...newsList('innovation').slice(0,2)].filter(n=>n.mats!=='all'),max=o.chart?Math.max(...o.chart.data.map(d=>d[1])):0;
-    $('ov').innerHTML=`<div class="now2"><div><h2>${esc(o.status)}</h2><p>${esc(o.now)}</p>${o.raw?`<p style="margin-top:10px"><b>Raw materials:</b> ${esc(o.raw)}</p>`:''}
+    $('ov').innerHTML=`<div class="now2"><div><h2>${esc(o.status)}</h2><p class="small chk">Checked ${fmt(o.checked)}</p><p>${esc(o.now)}</p>${o.raw?`<p style="margin-top:10px"><b>Raw materials:</b> ${esc(o.raw)}</p>`:''}
       <table class="facts2"><tbody>${o.facts.map(([a,b,c,d])=>`<tr><td>${esc(a)}<span class="small">${esc(d)}</span></td><td>${esc(b)}</td><td class="${dir(c)}">${esc(c)}</td></tr>`).join('')}</tbody></table>${o.facts.some(f=>/^Price/.test(f[0]))?'<p class="gi"><b>General information.</b> Prices come from the source and date shown. They are not quotes, and your price depends on quality, volume and place.</p>':''}${links(o.src)}</div>
       <div>${o.chart?`<h3>${esc(o.chart.title)}</h3><div class="bars" style="margin-bottom:26px">${o.chart.data.map(([y,x])=>`<div><span>${esc(y)}</span><i style="width:${x/max*100}%"></i><b>${x}</b></div>`).join('')}</div>`:''}
       <h3>What to watch</h3><ul class="watch">${o.watch.map(w=>`<li>${esc(w)}</li>`).join('')}</ul>
