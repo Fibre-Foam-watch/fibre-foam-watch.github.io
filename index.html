@@ -149,7 +149,7 @@ footer p{max-width:80ch}
 </div></header>
 
 <div class="bar"><div class="wrap">
-  <div class="tabs" role="tablist" aria-label="Content" id="tabs"></div>
+  <div class="tabs" role="tablist" aria-label="Content" id="tabs"><button type="button" role="tab" id="t-overview" data-t="overview" aria-controls="p-overview" aria-selected="true" tabindex="0">Overview<span></span></button><button type="button" role="tab" id="t-innovation" data-t="innovation" aria-controls="p-innovation" aria-selected="false" tabindex="-1">Innovation<span></span></button><button type="button" role="tab" id="t-market" data-t="market" aria-controls="p-market" aria-selected="false" tabindex="-1">Market<span></span></button><button type="button" role="tab" id="t-companies" data-t="companies" aria-controls="p-companies" aria-selected="false" tabindex="-1">Companies<span></span></button><button type="button" role="tab" id="t-recycled" data-t="recycled" aria-controls="p-recycled" aria-selected="false" tabindex="-1">Recycling<span></span></button><button type="button" role="tab" id="t-laws" data-t="laws" aria-controls="p-laws" aria-selected="false" tabindex="-1">Laws<span></span></button></div>
   <button type="button" id="copy">Copy link to this view</button>
 </div></div>
 
@@ -271,7 +271,7 @@ function head(){
   $('mats').innerHTML=chip('mat','all','All',!v.mat.size)+C.materials.map(x=>chip('mat',x.id,short(x),v.mat.has(x.id),!matOk(x.id),x.name)).join('');
   $('uses').innerHTML=chip('use','all','All',!v.use.size)+Object.entries(C.uses).map(([k,n])=>chip('use',k,n,v.use.has(k),!useOk(k))).join('');
   const count={innovation:newsList('innovation').length,market:newsList('market').length,companies:newsList('companies').length,recycled:recList().length,laws:lawList().length};
-  $('tabs').innerHTML=Object.entries(TABS).map(([k,n])=>`<button type="button" role="tab" id="t-${k}" data-t="${k}" aria-controls="p-${k}" aria-selected="${v.tab===k}" tabindex="${v.tab===k?0:-1}">${n}<span>${count[k]??''}</span></button>`).join('');
+  for(const b of $('tabs').children){const c=String(count[b.dataset.t]??''),e=b.lastElementChild;if(e.textContent!==c)e.textContent=c}
   $('recTitle').textContent=ms.length||us.length?`Recycling: ${low(t)}`:'Recycling';
   $('srcTitle').textContent=ms.length===1?`Where ${low(short(ms[0]))} ${/s$|^MMCF$/.test(short(ms[0]))?'come':'comes'} from`:ms.length>1?`Where ${ms.length>3?'these materials':and(ms.map(m=>low(short(m))))} come from`:us.length?`Where the materials for ${and(us.map(low))} come from`:'Where the materials come from';
 }
@@ -394,6 +394,8 @@ $('kinds').addEventListener('click',e=>{const b=e.target.closest('button');if(b)
 $('routes').addEventListener('click',e=>{const b=e.target.closest('button');if(b){route=b.dataset.v;recycled();$(b.id).focus({preventScroll:true})}});
 $('copy').addEventListener('click',async()=>{const u=location.href.split(/[?#]/)[0]+(query()?'?'+query():'');let t='Link copied';try{await navigator.clipboard.writeText(u)}catch(e){t='Copy the address bar'}$('copy').textContent=t;setTimeout(()=>{$('copy').textContent='Copy link to this view'},1800)});
 let w=innerWidth;addEventListener('resize',()=>{if(innerWidth!==w){w=innerWidth;fit()}});
+/* Safari can skip drawing the tabs once after a refresh: ask for one more drawing when the page has loaded */
+addEventListener('pageshow',()=>requestAnimationFrame(()=>{const t=$('tabs');t.style.opacity='.99';requestAnimationFrame(()=>{t.style.opacity=''})}));
 draw();
 }
 </script>
