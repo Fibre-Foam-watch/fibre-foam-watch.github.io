@@ -227,7 +227,7 @@ footer p{max-width:80ch}
 <p style="margin-top:10px">Amounts in other currencies are converted to euro with the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener">European Central Bank reference rate</a> of the day of the price or news.</p>
 <p style="margin-top:10px">Drafted with AI and checked before publishing. © 2026 Fibre Foam watch. All rights reserved. Independent page, not connected to any company or organisation named on it.</p></div></footer>
 
-<script src="content.js?v=76e8f49c"></script>
+<script src="content.js?v=90659ce4"></script>
 <script>
 {
 const C=window.CONTENT,$=id=>document.getElementById(id);
@@ -417,7 +417,7 @@ function usedFor(){const l=C.endUses.filter(u=>inView().some(m=>m.id===u.mat)),o
   $('useTitle').textContent=one?`What ${low(l[0].label||short(M[l[0].mat]))} ${/s$| and /.test(l[0].label||short(M[l[0].mat]))?'are':'is'} used for`:'What the materials are used for';
   $('useKey').hidden=$('useLead').hidden=!has;$('useKey').innerHTML=Object.entries(USE).filter(([k])=>l.some(u=>u.shares?.[k])).map(([k,[c,n]])=>`<span><i class="${c}"></i>${n}</span>`).join('');
   $('useRows').innerHTML=l.map(u=>`<div class="urow"><div><h3>${esc(short(M[u.mat]))}</h3>${u.label?`<div class="small">${esc(u.label)}</div>`:''}</div>
-    <div class="mid">${u.shares?`<div class="track" role="img" aria-label="${Object.entries(u.shares).map(([k,p])=>USE[k][1]+' '+p+'%').join('; ')}">${Object.entries(u.shares).map(([k,p])=>`<span class="seg ${USE[k][0]}" data-full="${USE[k][1]} ${p}%" data-c="${p}%" data-tip="${USE[k][1]} ${p}%" style="width:${p}%">${USE[k][1]}</span>`).join('')}</div>`:'<div class="small">No figures found</div>'}<span class="by"><a href="${esc(u.by?u.by[1]:TEX)}" target="_blank" rel="noopener">${esc(u.by?u.by[0]:'Textile Exchange, 2025')}</a></span></div>
+    <div class="mid">${u.shares?`<div class="track" role="img" aria-label="${Object.entries(u.shares).map(([k,p])=>USE[k][1]+' '+p+'%').join('; ')}">${Object.entries(u.shares).map(([k,p])=>`<span class="seg ${USE[k][0]}" data-full="${USE[k][1]} ${p}%" data-c="${p}%" data-tip="${USE[k][1]} ${p}%" style="width:${p}%">${USE[k][1]}</span>`).join('')}</div>`:'<div class="small">No figures found</div>'}<span class="by"><a href="${esc(u.by?u.by[1]:TEX)}" target="_blank" rel="noopener">${esc(u.by?u.by[0]:'Textile Exchange 2026, data for 2025')}</a></span></div>
     <div class="small"><b>Home:</b> ${esc(u.home)}<br>${esc(u.other)}</div></div>`).join('')}
 const TEX='https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/';
 function fit(){const g=document.createRange();for(const s of document.querySelectorAll('.seg')){const c=s.dataset.c,ok=(t,small)=>{s.textContent=t;s.classList.toggle('sm',small);g.selectNodeContents(s);return g.getBoundingClientRect().width+(small?8:17)<=s.clientWidth};
