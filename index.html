@@ -183,7 +183,7 @@ footer p{max-width:80ch}
 </div></section>
 
 <section id="p-market" role="tabpanel" aria-labelledby="t-market" hidden><div class="wrap">
-  <p class="lead">Supply, prices and trade, and news from farms.</p>
+  <p class="lead" id="mktLead">Supply, prices and trade.</p>
   <div class="regions" id="kinds" role="group" aria-label="Kind of market news"></div>
   <div id="market"></div>
 </div></section>
@@ -324,10 +324,10 @@ const cards=(all,min=10)=>{
     return `${line}<details class="month"${open?' open':''}><summary><h2>${esc(day(k+'-01').toLocaleDateString('en-GB',{month:'long',year:'numeric'}))}</h2><span class="small">${l.length} ${l.length===1?'item':'items'}</span></summary><div class="list">${l.slice(0,l.length>cap+2?cap:l.length).map(card).join('')}</div>${l.length>cap+2?`<div class="list rest" hidden>${l.slice(cap).map(card).join('')}</div><button type="button" class="restb">Show ${l.length-cap} more from ${esc(day(k+'-01').toLocaleDateString('en-GB',{month:'long'}))}</button>`:''}</details>`}).join('')};
 const showRest=d=>{const x=d.querySelector('.rest');if(x){x.hidden=false;d.querySelector('.restb').hidden=true}};
 const recent=n=>(day(C.updated)-day(n.date))/864e5<=92;
-const FARMED=['cotton','bast','wool','down','leather'];   /* the Farming button only shows for these */
+const FARMED=['cotton','bast','wool','down','leather'];   /* the Farming button, and farms in the line above it, only show for these */
 function news(){
   const farmed=inView().some(m=>FARMED.includes(m.id));if(!farmed&&kind==='farming')kind='all';
-  $('kinds').innerHTML=farmed?[['all','All'],['materials','Materials and trade'],['farming','Farming']].map(([k,n])=>chip('kin',k,n,kind===k)).join(''):'';$('kinds').hidden=!farmed;
+  $('kinds').innerHTML=farmed?[['all','All'],['materials','Materials and trade'],['farming','Farming']].map(([k,n])=>chip('kin',k,n,kind===k)).join(''):'';$('kinds').hidden=!farmed;$('mktLead').textContent=farmed?'Supply, prices and trade, and news from farms.':'Supply, prices and trade.';
   $('steps').innerHTML=[['all','All'],['research','Research'],['scaling','Scaling up']].map(([k,n])=>chip('stp',k,n,step===k)).join('');
   for(const s of ['innovation','market','companies']){
     const full=newsList(s),all=s==='market'&&kind!=='all'?full.filter(n=>(kind==='farming')===!!n.farm):s==='innovation'&&step!=='all'?full.filter(n=>(step==='scaling')===!!n.stage):full;
