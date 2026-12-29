@@ -31,7 +31,9 @@ header h1{font-size:clamp(28px,3.4vw,40px);max-width:none;white-space:nowrap;ove
 .ways{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:14px clamp(24px,4vw,56px);margin-top:18px}
 fieldset{border:0;margin:0;padding:0}legend{padding:0;font-weight:650;margin-bottom:8px}
 .pick{display:flex;flex-wrap:wrap;gap:8px}
-.pick button{color:#fff;border-color:#7c88bd;flex:0 1 auto;max-width:100%;text-align:start;line-height:1.2}
+.pick button{color:#fff;border-color:#7c88bd;flex:1 1 auto;max-width:100%;text-align:center;line-height:1.2}
+/* rows of equal length: two rows in columns when there is room, otherwise every row is stretched to the full width */
+@media(min-width:1180px){.pick{display:grid;grid-template-columns:repeat(5,auto)}#uses{grid-template-columns:repeat(3,auto)}.pick button{padding-inline:10px;white-space:nowrap}}
 .pick button:hover{border-color:#fff}
 .pick button[aria-pressed=true]{background:#fff;color:#1b2142;border-color:#fff}
 .pick button:disabled{opacity:.38;cursor:not-allowed;border-color:#5a669c}
