@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, noarchive">
+<title>Fibre Foam watch</title>
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#12131c);--ink:light-dark(#1b1d2e,#eceaf2);--soft:light-dark(#5a5d72,#a9abc0);--line:light-dark(#dcdde6,#33364a);
+--field:light-dark(#26315f,#1b2142);--field-ink:#fff;--field-soft:#c9cfec;
+--red:light-dark(#b3273a,#e4687a);--red-fill:#c4364a;--blue:light-dark(#33418a,#a9b5f5);--panel:light-dark(#f3f3f8,#1b1d2b)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:130px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--blue)}a:hover{color:var(--red)}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(30px,4.4vw,50px);line-height:1.06;font-weight:700;letter-spacing:-.02em;max-width:20ch;text-wrap:balance}
+h2{font-size:clamp(26px,3.2vw,36px);line-height:1.1;font-weight:700;letter-spacing:-.015em;text-wrap:balance}
+h3{font-size:18px;line-height:1.3;font-weight:650}
+.wrap{max-width:1180px;margin:auto;padding-inline:max(5vw,16px)}
+main{min-height:70vh}section{padding-block:clamp(24px,3vw,40px)}[hidden]{display:none!important}
+.lead{max-width:66ch;margin-top:12px;color:var(--soft)}[role=tabpanel] .lead:first-child{margin-top:0}
+/* top: the two ways in */
+header{background:var(--field);color:var(--field-ink)}
+header .wrap{padding-block:18px 24px}
+.brand{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;font-size:15px;color:var(--field-soft);margin-bottom:18px}
+.brand b{color:#fff}
+header h1{font-size:clamp(28px,3.4vw,40px);max-width:none}header .lead{color:var(--field-soft);margin-top:8px}
+.next{margin-top:6px;font-size:15px;color:var(--field-soft)}.next button{all:unset;cursor:pointer;color:#fff;font-weight:650;text-decoration:underline;text-underline-offset:3px}.next button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.ways{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:14px clamp(24px,4vw,56px);margin-top:18px}
+fieldset{border:0;margin:0;padding:0}legend{padding:0;font-weight:650;margin-bottom:8px}
+.pick{display:flex;flex-wrap:wrap;gap:8px}
+.pick button{background:transparent;color:#fff;border-color:#7c88bd;flex:0 1 auto;max-width:100%;text-align:start;line-height:1.2}
+.pick button:hover{border-color:#fff}
+.pick button[aria-pressed=true]{background:#fff;color:#1b2142;border-color:#fff;font-weight:650}
+.pick button:disabled{opacity:.38;cursor:not-allowed;border-color:#5a669c}
+/* tabs */
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:22px}
+.tabs{display:flex;gap:4px;margin-inline-end:auto}
+.tabs button{border:0;border-radius:0;background:none;color:var(--soft);font-size:16px;font-weight:600;min-height:54px;padding:3px 14px 0;border-bottom:3px solid transparent}
+.tabs button:first-child{margin-inline-start:-14px}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--red)}
+.tabs span{font-weight:400;font-size:14px;margin-inline-start:5px;color:var(--soft)}
+#copy{margin-block:5px}
+button{font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:0 13px;min-height:44px;cursor:pointer;flex:none}
+button:hover{border-color:var(--ink)}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+/* sourcing */
+.rows{margin-top:26px;border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:190px minmax(0,1fr) 230px;gap:6px 22px;align-items:center;padding-block:14px}
+summary::-webkit-details-marker{display:none}
+summary:hover h3{color:var(--red)}
+summary h3::after{content:"+";color:var(--soft);font-weight:400;margin-inline-start:8px}
+details[open] summary h3::after{content:"–"}
+.small{font-size:14px;line-height:1.4;color:var(--soft)}
+.track{display:flex;height:36px;background:var(--panel);border-radius:3px;overflow:hidden}
+.seg{display:flex;align-items:center;padding-inline:9px;font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;color:#fff;background:#4a5699;border-inline-end:2px solid var(--bg)}
+.seg:nth-child(n+3){background:#6470b0}.seg:nth-child(n+5){background:#8d97c9}.seg.cn{background:var(--red-fill)}
+.seg.bare{padding:0}
+.supply b{display:block}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 32px;padding:6px 0 24px}
+.facts dt{font-weight:650;font-size:15px}.facts dd{margin:2px 0 0;font-size:15px}
+.facts div{max-width:62ch}
+.src{font-size:14px;display:flex;flex-wrap:wrap;gap:3px 16px}
+/* news */
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(28px,5vw,64px);margin-top:8px}
+.new{background:var(--red-fill);color:#fff;font-weight:650;border-radius:4px;padding:1px 7px;margin-inline-end:4px}
+.more{margin-top:18px}.quiet{margin-top:16px;font-size:15px;color:var(--soft)}
+article{padding-block:18px;border-bottom:1px solid var(--line)}
+article p{margin-top:7px;font-size:15.5px}
+article .small{margin:0 0 4px}article .small b{color:var(--ink)}article .src{margin-top:9px}
+.why b{color:var(--red)}
+/* overview */
+.now2{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px clamp(28px,4vw,56px)}
+.now2 h2{margin-bottom:10px}.now2 h3{margin-bottom:8px}
+.facts2{width:100%;border-collapse:collapse;margin-top:18px}.facts2 td{padding:9px 14px 9px 0;border-top:1px solid var(--line);vertical-align:top;font-size:15.5px}
+.facts2 td:nth-child(2){font-weight:650}.facts2 .small{display:block}
+.up{color:var(--blue)}.down{color:var(--red)}
+.bars{display:grid;gap:5px}.bars div{display:grid;grid-template-columns:52px minmax(0,1fr) 44px;gap:10px;align-items:center;font-size:14px}.bars i{display:block;height:16px;background:var(--blue);border-radius:2px}.bars b{text-align:end;font-weight:600}
+.watch{margin:0;padding-inline-start:18px}.watch li{margin-bottom:6px;font-size:15.5px}
+.heads button,.mcard button{all:unset;cursor:pointer;color:var(--blue);font-weight:600;text-decoration:underline;text-underline-offset:3px}.heads button:hover,.mcard button:hover{color:var(--red)}
+.heads button:focus-visible,.mcard button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.heads p{padding-block:9px;border-top:1px solid var(--line);font-size:15.5px}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:0 32px;margin-top:14px}
+.mcard{padding-block:14px;border-top:1px solid var(--line)}.mcard button{font-size:18px}.mcard p{font-size:15px;margin-top:3px}
+/* recycled */
+.rec{display:grid;grid-template-columns:190px minmax(0,1fr) minmax(0,1fr);gap:8px 32px;padding-block:12px;border-bottom:1px solid var(--line)}
+.rec p{font-size:15.5px;margin-top:4px}.rec .src{margin-top:2px;font-size:13px}
+.rec.th{padding-block:0 8px;font-weight:650}
+.lvl{display:flex;align-items:center;gap:9px;font-weight:650;font-size:15.5px}
+.lvl i{display:flex;gap:3px}.lvl u{width:12px;height:12px;border-radius:2px;background:var(--line)}.lvl u.on{background:var(--blue)}
+.rt{display:none}
+h2.sub+.regions{margin-top:12px}
+/* events */
+.ev{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:26px 32px;margin-top:20px}
+.ev b{display:block;font-size:17px;color:var(--red)}.ev h3{margin-top:2px}.ev p{font-size:15.5px;margin-top:4px}
+/* legal */
+.regions{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.law summary{grid-template-columns:150px minmax(0,1fr) minmax(0,1.25fr);gap:6px 28px;align-items:start}
+.law .body{padding:0 0 20px 178px;max-width:calc(178px + 72ch)}
+.law .when b{display:block;font-size:18px;line-height:1.25}.law .soon{color:var(--red);font-weight:650}
+.law p{font-size:15.5px}.law h3+p{margin-top:3px}.law .src{margin-top:8px}
+h2.sub{font-size:22px;margin-top:44px}
+.none{padding-block:22px;color:var(--soft)}
+.held{margin:18px 0 0;display:grid;gap:14px;max-width:76ch}.held dt{font-weight:650}.held dd{margin:2px 0 0}
+footer{border-top:1px solid var(--line);padding-block:26px 44px;font-size:14px;color:var(--soft)}
+footer p{max-width:80ch}
+@media(max-width:860px){
+ .ways{grid-template-columns:minmax(0,1fr);gap:16px}.pick{gap:6px}.pick button{padding:0 11px;min-height:42px}
+ .now2{grid-template-columns:minmax(0,1fr)}.rec{grid-template-columns:minmax(0,1fr)}.rec.th{display:none}.rt{display:block;font-size:14px;color:var(--soft)}
+ .list{grid-template-columns:minmax(0,1fr)}#copy{display:none}
+ .tabs{flex:1;justify-content:space-between;gap:0;margin-inline:-6px}.tabs button,.tabs button:first-child{font-size:clamp(12.5px,3.45vw,15px);padding:4px 3px 0;margin:0}.tabs span{display:block;margin:0;font-size:13px;line-height:1.1}
+ summary{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}summary .mid{grid-column:1/-1;grid-row:2}
+ .facts{grid-template-columns:minmax(0,1fr)}
+ .law summary{grid-template-columns:minmax(0,1fr)}.law .body{padding:0 0 18px}.law .when{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.bar{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="brand"><b>Fibre Foam watch</b><span>Updated <span id="updated"></span></span></div>
+  <h1 id="title">All materials</h1>
+  <p class="lead" id="lead"></p>
+  <p class="next" id="next"></p>
+  <div class="ways">
+    <fieldset><legend>Material</legend><div class="pick" id="mats"></div></fieldset>
+    <fieldset><legend>Product category</legend><div class="pick" id="uses"></div></fieldset>
+  </div>
+</div></header>
+
+<div class="bar"><div class="wrap">
+  <div class="tabs" role="tablist" aria-label="Content" id="tabs"></div>
+  <button type="button" id="copy">Copy link to this view</button>
+</div></div>
+
+<main>
+<section id="p-overview" role="tabpanel" aria-labelledby="t-overview"><div class="wrap">
+  <div id="ov"></div>
+  <h2 class="sub" id="srcTitle"></h2>
+  <p class="lead" style="margin-top:8px">Each bar shows the largest producers, with China in red. What is measured differs and is stated under each bar. Open a row for processing countries, supply limits and data quality.</p>
+  <div class="rows" id="rows"></div>
+</div></section>
+
+<section id="p-innovation" role="tabpanel" aria-labelledby="t-innovation" hidden><div class="wrap">
+  <p class="lead">Research, institutes, conferences and pilot projects.</p>
+  <div id="innovation"></div>
+</div></section>
+
+<section id="p-business" role="tabpanel" aria-labelledby="t-business" hidden><div class="wrap">
+  <p class="lead">Market, prices and trade, and selected news from retailers, brands and product makers in large markets.</p>
+  <div class="regions" id="kinds" role="group" aria-label="Kind of business news"></div>
+  <div id="business"></div>
+</div></section>
+
+<section id="p-recycled" role="tabpanel" aria-labelledby="t-recycled" hidden><div class="wrap">
+  <h2 id="recTitle"></h2>
+  <p class="lead">Mechanical recycling tears textiles into fibre or melts plastic, and the material stays the same. Chemical recycling dissolves it or breaks it down, then builds new material from it.</p>
+  <div class="rows" id="recRows"></div>
+  <h2 class="sub">News on recycling</h2>
+  <div class="regions" id="routes" role="group" aria-label="Recycling route"></div>
+  <div id="recNews"></div>
+</div></section>
+
+<section id="p-laws" role="tabpanel" aria-labelledby="t-laws" hidden><div class="wrap">
+  <p class="lead">Laws, rules and standards. Upcoming dates come first, then open proposals, then rules already in force.</p>
+  <div class="regions" id="regions" role="group" aria-label="Region"></div>
+  <div class="rows" id="laws"></div>
+  <h2 class="sub">Left out until confirmed</h2>
+  <dl class="held" id="held"></dl>
+</div></section>
+
+<section id="p-events" role="tabpanel" aria-labelledby="t-events" hidden><div class="wrap">
+  <p class="lead">The large international fairs for materials, home textiles and furniture.</p>
+  <div class="ev" id="ev"></div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><p>Summaries are written for this page, with links to the originals. Journal papers are peer-reviewed and summarised from their abstracts. University, project and conference news is not peer-reviewed. “Why it matters” and “Next step” are suggestions, and processing countries without a figure are general industry knowledge. Nothing here is legal advice: check the official text before acting on it.</p>
+<p style="margin-top:10px">Drafted with AI and checked before publishing. © 2026 Fibre Foam watch. All rights reserved. Independent page, not connected to any company or organisation named on it.</p></div></footer>
+
+<script src="content.js"></script>
+<script>
+{
+const C=window.CONTENT,$=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const day=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const fmt=s=>day(s).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
+const links=a=>`<div class="src">${a.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join('')}</div>`;
+const useText=a=>a.length===5?'All categories':a.map(u=>C.uses[u]).join(', ');
+const none=t=>`<p class="none">${esc(t)}</p>`;
+const M=Object.fromEntries(C.materials.map(m=>[m.id,m]));
+const short=m=>m.short||m.name;
+const now=new Date();now.setHours(0,0,0,0);
+const low=s=>/^[A-Z]{2}/.test(s)?s:s.charAt(0).toLowerCase()+s.slice(1);   /* keeps MMCF in capitals */
+const TABS={overview:'Overview',innovation:'Innovation',business:'Business',recycled:'Recycled',laws:'Laws',events:'Events'};
+
+/* the view: any number of materials and categories (none = all) and one tab. Kept in the address so it can be shared or bookmarked. */
+const v={mat:new Set(),use:new Set(),tab:'overview'},regions=new Set(),more=new Set();
+const fits=(m,u)=>M[m].uses.includes(u);
+/* a button is off when nothing chosen on the other side goes with it */
+const matOk=m=>!v.use.size||[...v.use].some(u=>fits(m,u)),useOk=u=>!v.mat.size||[...v.mat].some(m=>fits(m,u));
+{
+  const old={jute:'bast',viscose:'mmcf'};
+  let q=new URLSearchParams(location.search);
+  if(!['material','category','tab'].some(k=>q.has(k))){try{q=new URLSearchParams(localStorage.getItem('tmw-view')||'')}catch(e){}}
+  for(const x of (q.get('material')||'').split(',')){const m=old[x]||x;if(m in M)v.mat.add(m)}
+  for(const u of (q.get('category')||'').split(','))if(u in C.uses&&useOk(u))v.use.add(u);
+  for(const m of [...v.mat])if(!matOk(m))v.mat.delete(m);
+  if(q.get('tab') in TABS)v.tab=q.get('tab');   /* old links to the former Sourcing tab open the overview */
+}
+const query=()=>[v.mat.size&&'material='+[...v.mat].join(','),v.use.size&&'category='+[...v.use].join(','),v.tab!=='overview'&&'tab='+v.tab].filter(Boolean).join('&');
+const and=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a.at(-1);
+
+const LAW={'All materials':'all','All textiles':['polyester','cotton','pp','bast','mmcf','wool'],Jute:['bast'],Hemp:['bast'],Linen:['bast'],...Object.fromEntries(C.materials.map(m=>[short(m),[m.id]]))};
+for(const l of C.legal){const a=l.materials.map(t=>LAW[t]);if(a.includes(undefined))console.error('Unknown material in law:',l.title);l.mats=a.includes('all')?'all':a.flat()}
+const useHit=x=>!v.use.size||x.uses.some(u=>v.use.has(u));
+const hit=x=>(!v.mat.size||x.mats==='all'||x.mats.some(m=>v.mat.has(m)))&&useHit(x);
+const inView=()=>C.materials.filter(m=>(!v.mat.size||v.mat.has(m.id))&&useHit(m));
+const srcRows=()=>C.sourcing.filter(m=>(!v.mat.size||v.mat.has(m.mat||m.id))&&useHit(m));
+const matNames=n=>n.company?[n.company,n.mats==='all'?'':n.mats.map(i=>short(M[i])).join(', ')].filter(Boolean).join('. '):n.label||(n.mats==='all'?'All materials':n.mats.map(i=>short(M[i])).join(', '));
+
+$('updated').textContent=fmt(C.updated);
+const REG=[...new Set(C.legal.map(l=>l.region))].sort();
+$('held').innerHTML=C.held.map(([t,d])=>`<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join('');
+
+const rank=l=>!l.date?1:day(l.date)>=now?0:2;
+const lawList=()=>C.legal.filter(hit).sort((a,b)=>rank(a)-rank(b)||(rank(a)===0?day(a.date)-day(b.date):rank(a)===2?day(b.date)-day(a.date):0));
+const newsList=s=>C.news.filter(n=>n.stream===s&&hit(n)).sort((a,b)=>(a.background?1:0)-(b.background?1:0)||day(b.date)-day(a.date));
+const evList=()=>C.events.filter(e=>hit(e)&&day(e.until)>=now).sort((a,b)=>day(a.date)-day(b.date));
+let route='all',kind='all';
+const recList=()=>C.news.filter(n=>n.route&&hit(n)).sort((a,b)=>(a.background?1:0)-(b.background?1:0)||day(b.date)-day(a.date));
+
+const chip=(k,id,name,on,dis)=>`<button type="button" id="${k}-${id.replace(/\W/g,'_')}" data-k="${k}" data-v="${esc(id)}" aria-pressed="${on}"${dis?' disabled title="Does not go with the current choice"':''}>${esc(name)}</button>`;
+function head(){
+  const ms=C.materials.filter(m=>v.mat.has(m.id)),us=Object.keys(C.uses).filter(u=>v.use.has(u)).map(u=>C.uses[u]),list=inView(),rows=srcRows();
+  const cap=t=>t.charAt(0).toUpperCase()+t.slice(1);
+  const mt=ms.length===1?(us.length?short(ms[0]):ms[0].name):ms.length>3?`${ms.length} materials`:and(ms.map((m,i)=>i?low(short(m)):short(m)));
+  const t=ms.length?mt+(us.length?' in '+and(us.map(low)):''):us.length?cap(and(us.map(low))):'All materials';
+  $('title').textContent=t;document.title=(ms.length||us.length?t+' | ':'')+'Fibre Foam watch';
+  $('lead').textContent=ms.length&&ms.length<=3?'Supply: '+rows.map(x=>(rows.length>1?low(x.name)+' ':'')+low(x.supply)).join(', ')+'.'+(rows.length===1?' '+rows[0].supplyNote:''):ms.length||us.length?`${list.length} materials: ${list.map(x=>low(short(x))).join(', ')}.`:'Filter by material, by product category or by both. You can choose more than one of each.';
+  const nx=lawList().find(l=>rank(l)===0&&!l.dateText&&!(ms.length&&l.noDeadline&&ms.every(m=>l.noDeadline.includes(m.id))));
+  $('next').innerHTML=nx?`Next legal date: ${esc(fmt(nx.date))}, <button type="button" id="goLaw">${esc(nx.title)}</button>`:'';
+  $('mats').innerHTML=chip('mat','all','All',!v.mat.size)+C.materials.map(x=>chip('mat',x.id,x.name,v.mat.has(x.id),!matOk(x.id))).join('');
+  $('uses').innerHTML=chip('use','all','All',!v.use.size)+Object.entries(C.uses).map(([k,n])=>chip('use',k,n,v.use.has(k),!useOk(k))).join('');
+  const count={innovation:newsList('innovation').length,business:newsList('business').length,recycled:recList().length,laws:lawList().length,events:evList().length};
+  $('tabs').innerHTML=Object.entries(TABS).map(([k,n])=>`<button type="button" role="tab" id="t-${k}" data-t="${k}" aria-controls="p-${k}" aria-selected="${v.tab===k}" tabindex="${v.tab===k?0:-1}">${n}<span>${count[k]??''}</span></button>`).join('');
+  $('recTitle').textContent=ms.length||us.length?`Recycling: ${low(t)}`:'Less than 1% of all fibre is made from old textiles';
+  $('srcTitle').textContent=ms.length===1?`Where ${low(short(ms[0]))} ${/s$|^MMCF$/.test(short(ms[0]))?'come':'comes'} from`:ms.length>1?`Where ${ms.length>3?'these materials':and(ms.map(m=>low(short(m))))} come from`:us.length?`Where the materials for ${and(us.map(low))} come from`:'Where the materials come from';
+}
+const fresh=n=>n.added===C.updated&&C.updated!==C.first;
+const card=n=>`<article>
+      <div class="small">${fresh(n)?'<span class="new">New</span> ':''}<b>${esc(matNames(n))}</b>. ${esc(n.kind)}, ${esc(n.dateText||fmt(n.date))}${n.region?', '+esc(n.region):''}${n.background?'. Background':''}</div>
+      <h3>${esc(n.title)}</h3><p>${esc(n.what)}</p><p class="why"><b>Why it matters:</b> ${esc(n.why)}</p>
+      ${n.open?`<p><b>Still open:</b> ${esc(n.open)}</p>`:''}
+      <div class="small" style="margin-top:8px">Next step: ${esc(low(n.next))}. ${esc(useText(n.uses))}</div>${links(n.src)}</article>`;
+const cards=(all,key,max=10)=>{const list=more.has(key)?all:all.slice(0,max);return `<div class="list">${list.map(card).join('')}</div>${all.length>list.length?`<button type="button" class="more" data-more="${key}">Show all ${all.length}</button>`:''}`};
+function news(){
+  for(const s of ['innovation','business']){
+    const biz=s==='business',full=newsList(s),all=biz&&kind!=='all'?full.filter(n=>!!n.company===(kind==='companies')):full;
+    if(biz)$('kinds').innerHTML=[['all','All'],['materials','Materials and trade'],['companies','Companies']].map(([k,n])=>chip('kin',k,n,kind===k)).join('');
+    const quiet=biz&&kind==='companies'?[]:inView().filter(m=>!all.some(n=>n.mats!=='all'&&n.mats.includes(m.id)&&!n.background)).map(m=>low(short(m)));
+    $(s).innerHTML=(all.length?cards(all,s):none(biz&&kind==='companies'?'No company news for this choice. Company news is sorted by product category, so try it without a material.':'No news for this choice.'))+(quiet.length?`<p class="quiet">Nothing recent: ${esc(quiet.join(', '))}.</p>`:'');
+  }
+}
+const LEVEL=['Not found','Laboratory','Pilot','Early commercial','Commercial'];
+function recycled(){
+  const cell=(name,[l,t])=>`<div><span class="rt">${name}</span><div class="lvl">${l?`<i aria-hidden="true">${[1,2,3,4].map(x=>`<u${x<=l?' class="on"':''}></u>`).join('')}</i>`:''}${LEVEL[l]}</div><p>${esc(t)}</p></div>`;
+  $('recRows').innerHTML='<div class="rec th" aria-hidden="true"><span></span><span>Mechanical</span><span>Chemical</span></div>'+C.recycling.filter(x=>inView().includes(M[x.mat])).map(x=>`<div class="rec"><div><h3>${esc(short(M[x.mat]))}</h3><div><b>${esc(x.share)}</b></div><div class="small">${esc(x.shareNote)}</div>${links(x.src)}</div>${cell('Mechanical',x.mech)}${cell('Chemical',x.chem)}</div>`).join('');
+  const all=recList(),list=all.filter(n=>route==='all'||n.route===route||n.route==='general');
+  $('routes').innerHTML=[['all','All'],['mechanical','Mechanical'],['chemical','Chemical']].map(([k,n])=>chip('rou',k,n,route===k)).join('');
+  $('recNews').innerHTML=list.length?cards(list,'recycled',4):none('No recycling news for this choice.');
+}
+/* overview: a start page for one material, or a list of cards for several */
+const dir=t=>/^Up/.test(t)?'up':/^Down/.test(t)?'down':'';
+const headline=(n,who)=>`<p><button type="button" data-go="${n.stream}" data-title="${esc(n.title)}">${esc(n.title)}</button><span class="small" style="display:block">${esc(who||TABS[n.stream])}, ${esc(n.dateText||fmt(n.date))}</span></p>`;
+const companies=()=>{const l=v.use.size?newsList('business').filter(n=>n.company).slice(0,5):[];return l.length?`<h2 class="sub">Company news</h2><div class="heads">${l.map(n=>headline(n,n.company)).join('')}</div>`:''};
+function overview(){
+  const ids=inView().map(m=>m.id),list=C.overview.filter(o=>ids.includes(o.mat));
+  if(list.length===1){
+    const o=list[0],m=M[o.mat],news=[...newsList('business').slice(0,2),...newsList('innovation').slice(0,2)].filter(n=>n.mats!=='all'),max=o.chart?Math.max(...o.chart.data.map(d=>d[1])):0;
+    $('ov').innerHTML=`<div class="now2"><div><h2>${esc(o.status)}</h2><p>${esc(o.now)}</p>${o.raw?`<p style="margin-top:10px"><b>Raw materials:</b> ${esc(o.raw)}</p>`:''}
+      <table class="facts2"><tbody>${o.facts.map(([a,b,c,d])=>`<tr><td>${esc(a)}<span class="small">${esc(d)}</span></td><td>${esc(b)}</td><td class="${dir(c)}">${esc(c)}</td></tr>`).join('')}</tbody></table>${links(o.src)}</div>
+      <div>${o.chart?`<h3>${esc(o.chart.title)}</h3><div class="bars" style="margin-bottom:26px">${o.chart.data.map(([y,x])=>`<div><span>${esc(y)}</span><i style="width:${x/max*100}%"></i><b>${x}</b></div>`).join('')}</div>`:''}
+      <h3>What to watch</h3><ul class="watch">${o.watch.map(w=>`<li>${esc(w)}</li>`).join('')}</ul>
+      <h3 style="margin-top:24px">Latest news</h3><div class="heads">${news.map(headline).join('')||'<p>Nothing recent.</p>'}</div></div></div>`;
+  }else $('ov').innerHTML=`<h2>Where the materials stand</h2><div class="mgrid">${list.map(o=>`<div class="mcard"><button type="button" data-mat="${o.mat}">${esc(short(M[o.mat]))}</button><p><b>${esc(o.status)}</b></p>${o.facts.slice(0,2).map(([a,b,c])=>`<p>${esc(a)}: ${esc(b)}. <span class="${dir(c)}">${esc(c)}</span></p>`).join('')}</div>`).join('')}</div>`+companies();
+}
+$('ov').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.mat){v.mat.clear();v.mat.add(b.dataset.mat);more.clear();draw();scrollTo({top:0,behavior:'instant'})}
+  else{kind='all';more.add(b.dataset.go);news();tab(b.dataset.go);const h=[...document.querySelectorAll('#'+b.dataset.go+' h3')].find(x=>x.textContent===b.dataset.title);if(h)h.scrollIntoView({block:'center'})}
+});
+function sourcing(){
+  const list=srcRows();
+  $('rows').innerHTML=list.map(m=>{
+    const segs=m.shares.map(([c,p],i)=>{const lab=i===0?m.leadLabel:`${c} ${Math.round(p)}%`;
+      return `<span class="seg${c==='China'?' cn':''}" data-full="${esc(lab)}" data-c="${esc(c)}" style="width:${p}%" title="${esc(c)} ${p}%">${esc(lab)}</span>`}).join('');
+    return `<details id="m-${m.id}"${list.length===1?' open':''}><summary>
+      <div><h3>${esc(m.name)}</h3><div class="small">${esc(m.volume)}</div></div>
+      <div class="mid"><div class="track">${segs}</div><div class="small">${esc(m.measure)}</div></div>
+      <div class="supply small"><b style="color:var(--ink)">${esc(m.supply)}</b>${esc(m.supplyNote)}</div></summary>
+      <dl class="facts">
+      <div><dt>Grown or made in</dt><dd>${esc(m.made)}</dd></div>
+      <div><dt>Processed in</dt><dd>${esc(m.processed)}</dd></div>
+      <div><dt>What limits supply</dt><dd>${esc(m.limits)}</dd></div>
+      <div><dt>Dependence on few countries: ${esc(low(m.concentration))}</dt><dd>${m.shares.length>1?esc(m.shares.map(([c,p])=>`${c} ${Math.round(p)}%`).join(', '))+'.':'Only the leading country has a usable figure.'}</dd></div>
+      <div><dt>Data quality: ${esc(low(m.quality))}</dt><dd>${esc(m.qualityNote)}</dd></div>
+      <div><dt>Used in</dt><dd>${esc(useText(m.uses))}</dd></div>
+      <div>${links(m.src)}</div></dl></details>`}).join('');
+}
+/* show the full label, else the country name, else nothing, so no label is ever cut off */
+function fit(){for(const s of document.querySelectorAll('.seg')){s.classList.remove('bare');s.textContent=s.dataset.full;if(s.scrollWidth>s.clientWidth)s.textContent=s.dataset.c;if(s.scrollWidth>s.clientWidth){s.textContent='';s.classList.add('bare')}}}
+function laws(){
+  $('regions').innerHTML=chip('reg','all','All regions',!regions.size)+REG.map(x=>chip('reg',x,x,regions.has(x))).join('');
+  const list=lawList().filter(l=>!regions.size||regions.has(l.region));
+  $('laws').innerHTML=list.map(l=>{
+    const n=l.date&&!l.dateText?Math.round((day(l.date)-now)/864e5):null;
+    const soon=n!==null&&n>=0&&n<=90?`<span class="small soon">${n===0?'today':n===1?'tomorrow':`in ${n} days`}</span>`:'';
+    const status=l.status==='Adopted'&&l.dateLabel==='Applies from'&&day(l.date)<=now?'In force':l.status;
+    return `<details class="law"><summary><div class="when"><span class="small">${esc(l.dateLabel)}</span><b>${esc(l.dateText||fmt(l.date))}</b>${soon}</div>
+      <div><h3>${esc(l.title)}</h3><p class="small">${esc(l.region)}. ${esc(status)}</p></div><p>${esc(l.why)}</p></summary>
+      <div class="body"><p>${esc(l.what)}</p><p class="small" style="margin-top:7px">${esc(l.materials.join(', '))}. ${esc(useText(l.uses))}. ${l.check==='official'?'Checked against the official source':'From a secondary source'}.</p>${links(l.src)}</div></details>`}).join('')||none('No laws or standards match this choice of region.');
+}
+function events(){
+  $('ev').innerHTML=evList().map(e=>`<div><b>${esc(e.dateText)}</b><h3>${esc(e.title)}</h3><div class="small">${esc(e.place)}</div><p>${esc(e.what)}</p>${links(e.src)}</div>`).join('')||none('No upcoming events listed for this view.');
+}
+function save(){const q=query();try{localStorage.setItem('tmw-view',q)}catch(e){}try{history.replaceState(null,'',q?'?'+q:location.pathname)}catch(e){}}
+function tab(t,focus){
+  v.tab=t;
+  for(const b of $('tabs').children){const on=b.dataset.t===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;if(on&&focus)b.focus({preventScroll:true})}
+  for(const k in TABS)$('p-'+k).hidden=k!==t;
+  if(t==='overview')fit();
+  const top=document.querySelector('header').offsetHeight;if(scrollY>top)scrollTo({top,behavior:'instant'});
+  save();
+}
+function draw(){head();overview();news();recycled();sourcing();laws();events();tab(v.tab)}
+const flip=(set,x)=>{if(x==='all')set.clear();else if(set.has(x))set.delete(x);else set.add(x)};
+document.querySelector('.ways').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;flip(v[k],b.dataset.v);
+  /* drop choices on the other side that no longer go with anything */
+  if(k==='mat'){for(const u of [...v.use])if(!useOk(u))v.use.delete(u)}else for(const m of [...v.mat])if(!matOk(m))v.mat.delete(m);
+  more.clear();draw();$(b.id).focus({preventScroll:true});
+});
+$('regions').addEventListener('click',e=>{const b=e.target.closest('button');if(b){flip(regions,b.dataset.v);laws();$(b.id).focus({preventScroll:true})}});
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)tab(b.dataset.t)});
+$('tabs').addEventListener('keydown',e=>{const k=Object.keys(TABS),i=k.indexOf(v.tab),n={ArrowRight:(i+1)%k.length,ArrowLeft:(i+k.length-1)%k.length,Home:0,End:k.length-1}[e.key];if(n!==undefined){e.preventDefault();tab(k[n],true)}});
+$('next').addEventListener('click',e=>{if(e.target.id==='goLaw'){regions.clear();laws();tab('laws');const d=[...$('laws').querySelectorAll('details')].find(x=>x.querySelector('h3').textContent===e.target.textContent);if(d){d.open=true;d.scrollIntoView({block:'center'})}}});
+document.querySelector('main').addEventListener('click',e=>{const b=e.target.closest('[data-more]');if(b){more.add(b.dataset.more);news();recycled()}});
+$('kinds').addEventListener('click',e=>{const b=e.target.closest('button');if(b){kind=b.dataset.v;news();$(b.id).focus({preventScroll:true})}});
+$('routes').addEventListener('click',e=>{const b=e.target.closest('button');if(b){route=b.dataset.v;recycled();$(b.id).focus({preventScroll:true})}});
+$('copy').addEventListener('click',async()=>{const u=location.href.split(/[?#]/)[0]+(query()?'?'+query():'');let t='Link copied';try{await navigator.clipboard.writeText(u)}catch(e){t='Copy the address bar'}$('copy').textContent=t;setTimeout(()=>{$('copy').textContent='Copy link to this view'},1800)});
+let w=innerWidth;addEventListener('resize',()=>{if(innerWidth!==w){w=innerWidth;fit()}});
+draw();
+}
+</script>
+</body>
+</html>
