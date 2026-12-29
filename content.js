@@ -39,7 +39,7 @@ window.CONTENT = {
       facts: [["Production, Asia-Pacific", "About 2.7 million t", "Up slightly in a year", "2025, calculated from industry shares"], ["Production, Europe, Middle East, Africa", "2 million t", "Flat", "2025"], ["Production, China", "About 1.5 million t", "Largest in Asia", "2025, calculated from industry shares"], ["Key chemical TDI", "China, about 55%", "High dependence", "Share of world capacity"], ["Recycled share", "No figure", "Unknown", "No global data found"]],
       now: "Flexible polyurethane foam is made close to where it is used, so there is no single world market for it. The chemicals behind it are global, and more than half of the capacity is in China. Demand in Europe is weak, while Asia grows. Recycled polyol from old mattresses is available from a few suppliers.",
       raw: "Typical foam is made from about 60–70% polyols and 25–35% TDI by weight, plus a little water and additives. The shares change with density and firmness. Memory foam often uses MDI instead of TDI.",
-      watch: ["California's ban on fibreglass in mattresses and furniture from 1 January 2027", "The UK decision on replacing the open-flame test", "Share of recycled polyol that suppliers can offer without losing durability"],
+      watch: ["Possible EU duties on mattresses from China and Türkiye in 2027", "California's ban on fibreglass in mattresses and furniture from 1 January 2027", "The UK decision on replacing the open-flame test", "Share of recycled polyol that suppliers can offer without losing durability"],
       src: [["IAL Consultants, Asia", "https://news.ialconsultants.com/post/asia-pacific-s-growing-polyurethane-production-china-at-the-forefront"], ["PU Magazine", "https://www.pu-magazine.com/pu/news/meldungen/20250630_IAL.php"], ["IAL Consultants", "https://news.ialconsultants.com/post/the-evolving-landscape-of-rigid-and-flexible-polyurethane-foams-in-emea"], ["PUdaily", "https://www.pudaily.com/news/64354/the-global-south-pivot-decoding-chinas-pu-export-surge"]] },
     { mat: "cotton", status: "Tightening, prices up",
       facts: [["World crop", "25.2 million t", "Down 5% in a year", "2026/27 forecast"], ["World stocks", "14.7 million t", "Down 9% in a year", "End of 2026/27"], ["Price, New York futures", "84 US cents per lb", "Up 30% in a year", "29 Dec 2026"], ["Used in home textiles", "About 16%", "4 million t a year", "2025, read from a chart"], ["Recycled share", "1%", "Very low", "2025"]],
@@ -764,6 +764,195 @@ window.CONTENT = {
       why: "Wayfair is taking market share from other US sellers of home goods.",
       next: "Monitor", added: "2026-12-29",
       src: [["Wayfair, SEC filing", "https://www.sec.gov/Archives/edgar/data/0001616707/000161670726000195/a2026-11x04ex991.htm"]]
+    },
+    /* ---------- older news, added so that new readers see what the page covers */
+    {
+      stream: "business", kind: "Trade", date: "2026-11-27", region: "EU", mats: ["foam"], uses: ["mattress"],
+      title: "EU opens dumping case on mattresses",
+      what: "The European Commission is investigating mattresses from China and Türkiye. European producers say the EU market share of Chinese mattresses rose from 5% to 17%, and that their own fell from 87% to 74%. Provisional duties are possible within eight months.",
+      why: "Mattresses from China and Türkiye may get more expensive in the EU during 2027. Duties could also be charged on earlier imports.",
+      open: "The figures come from the complaint and have not been confirmed.",
+      next: "Request data", added: "2026-12-29",
+      src: [["Official Journal", "https://eur-lex.europa.eu/eli/C/2026/6281/oj/eng"], ["PUdaily", "https://www.pudaily.com/news/68545/from-polyols-to-mattresses-europe-expands-its-anti-dumping-offensive"]]
+    },
+    {
+      stream: "business", kind: "Capacity", date: "2026-11-26", region: "Asia", mats: ["polyester"], uses: ["home", "mattress", "bedding", "sofas"],
+      title: "Plan for Chinese enzyme recycling plant dropped", route: "chemical",
+      what: "Carbios and the Chinese polyester producer Wankai ended their partnership. It was to build China's first industrial plant that recycles polyester with enzymes. Wankai wants to focus on new polyester.",
+      why: "Another large recycling plan is gone. Enzyme recycling at scale moves further away.",
+      open: "Read in the trade press, which cites a Carbios statement.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Polyestertime", "https://www.polyestertime.com/carbios-wankai-pet-biorecycling-collapse/"]]
+    },
+    {
+      stream: "business", kind: "Prices", date: "2026-11-25", region: "Asia", mats: ["polyester"], uses: ["home", "mattress", "bedding", "sofas"],
+      title: "Polyester prices fall across Asia in November",
+      what: "In two weeks the raw material paraxylene fell about 11% and PTA up to 9.6%. Filament yarn fell by up to 7.4%. Lower oil prices and weak demand from weaving mills were the main reasons.",
+      why: "Shows how quickly polyester follows the oil price.",
+      open: "Staple fibre prices rose again in December.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Polyestertime", "https://www.polyestertime.com/polyester-chain-prices-fall-asia-markets/"]]
+    },
+    {
+      stream: "business", kind: "Supply deal", date: "2026-11-16", region: "North America", mats: ["pp"], uses: ["rug", "sofas"],
+      title: "PureCycle secures old polypropylene for three years", route: "general",
+      what: "The US recycler signed a three-year contract with waste company WM for about 2 million pounds of polypropylene bales a month, roughly 11,000 tonnes a year.",
+      why: "Steady supply of waste is a condition for recycled polypropylene of high purity.",
+      open: "The sources are mainly packaging. Use in carpet yarn was not mentioned.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Resource Recycling", "https://resource-recycling.com/plastics/2026/11/16/purecycle-wm-sign-rare-3-year-bales-contract/"]]
+    },
+    {
+      stream: "business", kind: "Capacity", date: "2026-11-19", region: "EU", mats: ["bast"], label: "Linen and hemp", uses: ["home", "sofas"],
+      title: "Large flax and hemp spinning mill opens in Portugal",
+      what: "Nau Verde in Santo Tirso was due to open on 26 November. The €30 million mill belongs to four Portuguese companies and China's Kingdom Holdings, and is described as the largest of its kind in Europe.",
+      why: "Brings a step back to Europe that now happens mostly in Asia: spinning flax and hemp into yarn.",
+      open: "The article appeared before the opening. Volumes were not given.",
+      next: "Request data", added: "2026-12-29",
+      src: [["FashionNetwork", "https://ww.fashionnetwork.com/news/Nau-verde-to-inaugurate-a-textile-factory-in-portugal-the-largest-of-its-kind-in-europe,1886712.html"]]
+    },
+    {
+      stream: "business", kind: "Trade", date: "2026-12-11", region: "Global", mats: ["leather"], uses: ["sofas"],
+      title: "Brazil's leather exports fall 18% in November",
+      what: "Exports were worth $79.4 million. From January to November the total was $979.5 million, 5.5% less than a year earlier.",
+      why: "Another sign that demand for leather stays weak worldwide.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Abrameq (Portuguese)", "https://www.abrameq.com.br/post/exporta%C3%A7%C3%B5es-de-couro-do-brasil-seguem-em-queda"]]
+    },
+    {
+      stream: "business", kind: "Market", date: "2026-10-06", region: "EU", mats: ["polyester", "foam", "leather"], uses: ["sofas"],
+      title: "European sofa market grows in price, not volume",
+      what: "Research institute CSIL puts retail sales of upholstered furniture at about €40 billion in 2025. Value is up more than 20% since 2019, but the number of pieces is only back at the level before the pandemic.",
+      why: "Growth comes from higher prices. Demand for foam, covers and leather has not grown with it.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["InteriorDaily on CSIL", "https://www.interiordaily.com/article/9880339/"]]
+    },
+    {
+      stream: "business", kind: "Capacity", date: "2026-07-06", region: "Asia", mats: ["foam"], uses: ["mattress", "sofas"],
+      title: "South Korean firm plans foam recycling plant", route: "chemical",
+      what: "KPX Chemical will turn soft foam scrap into recycled polyol with technology from the German company H&S. Operations are planned from June 2027. The company says it can replace up to 30% of new polyol.",
+      why: "Would be the first use of this German technology in Asia.",
+      open: "All figures come from the company.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["BedTimes", "https://bedtimesmagazine.com/2026/07/kpx-chemical-chinyang-polyurethane-co-ltd-enter-flexible-polyurethane-recycling-business/"]]
+    },
+    {
+      stream: "business", company: "Lenzing", kind: "Results", date: "2026-11-05", region: "EU", mats: ["mmcf"], uses: ["home", "bedding"],
+      title: "Lenzing earns more on fewer standard fibres",
+      what: "Sales for January to September fell 2.3% to €1.93 billion, while adjusted profit (EBITDA) stayed at €353 million. The company is cutting capacity for standard fibres on purpose.",
+      why: "Standard viscose from Europe is becoming scarcer, and Lenzing concentrates on branded fibres.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Lenzing press release", "https://www.finanzwire.com/press-release/lenzing-ag-etr-lenzing-improves-profitability-in-the-first-nine-months-of-2026-KnmmpsstYhT"]]
+    },
+    {
+      stream: "business", company: "Hilding Anders", kind: "Closure", date: "2026-11-30", region: "EU", mats: [], uses: ["mattress"],
+      title: "Hilding Anders also stops in Italy",
+      what: "The mattress factory in Pove del Grappa with 48 employees is heading for liquidation. Orders had fallen, and much of the production had already moved to Croatia.",
+      why: "Part of a wider retreat: the Belgian factory followed in December.",
+      open: "The outcome of the court hearing was not reported.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["InteriorDaily", "https://www.interiordaily.com/article/9897533/"]]
+    },
+    {
+      stream: "business", company: "A.H. Beard", kind: "Investment", date: "2026-11-09", region: "Australia", mats: [], uses: ["mattress"],
+      title: "Investor rescues Australian mattress maker A.H. Beard",
+      what: "Softide Investment is recapitalising the 127-year-old company after a period in administration. Production in Australia and more than 200 jobs continue.",
+      why: "Mattress makers are under pressure outside Europe too.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["BedTimes", "https://bedtimesmagazine.com/2026/11/a-h-beard-secures-investment-to-continue-127-years-of-australian-manufacturing/"]]
+    },
+    {
+      stream: "business", company: "Belysse", kind: "Results", date: "2026-10-26", region: "EU", mats: [], uses: ["rug"],
+      title: "Belysse grows in the USA and shrinks in Europe",
+      what: "The Belgian carpet maker reports third-quarter sales of €64.4 million, up 6.3%. Sales rose 19.6% in the USA and fell 13.9% in Europe.",
+      why: "Carpet demand in Europe stays weak, and producers move their focus to the USA.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["InteriorDaily", "https://www.interiordaily.com/article/9886160/"]]
+    },
+    {
+      stream: "business", company: "Tarkett", kind: "Product range", date: "2026-11-16", region: "North America", mats: [], uses: ["rug"],
+      title: "Tarkett cuts its range for homes in the USA",
+      what: "The flooring group will keep mainly carpet and hard flooring for its core distributors. It names higher material costs, energy prices and low home sales.",
+      why: "Fewer suppliers for carpets in private homes in the USA.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Floor Covering News", "https://www.fcnews.net/2026/11/tarkett-scales-back-residential-flooring-offerings/"]]
+    },
+    {
+      stream: "business", company: "Mohawk", kind: "Prices", date: "2026-10-06", region: "North America", mats: [], uses: ["rug"],
+      title: "Mohawk announces price rise of up to 7%",
+      what: "The increase covers all flooring, including carpet, for shipments from 4 January 2027. Mohawk names raw materials, transport, energy and labour.",
+      why: "A signal for carpet prices in 2027, as Mohawk is one of the largest producers.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["InteriorDaily", "https://www.interiordaily.com/article/9880328/"]]
+    },
+    {
+      stream: "business", company: "Pacific Lifestyle", kind: "Acquisition", date: "2026-10-30", region: "UK", mats: [], uses: ["home"],
+      title: "Pacific Lifestyle buys home textiles brand Walton & Co",
+      what: "The British family business takes over the brand and its product ranges. Walton & Co goes back to 1785 and supplies shops across the UK.",
+      why: "Small home textiles brands in the UK are being bought up.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["InteriorDaily", "https://www.interiordaily.com/article/9887889/"]]
+    },
+    {
+      stream: "business", company: "Westbridge", kind: "Closure", date: "2026-11-06", region: "UK", mats: [], uses: ["sofas"],
+      title: "British sofa maker Westbridge closes for good",
+      what: "Westbridge made sofas for Marks & Spencer, John Lewis and Next. It went into administration in March, and all of its about 297 employees have now lost their jobs.",
+      why: "UK shops have lost a local sofa supplier.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["InteriorDaily", "https://www.interiordaily.com/article/9890223/"]]
+    },
+    {
+      stream: "business", company: "Gruber Polstermöbel", kind: "Closure", date: "2026-10-07", region: "EU", mats: [], uses: ["sofas"],
+      title: "German sofa maker Gruber stops after 99 years",
+      what: "The family business in Sonnefeld with 85 employees ends production after no investor was found.",
+      why: "Shows how hard the market is for small European sofa makers.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["InteriorDaily", "https://www.interiordaily.com/article/9880058/"]]
+    },
+    {
+      stream: "innovation", kind: "Pilot project", date: "2026-11-23", region: "North America", mats: ["polyester", "cotton"], uses: ["home"],
+      title: "Automatic sorting for old textiles in North Carolina", route: "general",
+      what: "New machines will identify the fibre mix and colour of used textiles with infrared light. They should start in early 2027 and could sort up to 16 million kg a year.",
+      why: "Sorting by fibre is the step that textile recycling still lacks.",
+      open: "The volume is the maximum capacity, not a plan.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Just Style", "https://www.just-style.com/news/north-carolina-textile-sorting/"]]
+    },
+    {
+      stream: "innovation", kind: "Product launch", date: "2026-11-19", region: "North America", mats: ["cotton"], uses: ["home"],
+      title: "Recycled long-staple cotton with proof of origin", route: "mechanical",
+      what: "Recycler Recover and the US cotton organisation Supima will turn Pima cotton waste into fibre that can be traced with digital and laboratory methods.",
+      why: "Longer fibres could allow finer yarns with recycled cotton.",
+      open: "It is made for clothing first. Yarn data were not published.",
+      next: "Request data", added: "2026-12-29",
+      src: [["Polyestertime", "https://www.polyestertime.com/recycled-supima-cotton-circularity/"]]
+    },
+    {
+      stream: "innovation", kind: "Pilot project", date: "2026-11-18", region: "Asia", mats: ["polyester"], uses: ["home"],
+      title: "Korean city turns old banners into textiles", route: "chemical",
+      what: "SK Chemicals and the city of Seogwipo will break used polyester banners down chemically and make new banners, clothing and uniforms from them. Trials started in November.",
+      why: "A clean, known source of polyester textile waste makes chemical recycling easier.",
+      open: "No volumes were given.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Renewable Carbon News", "https://renewable-carbon.eu/news/sk-chemicals-signs-waste-banner-recycling-agreement-with-seogwipo-city-to-supply-banners-and-textile-products/"]]
+    },
+    {
+      stream: "innovation", kind: "Journal paper", date: "2026-11-24", mats: ["foam"], uses: ["mattress", "sofas"],
+      title: "Catalyst breaks down soft foam without leaving residue", route: "chemical",
+      what: "Researchers split flexible foam with hot water at 150 °C. Ammonium bicarbonate worked well as a catalyst and leaves no traces behind.",
+      why: "Residues of catalysts often make recycled foam material hard to use.",
+      open: "A first proof of concept in the laboratory.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Sustainability & Circularity NOW", "https://doi.org/10.1055/a-3010-5870"]]
+    },
+    {
+      stream: "innovation", kind: "Journal paper", date: "2026-10-22", mats: ["mmcf"], uses: ["home"],
+      title: "Review: new solvents could replace the viscose process",
+      what: "The review compares today's spinning methods with ionic liquids, which dissolve cellulose and can be recovered. Old textiles and paper can also serve as raw material.",
+      why: "Most MMCF is still made with the viscose process, which needs many chemicals and much water and energy.",
+      open: "Costs at industrial scale are not settled.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Materials", "https://doi.org/10.3390/ma19204425"]]
     }
   ],
 
@@ -811,7 +1000,7 @@ window.CONTENT = {
   /* ------------------------------------------------ EVENTS AHEAD: only the large international ones.
      until = last day of the last edition, so a card with two editions stays until both are over */
   events: [
-    { date: "2027-01-12", until: "2027-01-15", dateText: "12–15 January 2027", place: "Frankfurt, Germany", title: "Heimtextil", what: "The largest home textiles fair worldwide.", mats: ["polyester", "cotton", "bast", "down", "mmcf", "wool"], uses: ["home", "bedding", "sofas"], src: [["Heimtextil", "https://heimtextil.messefrankfurt.com/frankfurt/en.html"]] },
+    { date: "2027-01-12", until: "2027-01-15", dateText: "12–15 January 2027", place: "Frankfurt, Germany", title: "Heimtextil", what: "The largest home textiles fair worldwide. More room for bedding, mattresses and sleep in 2027.", mats: ["polyester", "cotton", "bast", "down", "mmcf", "wool"], uses: ["home", "bedding", "sofas"], src: [["Heimtextil", "https://heimtextil.messefrankfurt.com/frankfurt/en.html"]] },
     { date: "2027-02-17", until: "2027-02-20", dateText: "17–20 February 2027", place: "New Delhi, India", title: "Bharat Tex", what: "India's global textile expo, from fibre to finished products.", mats: ["polyester", "cotton", "bast", "mmcf", "wool"], uses: ["home", "rug", "bedding"], src: [["Embassy of India", "https://www.indianembassynetherlands.gov.in/section/forthcomming/4th-edition-of-bharat-tex-the-global-textile-expo-at-bharat-mandapam-pragati-maidan-new-delhi-from-17-to-20-february-2027/"]] },
     { date: "2027-02-23", until: "2027-02-25", dateText: "23–25 February 2027", place: "Milan, Italy", title: "Lineapelle", what: "International fair for leather and materials.", mats: ["leather"], uses: ["sofas"], src: [["Lineapelle", "https://www.lineapelle-fair.it/en/lineapelle-fair"]] },
     { date: "2027-03-10", until: "2027-08-27", dateText: "10–12 March and 25–27 August 2027", place: "Shanghai, China", title: "Intertextile Shanghai Home Textiles", what: "Asia's leading home textiles fair. The August edition is the larger one.", mats: ["polyester", "cotton", "bast", "down", "mmcf", "wool"], uses: ["home", "bedding", "sofas"], src: [["Spring edition", "https://intertextile-shanghai-hometextiles-spring.hk.messefrankfurt.com/shanghai/en.html"], ["Autumn edition", "https://intertextile-shanghai-hometextiles-autumn.hk.messefrankfurt.com/shanghai/en.html"]] },
@@ -825,6 +1014,20 @@ window.CONTENT = {
 
   /* ------------------------------------------------ LEGAL TRACKER: WORLDWIDE */
   legal: [
+    {
+      region: "EU", title: "Dumping case on mattresses from China and Türkiye", status: "In preparation", date: "2027-07-27", dateLabel: "Provisional duties by",
+      what: "The Commission opened the investigation on 27 November 2026 and has up to 14 months to finish it. Provisional duties are possible within eight months. Imports will be registered, so duties may later be charged on them as well. The complaint claims dumping of 137–193% for China and 161–180% for Türkiye.",
+      why: "Could raise the cost of mattresses from both countries, including deliveries made during the investigation.",
+      materials: ["All materials"], uses: ["mattress"], check: "official",
+      src: [["Official Journal", "https://eur-lex.europa.eu/eli/C/2026/6281/oj/eng"], ["PUdaily", "https://www.pudaily.com/news/68545/from-polyols-to-mattresses-europe-expands-its-anti-dumping-offensive"]]
+    },
+    {
+      region: "EU", title: "When recycled textiles stop being waste", status: "In preparation", date: null, dateText: "No date yet", dateLabel: "Commission proposal",
+      what: "The EU's research centre published its technical proposals in November 2026. They set out when material from textile recycling is no longer legally waste, for both mechanical and chemical recycling.",
+      why: "One rule for all EU countries would make it easier to buy and move recycled textile fibre.",
+      materials: ["All textiles"], uses: ["home", "mattress", "rug", "bedding", "sofas"], check: "secondary",
+      src: [["Renewable Carbon News on the JRC report", "https://renewable-carbon.eu/news/eu-wide-end-of-waste-criteria-for-recycling-of-textile-and-textile-related-waste/"]]
+    },
     {
       region: "North America", title: "US plan for higher duties on 14 economies", status: "Proposal", date: "2027-01-05", dateLabel: "Comments close",
       what: "On 3 December 2026 the USA proposed duties of up to 35% on goods from Vietnam, 25% from India, 20% from China and 18% from Bangladesh, Cambodia and Indonesia. EU goods would pay 15% in total. The Section 301 duties already in force are deducted. India would get 17% if it signs the trade deal outlined on 14 December. Some goods are exempt or get a lower rate. Hearings start on 25 January 2027.",
