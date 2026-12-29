@@ -26,7 +26,7 @@ header{background:var(--field);color:var(--field-ink)}
 header .wrap{padding-block:18px 24px}
 .brand{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;font-size:15px;color:var(--field-soft);margin-bottom:18px}
 .brand b{color:#fff}
-header h1{font-size:clamp(28px,3.4vw,40px);max-width:none}header .lead{color:var(--field-soft);margin-top:8px}
+header h1{font-size:clamp(28px,3.4vw,40px);max-width:none;white-space:nowrap;overflow:hidden;height:clamp(32px,3.81vw,45px);line-height:clamp(32px,3.81vw,45px)}header .lead{color:var(--field-soft);margin-top:8px;max-width:none;display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
 .next{margin-top:6px;font-size:15px;color:var(--field-soft)}.next button{all:unset;cursor:pointer;color:#fff;font-weight:650;text-decoration:underline;text-underline-offset:3px}.next button:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .ways{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:14px clamp(24px,4vw,56px);margin-top:18px}
 fieldset{border:0;margin:0;padding:0}legend{padding:0;font-weight:650;margin-bottom:8px}
@@ -113,7 +113,7 @@ article .small{margin:0 0 4px}article .small b{color:var(--ink)}article .src{mar
 .rt{display:none}
 h2.sub+.regions{margin-top:12px}
 /* events */
-.next span{display:block}
+.next{min-height:3.1em}.next span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .evs{padding-bottom:20px;margin-bottom:30px;border-bottom:1px solid var(--line)}.evs:empty{display:none}
 .evh{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 18px}.evh h2{font-size:22px}.evh button{min-height:40px}
 .evm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 32px;margin-top:8px}.evm b{display:block;color:var(--red);font-size:15px}.evm a{font-weight:650}.evm .small{display:block}
@@ -137,7 +137,7 @@ footer p{max-width:80ch}
  .tabs{flex:1;justify-content:space-between;gap:0;margin-inline:-6px}.tabs button,.tabs button:first-child{font-size:clamp(11.5px,3.25vw,15px);padding:4px 2px 0;margin:0}.tabs span{display:block;margin:0;font-size:13px;line-height:1.1}
  summary{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}summary .mid{grid-column:1/-1;grid-row:2}
  .facts{grid-template-columns:minmax(0,1fr)}
- .evm{grid-template-columns:minmax(0,1fr);gap:9px}.evm>div{display:grid;grid-template-columns:166px minmax(0,1fr);column-gap:10px}.evm b{grid-row:1/3;line-height:1.55}
+ .evm{grid-template-columns:minmax(0,1fr);gap:9px}.evm>div{display:grid;grid-template-columns:140px minmax(0,1fr);column-gap:8px}.evm b{grid-row:1/3;line-height:1.5;font-size:14.5px}.evm{min-height:162px;grid-auto-rows:48px;align-content:start}.evm a{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px}.wide{display:none}.next{min-height:6.2em}.next button{display:block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
  .facts2 tr{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:16px;padding-block:10px;border-top:1px solid var(--line)}.facts2 td{border:0;padding:0}.facts2 td:first-child{grid-row:1/3}
  .law summary{grid-template-columns:minmax(0,1fr)}.law .body{padding:0 0 18px}.law .when{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline}
 }
@@ -223,27 +223,17 @@ const short=m=>m.short||m.name;
 {const at=Object.fromEntries(C.materials.map((m,i)=>[m.id,i]));for(const l of [C.overview,C.recycling,C.sourcing])l.sort((a,b)=>at[a.mat||a.id]-at[b.mat||b.id])}
 const now=new Date();now.setHours(0,0,0,0);
 const low=s=>/^[A-Z]{2}/.test(s)?s:s.charAt(0).toLowerCase()+s.slice(1);   /* keeps MMCF in capitals */
-/* the drawing behind the header: the structure of the chosen material, as under a microscope */
+/* the drawing behind the header: woven fabric turning into foam, the same for every choice */
 const ART=(()=>{const W=1400,H=460,n=x=>x.toFixed(1);
   const rng=s=>()=>(s=s*16807%2147483647)/2147483647;
-  const line=p=>'M'+p.map(q=>n(q[0])+' '+n(q[1])).join('L');
   const smooth=p=>{let d='M'+n((p[0][0]+p[p.length-1][0])/2)+' '+n((p[0][1]+p[p.length-1][1])/2);for(let i=0;i<p.length;i++){const a=p[i],b=p[(i+1)%p.length];d+='Q'+n(a[0])+' '+n(a[1])+' '+n((a[0]+b[0])/2)+' '+n((a[1]+b[1])/2)}return d+'Z'};
   const cells=(s,jit,shrink,accent)=>{const r=rng(77),J={},out=['',''],w=s*Math.sqrt(3),v=(x,y)=>{const k=Math.round(x)+'_'+Math.round(y);return J[k]??=[x+(r()-.5)*s*jit,y+(r()-.5)*s*jit]};
     for(let row=-1;row*s*1.5<H+s;row++)for(let c=-1;c*w<W+w;c++){const cx=c*w+(row%2?w/2:0),cy=row*s*1.5,p=[...Array(6)].map((_,i)=>{const a=Math.PI/180*(60*i-30);return v(cx+s*Math.cos(a),cy+s*Math.sin(a))}),mx=p.reduce((a,q)=>a+q[0],0)/6,my=p.reduce((a,q)=>a+q[1],0)/6,k=shrink*(.86+r()*.18);
       out[r()<accent?1:0]+=smooth(p.map(q=>[mx+(q[0]-mx)*k,my+(q[1]-my)*k]))}return out};
-  const P={
-    polyester(){const o=['',''];for(let i=0;i<52;i++){const p=[];for(let x=-10;x<=W+20;x+=16)p.push([x,i*11-60+46*Math.sin(x/235+i*.035)+15*Math.sin(x/104+i*.07)]);o[i%13===6?1:0]+=line(p)}return o},
-    wool(){const r=rng(5),o=['',''];for(let i=0;i<34;i++){const y=i*15-20,f=11+r()*5,h=r()*9,a=7+r()*6,b=60+r()*80,p=[];for(let x=-10;x<=W+10;x+=5)p.push([x+3*Math.sin(x/f*2+h),y+a*Math.sin(x/f+h)+16*Math.sin(x/b/2+h)]);o[i%11===5?1:0]+=line(p)}return o},
-    bast(){const r=rng(9),o=['',''];for(let i=0;i<40;i++){const y0=i*13-25+r()*6,t=(r()-.5)*.09,g=5+r()*4,k=i%12===4?1:0,at=x=>y0+t*x;o[k]+=line([[-10,at(-10)],[W+10,at(W)]])+line([[-10,at(-10)+g],[W+10,at(W)+g]]);for(let x=r()*90;x<W;x+=46+r()*88){const y=at(x);o[k]+=line([[x-3,y-1.5],[x+2,y+g+1.5]])+line([[x+2,y-1.5],[x-1,y+g+1.5]])}}return o},
-    cotton(){const r=rng(23),o=['',''];for(let i=0;i<74;i++){let x=r()*W*1.05-30,y=r()*H*1.1-20,a=r()*6.28,c=(r()-.5)*.05;const w=7+r()*3,f=.30+r()*.14,h=r()*6,m=26+Math.floor(r()*16),A=[],B=[],X=[];for(let t=0;t<m;t++){c+=(r()-.5)*.035;c*=.95;a+=c;x+=6*Math.cos(a);y+=6*Math.sin(a);const q=w*Math.cos(t*f+h);A.push([x-Math.sin(a)*q,y+Math.cos(a)*q]);B.push([x+Math.sin(a)*q,y-Math.cos(a)*q])}o[i%24===7?1:0]+=line(A)+line(B)+line([A[0],B[0]])+line([A[m-1],B[m-1]])}return o},
-    pp(){const r=rng(31),o=['',''];for(let j=0;j<21;j++)for(let i=-1;i<62;i++){const x=i*23+(j%2?11:0)+(r()-.5)*5,y=j*23+22+(r()-.5)*4,h=29+r()*9,k=r()<.012?1:0;o[k]+=`M${n(x)} ${n(y)}c${n(-9)} ${n(-h)} ${n(25)} ${n(-h)} ${n(15)} 0M${n(x+4.5)} ${n(y)}c-4 ${n(-h*.68)} 10 ${n(-h*.68)} 6 0`}return o},
-    mmcf(){const r=rng(12),o=['',''];for(let j=0;j<9;j++)for(let i=0;i<25;i++){const x=i*58+(j%2?29:0)+(r()-.5)*14,y=j*54+8+(r()-.5)*14,R=19+r()*8,f=r()*6,g=r()*6,p=[];for(let t=0;t<44;t++){const a=t/44*6.2832,q=R*(1+.13*Math.sin(7*a+f)+.07*Math.sin(11*a+g)+.09*Math.sin(2*a+g));p.push([x+q*Math.cos(a),y+q*Math.sin(a)*.92])}o[r()<.03?1:0]+=smooth(p)}return o},
-    down(){const r=rng(44),o=['',''];for(let i=0;i<15;i++){const X=(i%5)*300+60+r()*150,Y=Math.floor(i/5)*175+30+r()*70,m=17+Math.floor(r()*6),k=i%7===3?1:0;for(let b=0;b<m;b++){let a=b/m*6.2832+(r()-.5)*.3,x=X,y=Y;const c=(r()-.5)*.09,p=[[x,y]],L=11+Math.floor(r()*8);for(let t=0;t<L;t++){a+=c;x+=8.5*Math.cos(a);y+=8.5*Math.sin(a);p.push([x,y]);if(t>1){const l=9*(1-t/L)+4;for(const s of [.75,-.75])o[k]+=line([[x,y],[x+l*Math.cos(a+s),y+l*Math.sin(a+s)]])}}o[k]+=line(p)}}return o},
-    foam:()=>cells(37,.62,.9,.022),leather:()=>cells(15.5,.85,.84,.008),
-    weave(){const o=['',''],s=25,g=7.5;for(let j=-1;j*s<H+s;j++)for(let i=-1;i*s<W+s;i++){const x=i*s,y=j*s,top=(i+j)%2===0,k=(top?j%9===4:i%13===7)?1:0,e=s*.78;for(const q of [-g,g])o[k]+=top?`M${n(x-e)} ${n(y+q*.82)}Q${n(x)} ${n(y+q*1.18)} ${n(x+e)} ${n(y+q*.82)}`:`M${n(x+q*.82)} ${n(y-e)}Q${n(x+q*1.18)} ${n(y)} ${n(x+q*.82)} ${n(y+e)}`}return o}};
-  const memo={};
-  return ids=>{const l=!ids.length||ids.length>2?['weave','foam']:ids,two=l.length>1;
-    return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMaxYMin slice" aria-hidden="true" focusable="false">${two?`<defs><linearGradient id="ga"><stop offset=".68" stop-color="#fff"/><stop offset=".83" stop-color="#000"/></linearGradient><linearGradient id="gb"><stop offset=".69" stop-color="#000"/><stop offset=".84" stop-color="#fff"/></linearGradient><mask id="ma"><rect width="${W}" height="${H}" fill="url(#ga)"/></mask><mask id="mb"><rect width="${W}" height="${H}" fill="url(#gb)"/></mask></defs>`:''}${l.map((k,i)=>{const [a,b]=memo[k]??=P[k]();return `<g${two?` mask="url(#m${'ab'[i]})"`:''}><path class="t1" d="${a}"/><path class="t2" d="${b}"/></g>`}).join('')}</svg>`}})();
+  const weave=()=>{const o=['',''],s=25,g=7.5;for(let j=-1;j*s<H+s;j++)for(let i=-1;i*s<W+s;i++){const x=i*s,y=j*s,top=(i+j)%2===0,k=(top?j%9===4:i%13===7)?1:0,e=s*.78;for(const q of [-g,g])o[k]+=top?`M${n(x-e)} ${n(y+q*.82)}Q${n(x)} ${n(y+q*1.18)} ${n(x+e)} ${n(y+q*.82)}`:`M${n(x+q*.82)} ${n(y-e)}Q${n(x+q*1.18)} ${n(y)} ${n(x+q*.82)} ${n(y+e)}`}return o};
+  const g=(id,[a,b])=>`<g mask="url(#${id})"><path class="t1" d="${a}"/><path class="t2" d="${b}"/></g>`,m=(id,a,b,x,y)=>`<linearGradient id="g${id}"><stop offset="${a}" stop-color="${x}"/><stop offset="${b}" stop-color="${y}"/></linearGradient><mask id="${id}"><rect width="${W}" height="${H}" fill="url(#g${id})"/></mask>`;
+  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMaxYMin slice" aria-hidden="true" focusable="false"><defs>${m('ma',.68,.83,'#fff','#000')}${m('mb',.69,.84,'#000','#fff')}</defs>${g('ma',weave())}${g('mb',cells(37,.62,.9,.022))}</svg>`})();
+$('art').innerHTML=ART;
 const TABS={overview:'Overview',innovation:'Innovation',market:'Market',companies:'Companies',recycled:'Recycling',laws:'Laws'};
 let allEv=false;   /* all fairs open in the overview */
 
@@ -287,13 +277,19 @@ let route='all',kind='all';
 const recList=()=>C.news.filter(n=>n.route&&hit(n)).sort((a,b)=>day(b.date)-day(a.date));
 
 const chip=(k,id,name,on,dis,full)=>`<button type="button" id="${k}-${id.replace(/\W/g,'_')}" data-k="${k}" data-v="${esc(id)}" aria-pressed="${on}"${dis?' disabled title="Does not go with the current choice"':full&&full!==name?` title="${esc(full)}"`:''}>${esc(name)}</button>`;
+/* nothing below the title moves when the choice changes: the title stays on one line and the longest text keeps its place */
+function fitTitle(full,brief){const e=$('title'),set=t=>{e.innerHTML=esc(t).replace(/ \(.*\)$/,x=>`<span class="wide">${x}</span>`);e.style.fontSize='';return e.clientWidth/e.scrollWidth};
+  let k=set(full);if(k<.7)k=set(brief);if(k<1)e.style.fontSize=Math.floor(parseFloat(getComputedStyle(e).fontSize)*k*10)/10+'px'}
+const supply=rows=>'Supply: '+rows.map(x=>(rows.length>1?low(x.name)+' ':'')+low(x.supply)).join(', ')+'.'+(rows.length===1?' '+rows[0].supplyNote:'');
+function steady(){const e=$('lead'),t=e.textContent;let max=0;e.style.minHeight='';e.style.webkitLineClamp='none';for(const m of C.materials){e.textContent=supply(C.sourcing.filter(x=>(x.mat||x.id)===m.id));max=Math.max(max,e.offsetHeight)}
+  e.textContent=t;e.style.minHeight=max+'px';e.style.webkitLineClamp=Math.max(1,Math.round(max/parseFloat(getComputedStyle(e).lineHeight)))}
 function head(){
   const ms=C.materials.filter(m=>v.mat.has(m.id)),us=Object.keys(C.uses).filter(u=>v.use.has(u)).map(u=>C.uses[u]),list=inView(),rows=srcRows();
   const cap=t=>t.charAt(0).toUpperCase()+t.slice(1);
   const mt=ms.length===1?(us.length?short(ms[0]):ms[0].name):ms.length>3?`${ms.length} materials`:and(ms.map((m,i)=>i?low(short(m)):short(m)));
   const t=ms.length?mt+(us.length?' in '+and(us.map(low)):''):us.length?cap(and(us.map(low))):'All materials';
-  $('title').textContent=t;document.title=(ms.length||us.length?t+' | ':'')+'Fibre Foam watch';
-  $('lead').textContent=ms.length&&ms.length<=3?'Supply: '+rows.map(x=>(rows.length>1?low(x.name)+' ':'')+low(x.supply)).join(', ')+'.'+(rows.length===1?' '+rows[0].supplyNote:''):ms.length||us.length?`${list.length} materials: ${list.map(x=>low(short(x))).join(', ')}.`:'Choose one or more materials and categories.';
+  const nu=us.length>1?`${us.length} product categories`:us.map(low)[0];fitTitle(us.length>2?(ms.length?mt+' in ':'')+nu:t,(ms.length>1?`${ms.length} materials`:mt)+(ms.length?us.length?' in '+nu:'':us.length?nu:'All materials'));document.title=(ms.length||us.length?t+' | ':'')+'Fibre Foam watch';
+  $('lead').textContent=ms.length&&ms.length<=3?supply(rows):ms.length||us.length?`${list.length} materials: ${innerWidth>760||list.length<6?list.map(x=>low(short(x))).join(', '):list.slice(0,4).map(x=>low(short(x))).join(', ')+` and ${list.length-4} more`}.`:'Choose one or more materials and categories.';
   const nx=lawList().find(l=>rank(l)===0&&!l.dateText&&!(ms.length&&l.noDeadline&&ms.every(m=>l.noDeadline.includes(m.id))));
   const ne=evList()[0];
   $('next').innerHTML=(nx?`<span>Next legal date: ${esc(fmt(nx.date))}, <button type="button" id="goLaw">${esc(nx.title)}</button></span>`:'')+(ne?`<span>Next event: ${esc(ne.dateText)}, <button type="button" id="goEv">${esc(ne.title)}</button></span>`:'');
@@ -301,7 +297,6 @@ function head(){
   $('uses').innerHTML=chip('use','all','All',!v.use.size)+Object.entries(C.uses).map(([k,n])=>chip('use',k,n,v.use.has(k),!useOk(k))).join('');
   const count={innovation:newsList('innovation').length,market:newsList('market').length,companies:newsList('companies').length,recycled:recList().length,laws:lawList().length};
   for(const b of $('tabs').children){const c=String(count[b.dataset.t]??''),e=b.lastElementChild;if(e.textContent!==c)e.textContent=c}
-  const look=ms.map(m=>m.id).join();if($('art').dataset.m!==look){$('art').dataset.m=look;$('art').innerHTML=ART(ms.map(m=>m.id))}
   $('recTitle').textContent=ms.length||us.length?`Recycling: ${low(t)}`:'Recycling';
   $('srcTitle').textContent=ms.length===1?`Where ${low(short(ms[0]))} ${/s$|^MMCF$/.test(short(ms[0]))?'come':'comes'} from`:ms.length>1?`Where ${ms.length>3?'these materials':and(ms.map(m=>low(short(m))))} come from`:us.length?`Where the materials for ${and(us.map(low))} come from`:'Where the materials come from';
 }
@@ -423,10 +418,10 @@ document.querySelector('main').addEventListener('click',e=>{if(e.target.classLis
 $('kinds').addEventListener('click',e=>{const b=e.target.closest('button');if(b){kind=b.dataset.v;news();$(b.id).focus({preventScroll:true})}});
 $('routes').addEventListener('click',e=>{const b=e.target.closest('button');if(b){route=b.dataset.v;recycled();$(b.id).focus({preventScroll:true})}});
 $('copy').addEventListener('click',async()=>{const u=location.href.split(/[?#]/)[0]+(query()?'?'+query():'');let t='Link copied';try{await navigator.clipboard.writeText(u)}catch(e){t='Copy the address bar'}$('copy').textContent=t;setTimeout(()=>{$('copy').textContent='Copy link to this view'},1800)});
-let w=innerWidth;addEventListener('resize',()=>{if(innerWidth!==w){w=innerWidth;fit()}});
+let w=innerWidth;addEventListener('resize',()=>{if(innerWidth!==w){w=innerWidth;head();fit();steady()}});
 /* Safari can skip drawing the tabs once after a refresh: ask for one more drawing when the page has loaded */
 addEventListener('pageshow',()=>requestAnimationFrame(()=>{const t=$('tabs');t.style.opacity='.99';requestAnimationFrame(()=>{t.style.opacity=''})}));
-draw();
+draw();steady();document.fonts?.ready.then(steady);
 }
 </script>
 </body>
