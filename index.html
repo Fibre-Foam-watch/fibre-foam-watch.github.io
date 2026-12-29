@@ -226,7 +226,7 @@ const matOk=m=>!v.use.size||[...v.use].some(u=>fits(m,u)),useOk=u=>!v.mat.size||
   if(q.get('tab') in TABS)v.tab=q.get('tab');   /* old links to the former Sourcing tab open the overview */
 }
 const query=()=>[v.mat.size&&'material='+[...v.mat].join(','),v.use.size&&'category='+[...v.use].join(','),v.tab!=='overview'&&'tab='+v.tab].filter(Boolean).join('&');
-const and=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a.at(-1);
+const and=a=>a.length<2?a.join(''):a.some(x=>/ and /.test(x))?a.join(', '):a.slice(0,-1).join(', ')+' and '+a.at(-1);
 
 const LAW={'All materials':'all','All textiles':['polyester','cotton','pp','bast','mmcf','wool'],Jute:['bast'],Hemp:['bast'],Linen:['bast'],...Object.fromEntries(C.materials.map(m=>[short(m),[m.id]]))};
 for(const l of C.legal){const a=l.materials.map(t=>LAW[t]);if(a.includes(undefined))console.error('Unknown material in law:',l.title);l.mats=a.includes('all')?'all':a.flat()}
@@ -261,7 +261,7 @@ function head(){
   $('uses').innerHTML=chip('use','all','All',!v.use.size)+Object.entries(C.uses).map(([k,n])=>chip('use',k,n,v.use.has(k),!useOk(k))).join('');
   const count={innovation:newsList('innovation').length,business:newsList('business').length,recycled:recList().length,laws:lawList().length,events:evList().length};
   $('tabs').innerHTML=Object.entries(TABS).map(([k,n])=>`<button type="button" role="tab" id="t-${k}" data-t="${k}" aria-controls="p-${k}" aria-selected="${v.tab===k}" tabindex="${v.tab===k?0:-1}">${n}<span>${count[k]??''}</span></button>`).join('');
-  $('recLead').textContent=list.length===1?C.recycling.find(x=>x.mat===list[0].id).intro:'Mechanical recycling cleans, shreds or melts a material and uses it again. Chemical recycling dissolves it or breaks it down, then builds new material from it. What that means differs for each material.';
+  $('recLead').textContent=list.length===1?C.recycling.find(x=>x.mat===list[0].id).intro:v.use.size===1?C.recyclingUse[[...v.use][0]]:'Mechanical recycling cleans, shreds or melts a material so that it can be used again. Chemical recycling breaks it down and builds new material from it.';
   $('recTitle').textContent=ms.length||us.length?`Recycling: ${low(t)}`:'Less than 1% of all fibre is made from old textiles';
   $('srcTitle').textContent=ms.length===1?`Where ${low(short(ms[0]))} ${/s$|^MMCF$/.test(short(ms[0]))?'come':'comes'} from`:ms.length>1?`Where ${ms.length>3?'these materials':and(ms.map(m=>low(short(m))))} come from`:us.length?`Where the materials for ${and(us.map(low))} come from`:'Where the materials come from';
 }

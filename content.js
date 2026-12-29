@@ -1222,6 +1222,13 @@ window.CONTENT = {
 
   /* ------------------------------------------------ RECYCLING STATUS, one row per material group
      mech / chem: [level, text]. Level: 4 commercial, 3 early commercial, 2 pilot, 1 laboratory, 0 nothing found */
+  recyclingUse: {
+    home: "Bed linen, towels and curtains can be torn back into fibre. Cotton-rich textiles can also be dissolved and spun into new viscose or lyocell. Blends of cotton and polyester are harder, because the two fibres have to be separated first.",
+    mattress: "Mattresses are taken apart into foam, steel and textiles. Most recycled foam is shredded and becomes carpet underlay. A few companies turn it back into raw material for new foam.",
+    rug: "Rugs are hard to recycle because they are built in layers. The pile can be less than half of the weight, and the latex, filler and backing decide whether the fibre can be recovered.",
+    bedding: "Down from old duvets and pillows is cleaned and used again as filling. Recycled polyester filling comes almost entirely from bottles, not from old duvets.",
+    sofas: "Sofas combine a frame, foam and covers, so they have to be taken apart first. Most recycled foam is shredded and becomes underlay or padding. In England, old sofas with banned flame retardants must be burned instead."
+  },
   recycling: [
     { mat: "polyester", intro: "Mechanical recycling melts bottles or old polyester and spins it again. Chemical recycling breaks polyester down into its building blocks and makes new polyester from them.", share: "12% recycled", shareNote: "2025. 97% of it from bottles",
       mech: [4, "Bottles are melted into new fibre. Quality drops with each round."],
