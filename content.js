@@ -17,8 +17,8 @@ window.CONTENT = {
     { id: "cotton", name: "Cotton", uses: ["home", "mattress", "rug", "bedding", "sofas"] },
     { id: "pp", name: "Polypropylene", uses: ["mattress", "rug", "sofas"] },
     { id: "bast", name: "Bast fibres (jute, linen, hemp)", short: "Bast fibres", uses: ["home", "rug", "sofas"] },
-    { id: "down", name: "Down and feather", uses: ["bedding", "sofas"] },
     { id: "mmcf", name: "MMCF", uses: ["home", "mattress", "rug", "bedding"] },
+    { id: "down", name: "Down and feather", uses: ["bedding", "sofas"] },
     { id: "wool", name: "Wool", uses: ["home", "mattress", "rug", "bedding", "sofas"] },
     { id: "leather", name: "Leather", uses: ["rug", "sofas"] }
   ],
