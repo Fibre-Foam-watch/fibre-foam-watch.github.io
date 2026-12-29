@@ -153,6 +153,20 @@ window.CONTENT = {
   ],
 
   /* ------------------------------------------------ SOURCING: one row per fibre or material. mat = material group */
+  /* what each material is used for, share of world production in percent (modelled by Textile Exchange, read from its charts). Without shares: only a text */
+  endUses: [
+    { mat: "polyester", shares: { home: 18, clothing: 36, technical: 44, bags: 2 }, home: "Carpets, curtains, bedding, furnishings", other: "Technical: car textiles, hygiene products, filters, building" },
+    { mat: "foam", home: "Mattresses, furniture and cushions", other: "Also seats in cars and other transport", by: ["IAL Consultants, 2026", "https://news.ialconsultants.com/post/the-evolving-landscape-of-rigid-and-flexible-polyurethane-foams-in-emea"] },
+    { mat: "cotton", shares: { home: 16, clothing: 62, technical: 21, bags: 1 }, home: "Bed linen, towels, carpets", other: "Technical: medical and hygiene products" },
+    { mat: "pp", home: "Carpets and rugs, furnishings", other: "Technical, growing: hygiene products, filters, packaging, car textiles" },
+    { mat: "synth", label: "Polyamide", shares: { home: 22, clothing: 29, technical: 48, bags: 1 }, home: "Mostly carpets, some upholstery", other: "Technical: car textiles, fishing nets, ropes, airbags" },
+    { mat: "bast", home: "Carpets and rugs, towels, curtains", other: "Mostly technical uses: ropes, insulation, car parts" },
+    { mat: "mmcf", label: "Viscose", shares: { home: 6, clothing: 51, technical: 41, bags: 2 }, home: "Bed linen, curtains, upholstery", other: "Technical: wipes, hygiene and medical products" },
+    { mat: "down", home: "Duvets and pillows, the largest use", other: "Also jackets and sleeping bags" },
+    { mat: "wool", shares: { home: 36, clothing: 47, technical: 16, bags: 1 }, home: "Carpets, rugs, upholstery, blankets", other: "Technical: insulation, acoustic products" },
+    { mat: "leather", shares: { home: 11, clothing: 6, technical: 15, bags: 31, unused: 37 }, home: "Furniture", other: "Technical: mainly car interiors" }
+  ],
+
   sourcing: [
     {
       id: "polyester", next: "2027-01-25", name: "Polyester", uses: ["home", "mattress", "rug", "bedding", "sofas"],
