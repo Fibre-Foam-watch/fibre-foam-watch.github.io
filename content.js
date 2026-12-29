@@ -788,7 +788,7 @@ window.CONTENT = {
     },
     {
       stream: "business", company: "PureCycle", kind: "Supply deal", date: "2026-11-16", region: "North America", mats: ["pp"], uses: ["rug", "sofas"],
-      title: "PureCycle secures old polypropylene for three years", route: "general",
+      title: "PureCycle secures old polypropylene for three years", route: "chemical",
       what: "The US recycler signed a three-year contract with waste company WM for about 2 million pounds of polypropylene bales a month, roughly 11,000 tonnes a year.",
       why: "Steady supply of waste is a condition for recycled polypropylene of high purity.",
       open: "The sources are mainly packaging. Use in carpet yarn was not mentioned.",
