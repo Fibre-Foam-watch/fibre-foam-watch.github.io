@@ -104,6 +104,7 @@ article .small{margin:0 0 4px}article .small b{color:var(--ink)}article .src{mar
 .lvl i{display:flex;gap:3px}.lvl u{width:12px;height:12px;border-radius:2px;background:var(--line)}.lvl u.on{background:var(--blue)}
 .rt{display:none}
 h2.sub+.regions{margin-top:12px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px clamp(28px,4vw,56px);margin-top:18px}.two>div{border-top:3px solid var(--blue);padding-top:11px}.two p+p{margin-top:6px}
 /* events */
 .ev{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:26px 32px;margin-top:20px}
 .ev b{display:block;font-size:17px;color:var(--red)}.ev h3{margin-top:2px}.ev p{font-size:15.5px;margin-top:4px}
@@ -120,7 +121,7 @@ footer{border-top:1px solid var(--line);padding-block:26px 44px;font-size:14px;c
 footer p{max-width:80ch}
 @media(max-width:860px){
  .ways{grid-template-columns:minmax(0,1fr);gap:16px}.pick{gap:6px}.pick button{padding:0 10px;min-height:42px}
- .now2{grid-template-columns:minmax(0,1fr)}.rec{grid-template-columns:minmax(0,1fr)}.rec.th{display:none}.rt{display:block;font-size:14px;color:var(--soft)}
+ .now2{grid-template-columns:minmax(0,1fr)}.rec,.two{grid-template-columns:minmax(0,1fr)}.rec.th{display:none}.rt{display:block;font-size:14px;color:var(--soft)}
  .list{grid-template-columns:minmax(0,1fr)}#copy{display:none}
  .tabs{flex:1;justify-content:space-between;gap:0;margin-inline:-6px}.tabs button,.tabs button:first-child{font-size:clamp(12.5px,3.45vw,15px);padding:4px 3px 0;margin:0}.tabs span{display:block;margin:0;font-size:13px;line-height:1.1}
  summary{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}summary .mid{grid-column:1/-1;grid-row:2}
@@ -169,7 +170,8 @@ footer p{max-width:80ch}
 
 <section id="p-recycled" role="tabpanel" aria-labelledby="t-recycled" hidden><div class="wrap">
   <h2 id="recTitle"></h2>
-  <p class="lead" id="recLead"></p>
+  <div class="two" id="recLead"></div>
+  <h2 class="sub">How it is recycled today</h2>
   <div class="rows" id="recRows"></div>
   <h2 class="sub">News on recycling</h2>
   <div class="regions" id="routes" role="group" aria-label="Recycling route"></div>
@@ -209,7 +211,7 @@ const short=m=>m.short||m.name;
 {const at=Object.fromEntries(C.materials.map((m,i)=>[m.id,i]));for(const l of [C.overview,C.recycling,C.sourcing])l.sort((a,b)=>at[a.mat||a.id]-at[b.mat||b.id])}
 const now=new Date();now.setHours(0,0,0,0);
 const low=s=>/^[A-Z]{2}/.test(s)?s:s.charAt(0).toLowerCase()+s.slice(1);   /* keeps MMCF in capitals */
-const TABS={overview:'Overview',innovation:'Innovation',business:'Business',recycled:'Recycled',laws:'Laws',events:'Events'};
+const TABS={overview:'Overview',innovation:'Innovation',business:'Business',recycled:'Recycling',laws:'Laws',events:'Events'};
 
 /* the view: any number of materials and categories (none = all) and one tab. Kept in the address so it can be shared or bookmarked. */
 const v={mat:new Set(),use:new Set(),tab:'overview'},regions=new Set();
@@ -261,7 +263,8 @@ function head(){
   $('uses').innerHTML=chip('use','all','All',!v.use.size)+Object.entries(C.uses).map(([k,n])=>chip('use',k,n,v.use.has(k),!useOk(k))).join('');
   const count={innovation:newsList('innovation').length,business:newsList('business').length,recycled:recList().length,laws:lawList().length,events:evList().length};
   $('tabs').innerHTML=Object.entries(TABS).map(([k,n])=>`<button type="button" role="tab" id="t-${k}" data-t="${k}" aria-controls="p-${k}" aria-selected="${v.tab===k}" tabindex="${v.tab===k?0:-1}">${n}<span>${count[k]??''}</span></button>`).join('');
-  $('recLead').textContent=list.length===1?C.recycling.find(x=>x.mat===list[0].id).intro:v.use.size===1?C.recyclingUse[[...v.use][0]]:'Mechanical recycling cleans, shreds or melts a material so that it can be used again. Chemical recycling breaks it down and builds new material from it.';
+  const rt=list.length===1?C.recycling.find(x=>x.mat===list[0].id):v.use.size===1?C.recyclingUse[[...v.use][0]]:{made:'The share of a material that is made from waste, for example from old bottles or textiles.',after:'Whether a product or material can be recycled after use, and what it can become.'};
+  $('recLead').innerHTML=`<div><h3>Recycled content</h3><p class="small">What it is made from</p><p>${esc(rt.made)}</p></div><div><h3>Recyclability</h3><p class="small">What can happen after use</p><p>${esc(rt.after)}</p></div>`;
   $('recTitle').textContent=ms.length||us.length?`Recycling: ${low(t)}`:'Less than 1% of all fibre is made from old textiles';
   $('srcTitle').textContent=ms.length===1?`Where ${low(short(ms[0]))} ${/s$|^MMCF$/.test(short(ms[0]))?'come':'comes'} from`:ms.length>1?`Where ${ms.length>3?'these materials':and(ms.map(m=>low(short(m))))} come from`:us.length?`Where the materials for ${and(us.map(low))} come from`:'Where the materials come from';
 }
@@ -293,7 +296,7 @@ function news(){
 const LEVEL=['Not found','Laboratory','Pilot','Early commercial','Commercial'];
 function recycled(){
   const cell=(name,[l,t])=>`<div><span class="rt">${name}</span><div class="lvl">${l?`<i aria-hidden="true">${[1,2,3,4].map(x=>`<u${x<=l?' class="on"':''}></u>`).join('')}</i>`:''}${LEVEL[l]}</div><p>${esc(t)}</p></div>`;
-  $('recRows').innerHTML='<div class="rec th" aria-hidden="true"><span></span><span>Mechanical</span><span>Chemical</span></div>'+C.recycling.filter(x=>inView().includes(M[x.mat])).map(x=>`<div class="rec"><div><h3>${esc(short(M[x.mat]))}</h3><div><b>${esc(x.share)}</b></div><div class="small">${esc(x.shareNote)}</div>${links(x.src)}</div>${cell('Mechanical',x.mech)}${cell('Chemical',x.chem)}</div>`).join('');
+  $('recRows').innerHTML='<div class="rec th" aria-hidden="true"><span>Recycled content</span><span>Mechanical</span><span>Chemical</span></div>'+C.recycling.filter(x=>inView().includes(M[x.mat])).map(x=>`<div class="rec"><div><h3>${esc(short(M[x.mat]))}</h3><div><b>${esc(x.share)}</b></div><div class="small">${esc(x.shareNote)}</div>${links(x.src)}</div>${cell('Mechanical',x.mech)}${cell('Chemical',x.chem)}</div>`).join('');
   const all=recList(),list=all.filter(n=>route==='all'||n.route===route||n.route==='general');
   $('routes').innerHTML=[['all','All'],['mechanical','Mechanical'],['chemical','Chemical']].map(([k,n])=>chip('rou',k,n,route===k)).join('');
   $('recNews').innerHTML=list.length?cards(list,4):none('No recycling news for this choice.');
