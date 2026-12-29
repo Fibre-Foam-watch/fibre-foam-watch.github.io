@@ -87,6 +87,7 @@ details[open] summary h3::after{content:"–"}
 .list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(28px,5vw,64px);margin-top:8px}
 .stage{display:inline-block;border:1px solid var(--soft);border-radius:4px;padding:0 7px;margin-inline-end:4px;color:var(--ink);font-weight:600;font-size:13px;line-height:1.5}
 .new{background:var(--red-fill);color:#fff;font-weight:650;border-radius:4px;padding:1px 7px;margin-inline-end:4px}
+.mon{border-top:2px solid var(--ink);padding-top:8px;margin-bottom:8px;font-weight:700;font-size:17px}.few article{border-bottom:0}
 .month{border-bottom:0;border-top:2px solid var(--ink);margin-top:26px}
 .month summary{display:flex;align-items:baseline;gap:4px 14px;padding-block:10px}
 .month h2{font-size:22px}.month summary:hover h2{color:var(--red)}
@@ -111,7 +112,7 @@ article .small{margin:0 0 4px}article .small b{color:var(--ink)}article .src{mar
 .heads button,.mcard button{all:unset;cursor:pointer;color:var(--blue);font-weight:600;text-decoration:underline;text-underline-offset:3px}.heads button:hover,.mcard button:hover{color:var(--red)}
 .heads button:focus-visible,.mcard button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .heads p{padding-block:9px;border-top:1px solid var(--line);font-size:15.5px}
-.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:0 32px;margin-top:14px}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:0 32px;margin-top:14px}
 .mcard{padding-block:14px;border-top:1px solid var(--line)}.mcard button{font-size:18px}.mcard p{font-size:15px;margin-top:3px}
 /* recycled */
 .rec{display:grid;grid-template-columns:190px minmax(0,1fr) minmax(0,1fr);gap:8px 32px;padding-block:12px;border-bottom:1px solid var(--line)}
@@ -217,13 +218,13 @@ footer p{max-width:80ch}
 <p style="margin-top:10px">Amounts in other currencies are converted to euro with the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener">European Central Bank reference rate</a> of the day of the price or news.</p>
 <p style="margin-top:10px">Drafted with AI and checked before publishing. © 2026 Fibre Foam watch. All rights reserved. Independent page, not connected to any company or organisation named on it.</p></div></footer>
 
-<script src="content.js?v=b189597e"></script>
+<script src="content.js?v=8825a7f3"></script>
 <script>
 {
 const C=window.CONTENT,$=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const day=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
-const fmt=s=>day(s).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
+const fmt=s=>day(s).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}).replace('Sept','Sep');
 const links=a=>`<div class="src">${a.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join('')}</div>`;
 const useText=a=>a.length===5?'All categories':a.map(u=>C.uses[u]).join(', ');
 const none=t=>`<p class="none">${esc(t)}</p>`;
@@ -302,7 +303,7 @@ function head(){
   const mt=ms.length===1?(us.length?short(ms[0]):ms[0].name):ms.length>3?`${ms.length} materials`:and(ms.map((m,i)=>i?low(short(m)):short(m)));
   const t=ms.length?mt+(us.length?' in '+and(us.map(low)):''):us.length?cap(and(us.map(low))):'All materials';
   const nu=us.length>1?`${us.length} product categories`:us.map(low)[0];fitTitle(us.length>2?(ms.length?mt+' in ':'')+nu:t,(ms.length>1?`${ms.length} materials`:mt)+(ms.length?us.length?' in '+nu:'':us.length?nu:'All materials'));document.title=(ms.length||us.length?t+' | ':'')+'Fibre Foam watch';
-  $('lead').textContent=ms.length&&ms.length<=3?supply(rows):ms.length||us.length?`${list.length} materials: ${innerWidth>760||list.length<6?list.map(x=>low(short(x))).join(', '):list.slice(0,4).map(x=>low(short(x))).join(', ')+` and ${list.length-4} more`}.`:'Choose one or more materials and categories.';
+  $('lead').textContent=ms.length&&ms.length<=3?supply(rows):ms.length||us.length?`${list.length} materials: ${innerWidth>760||list.length<6?list.map(x=>low(short(x))).join(', '):list.slice(0,4).map(x=>low(short(x))).join(', ')+` and ${list.length-4} more`}.`:'News, prices, laws and innovation for home furnishing materials. Choose one or more materials and categories.';
   const nx=lawList().find(l=>rank(l)===0&&!l.dateText&&!(ms.length&&l.noDeadline&&ms.every(m=>l.noDeadline.includes(m.id))));
   const ne=evList()[0];
   $('next').innerHTML=(nx?`<span>Next legal date: ${esc(fmt(nx.date))}, <button type="button" id="goLaw">${esc(nx.title)}</button></span>`:'')+(ne?`<span>Next event: ${esc(ne.dateText)}, <button type="button" id="goEv">${esc(ne.title)}</button></span>`:'');
@@ -322,6 +323,8 @@ const card=n=>`<article>
       <div class="small" style="margin-top:8px">${n.next==='Monitor'?'':`Next step: ${esc(low(n.next))}. `}${esc(useText(n.uses))}</div>${links(n.src)}</article>`;
 /* news by month: the newest months are open until at least `min` items show, older ones are folded; a large line marks a change of year */
 const cards=(all,min=10)=>{
+  /* a short list fills both columns, with the month above each item instead of a line for every month */
+  if(all.length<=8&&new Set(all.map(n=>n.date.slice(0,7))).size>1)return `<div class="list few">${all.map(n=>card(n).replace('<article>',`<article><div class="mon">${esc(day(n.date).toLocaleDateString('en-GB',{month:'long',year:'numeric'}))}</div>`)).join('')}</div>`;
   const g=new Map();for(const n of all){const k=n.date.slice(0,7);g.has(k)?g.get(k).push(n):g.set(k,[n])}
   let shown=0,year='';const cap=innerWidth>860?10:6;
   return [...g].map(([k,l])=>{
@@ -366,7 +369,7 @@ function overview(){
 $('ov').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
   if(b.dataset.mat){v.mat.clear();v.mat.add(b.dataset.mat);draw();scrollTo({top:0,behavior:'instant'})}
-  else{kind='all';step='all';news();tab(b.dataset.go);const h=[...document.querySelectorAll('#'+b.dataset.go+' h3')].find(x=>x.textContent===b.dataset.title);if(h){const d=h.closest('details');d.open=true;showRest(d);h.scrollIntoView({block:'center'})}}
+  else{kind='all';step='all';news();tab(b.dataset.go);const h=[...document.querySelectorAll('#'+b.dataset.go+' h3')].find(x=>x.textContent===b.dataset.title);if(h){const d=h.closest('details');if(d){d.open=true;showRest(d)}h.scrollIntoView({block:'center'})}}
 });
 function sourcing(){
   const list=srcRows();

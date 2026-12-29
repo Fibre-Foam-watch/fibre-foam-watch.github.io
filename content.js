@@ -1591,7 +1591,7 @@ window.CONTENT = {
     {
       region: "North America", title: "New Hampshire: ban on PFAS in rugs and upholstery", status: "Adopted", date: "2027-01-01", dateLabel: "Applies from",
       what: "The US state bans PFAS that were added on purpose in carpets and rugs, upholstered furniture, textile furnishings and textile treatments.",
-      why: "Colorado adds outdoor upholstery on the same day, and other states have similar rules. Ask for written confirmation for goods sold in the USA.",
+      why: "Ask suppliers for written confirmation for goods sold in the USA. Colorado and other states have similar rules.",
       materials: ["All textiles", "Leather"], uses: ["home", "rug", "sofas"], check: "secondary",
       src: [["Eurofins overview", "https://sustainabilityservices.eurofins.com/news/pfas-regulations-overview-2026-for-consumer-products/"]]
     },
