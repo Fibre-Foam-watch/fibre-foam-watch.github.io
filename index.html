@@ -31,10 +31,18 @@ header h1{font-size:clamp(28px,3.4vw,40px);max-width:none}header .lead{color:var
 .ways{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:14px clamp(24px,4vw,56px);margin-top:18px}
 fieldset{border:0;margin:0;padding:0}legend{padding:0;font-weight:650;margin-bottom:8px}
 .pick{display:flex;flex-wrap:wrap;gap:8px}
-.pick button{background:transparent;color:#fff;border-color:#7c88bd;flex:0 1 auto;max-width:100%;text-align:start;line-height:1.2}
+.pick button{color:#fff;border-color:#7c88bd;flex:0 1 auto;max-width:100%;text-align:start;line-height:1.2}
 .pick button:hover{border-color:#fff}
 .pick button[aria-pressed=true]{background:#fff;color:#1b2142;border-color:#fff}
 .pick button:disabled{opacity:.38;cursor:not-allowed;border-color:#5a669c}
+/* drawing behind the header */
+header{position:relative;overflow:hidden;isolation:isolate}
+.art{position:absolute;inset:0;z-index:-1;-webkit-mask-image:linear-gradient(90deg,transparent 30%,#000 68%),linear-gradient(#000 34%,rgb(0 0 0/.34) 62%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 30%,#000 68%),linear-gradient(#000 34%,rgb(0 0 0/.34) 62%);mask-composite:intersect}
+.art svg{position:absolute;inset:0;width:100%;height:100%}.art path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.art .t1{stroke:#9aa7e2;stroke-width:1.15;opacity:.36}.art .t2{stroke:#e9b75c;stroke-width:1.4;opacity:.8}
+.pick button{background:var(--field)}.brand span:not(#updated){background:var(--field);box-shadow:0 0 0 7px var(--field);border-radius:2px}
+@media(max-width:760px){.art{-webkit-mask-image:linear-gradient(90deg,transparent 18%,#000 78%),linear-gradient(#000 30%,rgb(0 0 0/.3) 52%);mask-image:linear-gradient(90deg,transparent 18%,#000 78%),linear-gradient(#000 30%,rgb(0 0 0/.3) 52%)}.art svg{inset:0 -230px auto auto;width:1400px;height:460px}.art .t1{opacity:.42}.art .t2{opacity:.42}}
+@media print{.art{display:none}}
 /* tabs */
 .bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 .bar .wrap{display:flex;align-items:center;gap:22px}
@@ -137,7 +145,7 @@ footer p{max-width:80ch}
 </style>
 </head>
 <body>
-<header><div class="wrap">
+<header><div class="art" id="art"></div><div class="wrap">
   <div class="brand"><b>Fibre Foam watch</b><span>Updated <span id="updated"></span></span></div>
   <h1 id="title">All materials</h1>
   <p class="lead" id="lead"></p>
@@ -215,6 +223,27 @@ const short=m=>m.short||m.name;
 {const at=Object.fromEntries(C.materials.map((m,i)=>[m.id,i]));for(const l of [C.overview,C.recycling,C.sourcing])l.sort((a,b)=>at[a.mat||a.id]-at[b.mat||b.id])}
 const now=new Date();now.setHours(0,0,0,0);
 const low=s=>/^[A-Z]{2}/.test(s)?s:s.charAt(0).toLowerCase()+s.slice(1);   /* keeps MMCF in capitals */
+/* the drawing behind the header: the structure of the chosen material, as under a microscope */
+const ART=(()=>{const W=1400,H=460,n=x=>x.toFixed(1);
+  const rng=s=>()=>(s=s*16807%2147483647)/2147483647;
+  const line=p=>'M'+p.map(q=>n(q[0])+' '+n(q[1])).join('L');
+  const smooth=p=>{let d='M'+n((p[0][0]+p[p.length-1][0])/2)+' '+n((p[0][1]+p[p.length-1][1])/2);for(let i=0;i<p.length;i++){const a=p[i],b=p[(i+1)%p.length];d+='Q'+n(a[0])+' '+n(a[1])+' '+n((a[0]+b[0])/2)+' '+n((a[1]+b[1])/2)}return d+'Z'};
+  const cells=(s,jit,shrink,accent)=>{const r=rng(77),J={},out=['',''],w=s*Math.sqrt(3),v=(x,y)=>{const k=Math.round(x)+'_'+Math.round(y);return J[k]??=[x+(r()-.5)*s*jit,y+(r()-.5)*s*jit]};
+    for(let row=-1;row*s*1.5<H+s;row++)for(let c=-1;c*w<W+w;c++){const cx=c*w+(row%2?w/2:0),cy=row*s*1.5,p=[...Array(6)].map((_,i)=>{const a=Math.PI/180*(60*i-30);return v(cx+s*Math.cos(a),cy+s*Math.sin(a))}),mx=p.reduce((a,q)=>a+q[0],0)/6,my=p.reduce((a,q)=>a+q[1],0)/6,k=shrink*(.86+r()*.18);
+      out[r()<accent?1:0]+=smooth(p.map(q=>[mx+(q[0]-mx)*k,my+(q[1]-my)*k]))}return out};
+  const P={
+    polyester(){const o=['',''];for(let i=0;i<52;i++){const p=[];for(let x=-10;x<=W+20;x+=16)p.push([x,i*11-60+46*Math.sin(x/235+i*.035)+15*Math.sin(x/104+i*.07)]);o[i%13===6?1:0]+=line(p)}return o},
+    wool(){const r=rng(5),o=['',''];for(let i=0;i<34;i++){const y=i*15-20,f=11+r()*5,h=r()*9,a=7+r()*6,b=60+r()*80,p=[];for(let x=-10;x<=W+10;x+=5)p.push([x+3*Math.sin(x/f*2+h),y+a*Math.sin(x/f+h)+16*Math.sin(x/b/2+h)]);o[i%11===5?1:0]+=line(p)}return o},
+    bast(){const r=rng(9),o=['',''];for(let i=0;i<40;i++){const y0=i*13-25+r()*6,t=(r()-.5)*.09,g=5+r()*4,k=i%12===4?1:0,at=x=>y0+t*x;o[k]+=line([[-10,at(-10)],[W+10,at(W)]])+line([[-10,at(-10)+g],[W+10,at(W)+g]]);for(let x=r()*90;x<W;x+=46+r()*88){const y=at(x);o[k]+=line([[x-3,y-1.5],[x+2,y+g+1.5]])+line([[x+2,y-1.5],[x-1,y+g+1.5]])}}return o},
+    cotton(){const r=rng(23),o=['',''];for(let i=0;i<74;i++){let x=r()*W*1.05-30,y=r()*H*1.1-20,a=r()*6.28,c=(r()-.5)*.05;const w=7+r()*3,f=.30+r()*.14,h=r()*6,m=26+Math.floor(r()*16),A=[],B=[],X=[];for(let t=0;t<m;t++){c+=(r()-.5)*.035;c*=.95;a+=c;x+=6*Math.cos(a);y+=6*Math.sin(a);const q=w*Math.cos(t*f+h);A.push([x-Math.sin(a)*q,y+Math.cos(a)*q]);B.push([x+Math.sin(a)*q,y-Math.cos(a)*q])}o[i%24===7?1:0]+=line(A)+line(B)+line([A[0],B[0]])+line([A[m-1],B[m-1]])}return o},
+    pp(){const r=rng(31),o=['',''];for(let j=0;j<21;j++)for(let i=-1;i<62;i++){const x=i*23+(j%2?11:0)+(r()-.5)*5,y=j*23+22+(r()-.5)*4,h=29+r()*9,k=r()<.012?1:0;o[k]+=`M${n(x)} ${n(y)}c${n(-9)} ${n(-h)} ${n(25)} ${n(-h)} ${n(15)} 0M${n(x+4.5)} ${n(y)}c-4 ${n(-h*.68)} 10 ${n(-h*.68)} 6 0`}return o},
+    mmcf(){const r=rng(12),o=['',''];for(let j=0;j<9;j++)for(let i=0;i<25;i++){const x=i*58+(j%2?29:0)+(r()-.5)*14,y=j*54+8+(r()-.5)*14,R=19+r()*8,f=r()*6,g=r()*6,p=[];for(let t=0;t<44;t++){const a=t/44*6.2832,q=R*(1+.13*Math.sin(7*a+f)+.07*Math.sin(11*a+g)+.09*Math.sin(2*a+g));p.push([x+q*Math.cos(a),y+q*Math.sin(a)*.92])}o[r()<.03?1:0]+=smooth(p)}return o},
+    down(){const r=rng(44),o=['',''];for(let i=0;i<15;i++){const X=(i%5)*300+60+r()*150,Y=Math.floor(i/5)*175+30+r()*70,m=17+Math.floor(r()*6),k=i%7===3?1:0;for(let b=0;b<m;b++){let a=b/m*6.2832+(r()-.5)*.3,x=X,y=Y;const c=(r()-.5)*.09,p=[[x,y]],L=11+Math.floor(r()*8);for(let t=0;t<L;t++){a+=c;x+=8.5*Math.cos(a);y+=8.5*Math.sin(a);p.push([x,y]);if(t>1){const l=9*(1-t/L)+4;for(const s of [.75,-.75])o[k]+=line([[x,y],[x+l*Math.cos(a+s),y+l*Math.sin(a+s)]])}}o[k]+=line(p)}}return o},
+    foam:()=>cells(37,.62,.9,.022),leather:()=>cells(15.5,.85,.84,.008),
+    weave(){const o=['',''],s=25,g=7.5;for(let j=-1;j*s<H+s;j++)for(let i=-1;i*s<W+s;i++){const x=i*s,y=j*s,top=(i+j)%2===0,k=(top?j%9===4:i%13===7)?1:0,e=s*.78;for(const q of [-g,g])o[k]+=top?`M${n(x-e)} ${n(y+q*.82)}Q${n(x)} ${n(y+q*1.18)} ${n(x+e)} ${n(y+q*.82)}`:`M${n(x+q*.82)} ${n(y-e)}Q${n(x+q*1.18)} ${n(y)} ${n(x+q*.82)} ${n(y+e)}`}return o}};
+  const memo={};
+  return ids=>{const l=!ids.length||ids.length>2?['weave','foam']:ids,two=l.length>1;
+    return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMaxYMin slice" aria-hidden="true" focusable="false">${two?`<defs><linearGradient id="ga"><stop offset=".68" stop-color="#fff"/><stop offset=".83" stop-color="#000"/></linearGradient><linearGradient id="gb"><stop offset=".69" stop-color="#000"/><stop offset=".84" stop-color="#fff"/></linearGradient><mask id="ma"><rect width="${W}" height="${H}" fill="url(#ga)"/></mask><mask id="mb"><rect width="${W}" height="${H}" fill="url(#gb)"/></mask></defs>`:''}${l.map((k,i)=>{const [a,b]=memo[k]??=P[k]();return `<g${two?` mask="url(#m${'ab'[i]})"`:''}><path class="t1" d="${a}"/><path class="t2" d="${b}"/></g>`}).join('')}</svg>`}})();
 const TABS={overview:'Overview',innovation:'Innovation',market:'Market',companies:'Companies',recycled:'Recycling',laws:'Laws'};
 let allEv=false;   /* all fairs open in the overview */
 
@@ -272,6 +301,7 @@ function head(){
   $('uses').innerHTML=chip('use','all','All',!v.use.size)+Object.entries(C.uses).map(([k,n])=>chip('use',k,n,v.use.has(k),!useOk(k))).join('');
   const count={innovation:newsList('innovation').length,market:newsList('market').length,companies:newsList('companies').length,recycled:recList().length,laws:lawList().length};
   for(const b of $('tabs').children){const c=String(count[b.dataset.t]??''),e=b.lastElementChild;if(e.textContent!==c)e.textContent=c}
+  const look=ms.map(m=>m.id).join();if($('art').dataset.m!==look){$('art').dataset.m=look;$('art').innerHTML=ART(ms.map(m=>m.id))}
   $('recTitle').textContent=ms.length||us.length?`Recycling: ${low(t)}`:'Recycling';
   $('srcTitle').textContent=ms.length===1?`Where ${low(short(ms[0]))} ${/s$|^MMCF$/.test(short(ms[0]))?'come':'comes'} from`:ms.length>1?`Where ${ms.length>3?'these materials':and(ms.map(m=>low(short(m))))} come from`:us.length?`Where the materials for ${and(us.map(low))} come from`:'Where the materials come from';
 }
