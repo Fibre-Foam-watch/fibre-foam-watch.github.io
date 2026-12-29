@@ -133,7 +133,7 @@ window.CONTENT = {
         ["Largest source", "China 16%", "Spread over many countries", "2025, based on FAO data for 2024", { t: "year", next: "2027-07-05" }],
         ["Recycled share", "No figure", "Unknown", "No global data found", { t: "year", next: "2027-07-05" }]],
       now: "Hides are a by-product of beef and dairy, so supply does not follow demand for leather. Raw hides are plentiful and cheap, and about a third are never made into leather. The value is added in tanning, where Italy, Brazil and China are large. The EU took leather out of its deforestation law in September 2026, which lowers the paperwork but not the questions about origin.",
-      watch: ["Chrome-free tanning, which is moving from research to supply", "EU ecodesign rules for furniture, planned for 2028", "Customer questions on deforestation, even without the EU duty"],
+      watch: ["Chrome-free tanning, which is moving from research to supply", "Closure of 198 tanneries in southern India since December 2026", "EU ecodesign rules for furniture, planned for 2028", "Customer questions on deforestation, even without the EU duty"],
       src: [["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["Refashion, FAO shares", "https://pro.refashion.fr/en/resource/practical-guide/leather"], ["USDA hide report", "https://www.ams.usda.gov/mnreports/ams_3641.pdf"]] }
   ],
 
@@ -271,6 +271,51 @@ window.CONTENT = {
      added:  date the item was added. Items added in the latest update are marked "New"
      background: true = older than the period, kept because it still matters */
   news: [
+    {
+      stream: "business", kind: "Trade", date: "2026-12-16", region: "Global", mats: ["cotton", "polyester", "bast", "wool", "mmcf", "leather"], uses: ["home", "sofas"],
+      title: "EU and India sign free trade agreement",
+      what: "The agreement was signed in Brussels on 16 December. EU import duties of up to 12% on Indian textiles, including home textiles, fall to zero when it takes effect. Duties on leather also go. The start is planned for summer 2027.",
+      why: "Indian home textiles and leather could become cheaper for EU buyers from the second half of 2027.",
+      open: "The European Parliament still has to agree. Rugs are not named in the texts read for this page.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["European Commission", "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india/eu-india-agreements_en"], ["FashionUnited", "https://fashionunited.uk/news/business/india-and-eu-sign-landmark-free-trade-agreement-eliminating-duties-on-textiles-apparel-and-leather/2026121891908"]]
+    },
+    {
+      stream: "business", kind: "Closure", date: "2026-12-14", region: "Asia", mats: ["leather"], uses: ["sofas"],
+      title: "India's top court shuts 198 tanneries",
+      what: "The Supreme Court ordered 198 tanneries in Tamil Nadu to close because they polluted the Palar river. Officials began cutting their power and sealing the sites the next day.",
+      why: "Ask suppliers of Indian leather where their hides are tanned and whether deliveries are affected.",
+      open: "Reports do not say how many of them make furniture leather. A trade magazine counts 190.",
+      next: "Request data", added: "2026-12-29",
+      src: [["DT Next", "https://www.dtnext.in/news/tamilnadu/sealing-of-198-tanneries-underway-in-vellore-ranipet-and-tirupattur-following-sc-order"], ["International Leather Maker", "https://internationalleathermaker.com/process-of-sealing-off-190-tanneries-in-tamil-nadu-underway/"]]
+    },
+    {
+      stream: "business", farm: true, kind: "Supply", date: "2026-12-23", region: "North America", mats: ["bast"], label: "Hemp", uses: ["home", "rug", "sofas"],
+      title: "New US farm law eases rules for fibre hemp",
+      what: "The law signed on 23 December lets farmers register a crop as industrial hemp only. States may then use simpler checks for it instead of full THC sampling.",
+      why: "Lower costs could bring more US fibre hemp to the market from the 2027 crop.",
+      open: "States and the farm ministry must first change their own plans. One THC limit seems to contain a drafting error.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["WeedPress on the signed law", "https://weedpress.org/2026/12/23/farm-bill-hr-11270-sec-10005-hemp-overhaul-reversed-thc-threshold/"], ["HFGA on the hemp section", "https://hfga.io/en/news/2026-farm-bill-deal-hemp-fiber-grain-growers/"]]
+    },
+    {
+      stream: "business", kind: "Working conditions", date: "2026-12-24", region: "Global", mats: ["cotton"], uses: ["home", "bedding"],
+      title: "US forced labour list adds home textiles",
+      what: "The US Labor Department added 64 combinations of product and country to its list of goods linked to child or forced labour. Garments, home textiles and cottonseed products are among the new entries.",
+      why: "The list is not an import ban, but it shows where supplier checks are most needed.",
+      open: "Only a summary could be read, so the countries behind the home textile entries are not given here.",
+      next: "Request data", added: "2026-12-29",
+      src: [["Ecotextile News", "https://www.ecotextile.com/2026122468342/news/social-compliance-and-csr/textiles-added-to-us-forced-labour-list/"], ["US Labor Department, full list", "https://www.dol.gov/agencies/ilab/reports/child-labor/list-of-goods"]]
+    },
+    {
+      stream: "business", kind: "Prices", date: "2026-12-29", fx: ["2026-10-29", "2026-12-29", "2026-12-29"], region: "Asia", mats: ["polyester", "cotton"], uses: ["home"],
+      title: "Dearer coal raises costs for Gujarat's textile mills",
+      what: "One common coal grade rose from about 7,000 rupees per tonne (€66 per tonne) to 9,000 rupees per tonne (€90 per tonne) in two months. Indonesia's benchmark price reached $136.48 per tonne (€128 per tonne) in late December, 35% more than a year earlier.",
+      why: "Dyeing and printing need a lot of heat, so Indian mills may ask for higher fabric prices.",
+      open: "No price increases by mills are reported yet.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Textiles Resources", "https://www.textilesresources.com/news/surging-coal-prices-threaten-margins-at-gujarats-textile-mills/"]]
+    },
     /* ---------- innovation */
     {
       stream: "innovation", kind: "Journal paper", date: "2026-12-28", mats: ["polyester"], uses: ["rug"],
@@ -1330,6 +1375,13 @@ window.CONTENT = {
   /* ------------------------------------------------ LEGAL TRACKER: WORLDWIDE */
   legal: [
     {
+      region: "EU", title: "EU–India free trade agreement", status: "In preparation", date: "2027-06-30", dateText: "Summer 2027", dateLabel: "Planned start",
+      what: "Signed on 16 December 2026. EU duties of up to 12% on Indian textiles, including home textiles, and all EU duties on Indian leather end when it takes effect. The European Parliament still has to agree.",
+      why: "Goods must meet the rules of origin to be duty-free, so ask Indian suppliers now whether theirs will.",
+      materials: ["All textiles", "Leather"], uses: ["home", "sofas"], check: "secondary",
+      src: [["European Commission", "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india/eu-india-agreements_en"], ["FashionUnited", "https://fashionunited.uk/news/business/india-and-eu-sign-landmark-free-trade-agreement-eliminating-duties-on-textiles-apparel-and-leather/2026121891908"]]
+    },
+    {
       region: "EU", title: "Ban on vague green claims and labels", status: "In force", date: "2026-09-27", dateLabel: "Applies since",
       what: "Directive 2024/825 bans general claims such as \"eco-friendly\", \"green\" or \"climate friendly\" unless excellent performance is proven. Sustainability labels need a certification scheme or a public authority behind them. Claims of climate neutrality based on offsets are banned. Some countries are late with their national law. The separate Green Claims Directive is being withdrawn.",
       why: "Affects product names, labels, websites and catalogues for every category. Words like \"sustainable\" now need proof next to them.",
@@ -1401,10 +1453,10 @@ window.CONTENT = {
     },
     {
       region: "North America", title: "US hemp definition: stricter THC test", status: "In force", date: "2026-12-11", dateLabel: "Since",
-      what: "Hemp is now judged on total THC, still with a limit of 0.3%. Hemp grown for fibre stays legal and is named separately in the law.",
+      what: "Hemp is now judged on total THC, still with a limit of 0.3%. Hemp grown for fibre stays legal and is named separately in the law. A farm law signed on 23 December 2026 also allows simpler testing for it, once states have changed their plans.",
       why: "Fibre supply can continue. Ask US suppliers for updated licence and laboratory papers for the 2027 crop.",
       materials: ["Hemp"], uses: ["home", "rug", "sofas"], check: "secondary",
-      src: [["Congressional Research Service", "https://www.everycrsreport.com/files/2026-08-17_IF13136_1b80e346d4fd8190b95ec2a66e5cf8fcb027c735.html"], ["HFGA grower guidance", "https://hfga.io/en/news/federal-hemp-definition-december-2026-fiber-grain-growers/"]]
+      src: [["Congressional Research Service", "https://www.everycrsreport.com/files/2026-08-17_IF13136_1b80e346d4fd8190b95ec2a66e5cf8fcb027c735.html"], ["HFGA grower guidance", "https://hfga.io/en/news/federal-hemp-definition-december-2026-fiber-grain-growers/"], ["WeedPress on the farm law", "https://weedpress.org/2026/12/23/farm-bill-hr-11270-sec-10005-hemp-overhaul-reversed-thc-threshold/"]]
     },
     {
       region: "EU", title: "Hemp in the EU farm market rules", status: "Proposal", date: null, dateText: "No date yet", dateLabel: "Decision pending",
