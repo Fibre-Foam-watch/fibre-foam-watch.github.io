@@ -309,6 +309,196 @@ window.CONTENT = {
      background: true = older than the period, kept because it still matters */
   news: [
     {
+      stream: "innovation", review: true, kind: "Review article", date: "2026-10-14", mats: ["synth"], uses: ["home", "rug"], label: "Polyamide",
+      title: "Natural dyes on polyamide are not automatically greener", access: "free",
+      what: "Covers 158 studies on dyeing polyamide with natural dyes.",
+      concl: "Natural dyes can bond well to polyamide. But light fastness, repeatability and durability are weak, and the environmental benefit is not proven.",
+      why: "Useful when a supplier offers naturally dyed polyamide.",
+      open: "Data on cost, toxicity and pilot scale are thin.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["RSC Advances", "https://doi.org/10.1039/d6ra07080a"]]
+    },
+    {
+      stream: "innovation", review: true, kind: "Review article", date: "2026-07-31", mats: ["polyester", "cotton"], uses: ["home", "mattress", "bedding", "sofas"],
+      title: "Best routes for recycling polyester-cotton blends compared", route: "chemical", access: "free",
+      what: "Compares the ways to take polyester and cotton apart: removing the polyester or removing the cotton.",
+      concl: "Breaking down the polyester chemically and dissolving the cotton show the strongest potential, above all when the solvent is recovered.",
+      why: "Polycotton is common in bed linen and covers.",
+      open: "Purity, cotton quality, chemical use and proof at industrial scale are still weak points.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Textiles", "https://doi.org/10.3390/textiles6030092"]]
+    },
+    {
+      stream: "innovation", review: true, kind: "Review article", date: "2026-07-23", mats: ["polyester", "cotton", "synth"], uses: ["home", "rug", "sofas"],
+      title: "Where PFAS in textiles come from and go", access: "paid",
+      what: "Follows PFAS in textiles from production to use and disposal, and compares test methods and ways to remove them.",
+      concl: "PFAS escape mainly through factory emissions, wear and wrong disposal. The laboratory method LC-MS/MS is the most reliable test.",
+      why: "Background for the PFAS bans under Laws, and for choosing a test method.",
+      open: "The long-term health effects of the replacement chemicals are not clear.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Environmental Geochemistry and Health", "https://doi.org/10.1007/s10653-026-03320-7"]]
+    },
+    {
+      stream: "innovation", review: true, kind: "Review article", date: "2026-07-06", mats: ["synth"], uses: ["home", "sofas"], label: "Elastane",
+      title: "How to get elastane out of textile waste", route: "chemical", access: "free",
+      what: "Covers chemical and enzyme-based recycling of textiles that contain elastane.",
+      concl: "Chemicals can dissolve elastane or break it down without the other fibres, and enzymes can cut specific bonds. Each route still has technical hurdles.",
+      why: "A few percent of elastane in a stretch cover is enough to disturb mechanical recycling.",
+      open: "The summary does not say which route is closest to industrial use.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Resources, Conservation and Recycling (Elsevier)", "https://doi.org/10.1016/j.resconrec.2026.109066"]]
+    },
+    {
+      stream: "innovation", review: true, kind: "Review article", date: "2026-05-26", mats: "all", uses: ["home", "mattress", "rug", "bedding", "sofas"],
+      title: "Digital product passports are little tested in practice", access: "free",
+      what: "A systematic review of proposals for how digital product passports should be built.",
+      concl: "Most studies describe concepts. Few have tested them at large scale, between companies or over the whole life of a product.",
+      why: "The EU is introducing these passports, so the practical questions matter to every supplier.",
+      open: "Not specific to textiles or furniture.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Digital", "https://doi.org/10.3390/digital6020043"]]
+    },
+    {
+      stream: "innovation", review: true, kind: "Review article", date: "2026-05-16", mats: ["mmcf"], uses: ["home", "bedding"], label: "Lyocell",
+      title: "What can go wrong in the lyocell process", access: "free",
+      what: "Two decades of research on the side reactions between solvent and cellulose when lyocell is made.",
+      concl: "Side reactions cannot be avoided. They use up solvent, weaken the cellulose and discolour the fibre, so stabilisers, temperature and pulp quality matter.",
+      why: "May help to explain differences in whiteness and strength between suppliers.",
+      open: "A review of the chemistry, without data on finished textiles.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Cellulose", "https://doi.org/10.1007/s10570-026-07081-5"]]
+    },
+    {
+      stream: "innovation", review: true, kind: "Review article", date: "2026-05-12", mats: ["foam"], uses: ["mattress", "bedding", "sofas"],
+      title: "Foam without isocyanates: progress and remaining hurdles", access: "free",
+      what: "Compares foams made without isocyanates with ordinary polyurethane foam: chemistry, foaming, uses and end of life.",
+      concl: "Development has sped up in the last five years, but technical, environmental and cost hurdles remain before these foams can compete.",
+      why: "EU rules restrict the use of isocyanates, the key chemicals for today's foam.",
+      open: "The summary gives no price or date for foam of mattress quality.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Chemical Society Reviews", "https://doi.org/10.1039/d5cs00144g"]]
+    },
+    {
+      stream: "innovation", review: true, kind: "Review article", date: "2026-05-11", mats: ["polyester", "synth"], uses: ["home", "rug", "sofas"],
+      title: "Textile factories already release microfibres at every step", access: "free",
+      what: "Looks at how much microplastic fibre is lost in spinning, weaving, dyeing and finishing, before a product is sold.",
+      concl: "Every production step loses fibres. Wastewater from dye houses can hold up to 54,100 microfibres per litre.",
+      why: "Losses in the factory are something suppliers can measure and reduce.",
+      open: "The summary does not say how well the studies can be compared.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Textiles", "https://doi.org/10.3390/textiles6020061"]]
+    },
+    {
+      stream: "innovation", review: true, kind: "Review article", date: "2026-04-09", mats: ["synth"], uses: ["home", "rug"], label: "Polyamide",
+      title: "Polyamide recycling: scale and value are the barriers", route: "general", access: "free",
+      what: "Covers mechanical, chemical and solvent-based recycling of polyamide, with case studies.",
+      concl: "There are technical breakthroughs, but scaling up and getting a high-value product remain the main barriers.",
+      why: "Polyamide is a common pile fibre in hard-wearing carpets.",
+      open: "It covers car parts as well as textiles, so not everything applies to carpets.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Catalysts", "https://doi.org/10.3390/catal16040340"]]
+    },
+    {
+      stream: "innovation", review: true, kind: "Review article", date: "2026-03-18", mats: ["leather"], uses: ["sofas"],
+      title: "Leathers from plants, fungi and microbes compared", access: "free",
+      what: "Compares leather alternatives from plant waste, fungi and microbial cellulose with animal and synthetic leather.",
+      concl: "Materials from fungi come close to industrial standards, but strength, water resistance and consistent production remain weak points.",
+      why: "Includes named products such as Vegea, Desserto and Piñatex.",
+      open: "The focus is on fashion and cars, not on sofas.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Materials", "https://doi.org/10.3390/ma19061198"]]
+    },
+    {
+      stream: "innovation", review: true, kind: "Review article", date: "2026-03-05", mats: ["polyester", "cotton", "mmcf", "synth", "wool"], uses: ["home", "mattress", "rug", "bedding", "sofas"],
+      title: "What limits fibre-to-fibre recycling, fibre by fibre", route: "general", access: "free",
+      what: "Covers mechanical, chemical and biological recycling of cotton, polyester, viscose, polyamide and wool, seen from what happens to the fibre.",
+      concl: "Mixed waste, fibre blends and loss of quality are the main barriers. Material design, process and policy have to change together.",
+      why: "A good starting point: it compares the routes by quality of the recycled fibre and by scale.",
+      open: "The summary gives no costs.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Textiles", "https://doi.org/10.3390/textiles6010030"]]
+    },
+    {
+      stream: "innovation", review: true, kind: "Review article", date: "2026-03-02", mats: ["polyester", "cotton", "mmcf", "synth", "wool"], uses: ["home", "mattress", "rug", "bedding", "sofas"],
+      title: "Sorting textile waste by fibre remains a bottleneck", route: "general", access: "free",
+      what: "Compares ways to identify fibres in textile waste, from labels and touch to infrared light and AI.",
+      concl: "The authors do not see automated sorting established at commercial scale yet, because of mixed materials, limits of the equipment and high cost.",
+      why: "Recycling plants need waste of a known fibre, so sorting decides how much they can use.",
+      open: "A short review, based on a little over 20 studies.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Textiles", "https://doi.org/10.3390/textiles6010028"]]
+    },
+    {
+      stream: "innovation", review: true, kind: "Review article", date: "2026-02-20", mats: ["bast", "cotton"], uses: ["home", "rug", "sofas"],
+      title: "Natural fibres: better extraction, but uneven quality", access: "free",
+      what: "Covers properties, extraction and treatment of natural fibres, including cotton, jute, hemp and flax.",
+      concl: "Newer methods, such as retting with enzymes or microwaves, can raise quality with less impact. Uneven quality, water use and processing cost remain problems.",
+      why: "Puts jute, hemp, flax and cotton side by side, also for home furnishing.",
+      open: "A broad overview, not a guide to one fibre.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["RSC Advances", "https://doi.org/10.1039/d5ra09029f"]]
+    },
+    {
+      stream: "innovation", review: true, kind: "Review article", date: "2026-02-15", mats: ["bast"], uses: ["home", "rug", "sofas"], label: "Hemp",
+      title: "Green solvents could speed up the softening of hemp", access: "paid",
+      what: "Compares new solvents for removing the natural glue in hemp with today's chemical and biological methods.",
+      concl: "One solvent system kept over 90% of the cellulose and removed nearly all lignin at moderate temperature. Combined methods halved the time.",
+      why: "Softening and cleaning the fibre is the bottleneck for textile hemp.",
+      open: "Laboratory scale. Cost and common test methods are open.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["International Journal of Biological Macromolecules (Elsevier)", "https://doi.org/10.1016/j.ijbiomac.2026.150906"]]
+    },
+    {
+      stream: "innovation", review: true, kind: "Review article", date: "2026-02-11", mats: ["foam"], uses: ["mattress", "bedding", "sofas"],
+      title: "Glycolysis leads the chemical recycling of foam", route: "chemical", access: "free",
+      what: "Compares the chemical routes for turning polyurethane foam back into raw materials, and how mature each one is.",
+      concl: "Glycolysis is the mature route and can give very pure polyols. Acidolysis is milder and faster. Combinations of the two are now entering industrial use.",
+      why: "Shows what is behind the industrial projects Renuva, Circufoam and Recpur.",
+      open: "Enzymes and foams designed to be taken apart are still at an early stage.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["ACS Sustainable Chemistry & Engineering", "https://doi.org/10.1021/acssuschemeng.5c12134"]]
+    },
+    {
+      stream: "innovation", review: true, kind: "Review article", date: "2025-07-05", mats: ["polyester", "synth"], uses: ["home", "rug", "sofas"],
+      title: "Dyes are a bottleneck in recycling synthetic textiles", route: "chemical", access: "free",
+      what: "Compares three ways to remove colour from polyester and polyamide waste.",
+      concl: "Washing the dye out leaves the polymer intact but may be incomplete. Dissolving cleans better, and chemical breakdown gives material like new.",
+      why: "Colour left in the waste limits what the recycled fibre can be used for.",
+      open: "Environmental impact and scale are a concern for every method.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Waste Management (Elsevier)", "https://doi.org/10.1016/j.wasman.2025.114979"], ["Free manuscript, University of Turin", "https://hdl.handle.net/2318/2086610"]]
+    },
+    {
+      stream: "innovation", review: true, kind: "Review article", date: "2025-01-21", mats: ["pp", "polyester", "synth"], uses: ["rug"],
+      title: "Old carpets as raw material for plastic composites", route: "general", access: "paid",
+      what: "Covers the ways to recycle carpets, and studies that mix carpet waste into plastics.",
+      concl: "Most parts of a carpet can be recycled, but little is. Pile, backing and latex are different materials bound together.",
+      why: "One of the few reviews that cover polypropylene rugs.",
+      open: "Much of the background is from Egypt, and the products are plastics, not new rugs.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Journal of Thermoplastic Composite Materials", "https://doi.org/10.1177/08927057251316238"]]
+    },
+    {
+      stream: "innovation", review: true, kind: "Review article", date: "2024-07-20", mats: ["polyester", "cotton", "synth"], uses: ["home", "mattress", "bedding", "sofas"],
+      title: "Separating cotton, polyester and elastane from blends", route: "chemical", access: "free",
+      what: "Explains how to take mixed textiles apart by dissolving or breaking down one fibre at a time.",
+      concl: "Mechanical recycling cannot separate fibre blends. Dissolving or chemically breaking down one fibre can.",
+      why: "Stretch covers and polycotton bed linen are blends like these.",
+      open: "The summary does not compare cost or scale.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Sustainability", "https://doi.org/10.3390/su16146206"]]
+    },
+    {
+      stream: "innovation", review: true, kind: "Review article", date: "2023-11-07", mats: ["polyester", "cotton", "synth", "wool"], uses: ["home", "mattress", "rug", "bedding", "sofas"],
+      title: "Most textile recycling studies use clean factory waste", route: "general", access: "free",
+      what: "Covers mechanical, chemical and biochemical recycling of cotton, wool, polyester, polyamide and acrylic, and how waste is sorted.",
+      concl: "Most technologies were tested on factory waste, where fibres and dyes are known. Used textiles could be recycled by chemical and biological routes.",
+      why: "Cited about 300 times, so a common reference in this field.",
+      open: "From 2023, so newer plants and projects are missing.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Textile Research Journal", "https://doi.org/10.1177/00405175231210239"]]
+    },
+    {
       stream: "business", kind: "Prices", date: "2026-12-29", region: "Global", mats: ["polyester", "pp", "foam", "synth"], uses: ["home", "mattress", "rug", "bedding", "sofas"],
       title: "Hormuz crisis keeps raw material costs unstable",
       what: "The Strait of Hormuz, a main route for oil and chemicals, was closed in March because of the war with Iran. Polypropylene rose 24% that month. After new tanker attacks in December, oil is back at about $91 (€85) per barrel.",
@@ -646,9 +836,10 @@ window.CONTENT = {
       src: [["Next Materials", "https://doi.org/10.1016/j.nxmate.2026.104139"]]
     },
     {
-      stream: "innovation", kind: "Review paper", date: "2026-11-19", mats: ["pp", "polyester", "wool"], uses: ["rug"],
-      title: "Carpet recycling hinges on the backing", route: "general",
-      what: "A review of carpet waste shows that pile yarn can be less than half the weight. Latex, filler and backing decide which recycling routes work.",
+      stream: "innovation", review: true, kind: "Review article", date: "2026-11-19", mats: ["pp", "polyester", "wool"], uses: ["rug"],
+      title: "Carpet recycling hinges on the backing", route: "general", access: "paid",
+      what: "Covers carpet and textile waste as raw material for acoustic panels.",
+      concl: "Pile yarn can be less than half the weight of a carpet. Latex, filler and backing decide which recycling routes work.",
       why: "Changing the backing may do more for recyclability than changing the pile fibre.",
       open: "The review looked at reuse in acoustic panels, not in new rugs.", next: "Explore a trial",
       src: [["Building Acoustics", "https://doi.org/10.1177/1351010x261507450"]]
@@ -1236,9 +1427,10 @@ window.CONTENT = {
       src: [["Sustainability & Circularity NOW", "https://doi.org/10.1055/a-3010-5870"]]
     },
     {
-      stream: "innovation", kind: "Journal paper", date: "2026-10-22", mats: ["mmcf"], uses: ["home"],
-      title: "Review: new solvents could replace the viscose process",
-      what: "The review compares today's spinning methods with ionic liquids, which dissolve cellulose and can be recovered. Old textiles and paper can also serve as raw material.",
+      stream: "innovation", review: true, kind: "Review article", date: "2026-10-22", mats: ["mmcf"], uses: ["home"],
+      title: "New solvents could replace the viscose process", access: "free",
+      what: "Compares today's ways of spinning cellulose fibres with newer solvents.",
+      concl: "Ionic liquids dissolve cellulose and can be recovered. Old textiles and paper can also serve as raw material.",
       why: "Most MMCF is still made with the viscose process, which needs many chemicals and much water and energy.",
       open: "Costs at industrial scale are not settled.",
       next: "Monitor", added: "2026-12-29",
@@ -1460,9 +1652,10 @@ window.CONTENT = {
       src: [["Materials Research Express", "https://doi.org/10.1088/2053-1591/aec916"]]
     },
     {
-      stream: "innovation", kind: "Journal paper", date: "2026-12-01", mats: ["leather"], uses: ["sofas"],
-      title: "Review: leather from mushrooms still needs strengthening",
-      what: "The review covers how leather-like sheets are grown from fungi. Most current work goes into making them stronger, with softeners, crosslinking, pressing and coatings.",
+      stream: "innovation", review: true, kind: "Review article", date: "2026-12-01", mats: ["leather"], uses: ["sofas"],
+      title: "Leather from mushrooms still needs strengthening", access: "free",
+      what: "Covers how leather-like sheets are grown from fungi.",
+      concl: "Most current work goes into making the sheets stronger, with softeners, crosslinking, pressing and coatings.",
       why: "Useful overview before talking to suppliers of mushroom leather.",
       open: "A review of research, not a test of products.",
       next: "Monitor", added: "2026-12-29",

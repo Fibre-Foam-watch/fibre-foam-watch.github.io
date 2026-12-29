@@ -150,6 +150,7 @@ footer p{max-width:80ch}
  .facts2 tr{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:16px;padding-block:10px;border-top:1px solid var(--line)}.facts2 td{border:0;padding:0}.facts2 td:first-child{grid-row:1/3}
  .law summary{grid-template-columns:minmax(0,1fr)}.law .body{padding:0 0 18px}.law .when{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline}
 }
+@media(max-width:374px){#steps{flex-wrap:nowrap;gap:4px}#steps button{flex:1 1 auto;padding-inline:5px;font-size:14px}}
 @media print{.bar{display:none}}
 </style>
 </head>
@@ -177,7 +178,7 @@ footer p{max-width:80ch}
 </div></section>
 
 <section id="p-innovation" role="tabpanel" aria-labelledby="t-innovation" hidden><div class="wrap">
-  <p class="lead">Research, and new technology on its way to production.</p>
+  <p class="lead">Research, review articles, and new technology on its way to production.</p>
   <div class="regions" id="steps" role="group" aria-label="Kind of innovation news"></div>
   <div id="innovation"></div>
 </div></section>
@@ -210,11 +211,11 @@ footer p{max-width:80ch}
 </div></section>
 </main>
 
-<footer><div class="wrap"><p>Summaries are written for this page, with links to the originals. Journal papers are peer-reviewed and summarised from their abstracts. University, project and conference news is not peer-reviewed. “Why it matters” and “Next step” are suggestions, and processing countries without a figure are general industry knowledge. Prices are general information from the source and date shown next to them. Nothing here is legal advice: check the official text before acting on it.</p>
+<footer><div class="wrap"><p>Summaries are written for this page, with links to the originals. Journal papers and review articles are peer-reviewed and summarised from their abstracts. Market and company news stays here for one year, innovation for two and review articles for four. University, project and conference news is not peer-reviewed. “Why it matters” and “Next step” are suggestions, and processing countries without a figure are general industry knowledge. Prices are general information from the source and date shown next to them. Nothing here is legal advice: check the official text before acting on it.</p>
 <p style="margin-top:10px">Amounts in other currencies are converted to euro with the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener">European Central Bank reference rate</a> of the day of the price or news.</p>
 <p style="margin-top:10px">Drafted with AI and checked before publishing. © 2026 Fibre Foam watch. All rights reserved. Independent page, not connected to any company or organisation named on it.</p></div></footer>
 
-<script src="content.js?v=b0929fba"></script>
+<script src="content.js?v=f9d80a25"></script>
 <script>
 {
 const C=window.CONTENT,$=id=>document.getElementById(id);
@@ -241,7 +242,7 @@ const ART=(()=>{const W=1400,H=460,n=x=>x.toFixed(1);
   const g=(id,[a,b])=>`<g mask="url(#${id})"><path class="t1" d="${a}"/><path class="t2" d="${b}"/></g>`,m=(id,a,b,x,y)=>`<linearGradient id="g${id}"><stop offset="${a}" stop-color="${x}"/><stop offset="${b}" stop-color="${y}"/></linearGradient><mask id="${id}"><rect width="${W}" height="${H}" fill="url(#g${id})"/></mask>`;
   return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMaxYMin slice" aria-hidden="true" focusable="false"><defs>${m('ma',.68,.83,'#fff','#000')}${m('mb',.69,.84,'#000','#fff')}</defs>${g('ma',weave())}${g('mb',cells(37,.62,.9,.022))}</svg>`})();
 $('art').innerHTML=ART;
-let step='all';   /* Research or Scaling up in Innovation */
+let step='all';   /* Research, Reviews or Scaling up in Innovation */
 const TABS={overview:'Overview',innovation:'Innovation',market:'Market',companies:'Companies',recycled:'Recycling',laws:'Laws'};
 let allEv=false;   /* all fairs open in the overview */
 
@@ -257,7 +258,7 @@ const matOk=m=>!v.use.size||[...v.use].some(u=>fits(m,u)),useOk=u=>!v.mat.size||
   for(const x of (q.get('material')||'').split(',')){const m=old[x]||x;if(m in M)v.mat.add(m)}
   for(const u of (q.get('category')||'').split(','))if(u in C.uses&&useOk(u))v.use.add(u);
   for(const m of [...v.mat])if(!matOk(m))v.mat.delete(m);
-  const t={business:'market',events:'overview'}[q.get('tab')]||q.get('tab');if(t in TABS)v.tab=t;if(q.get('tab')==='events')allEv=true;if(['research','scaling'].includes(q.get('show')))step=q.get('show');   /* old links keep working */
+  const t={business:'market',events:'overview'}[q.get('tab')]||q.get('tab');if(t in TABS)v.tab=t;if(q.get('tab')==='events')allEv=true;if(['research','reviews','scaling'].includes(q.get('show')))step=q.get('show');   /* old links keep working */
 }
 const query=()=>[v.mat.size&&'material='+[...v.mat].join(','),v.use.size&&'category='+[...v.use].join(','),v.tab!=='overview'&&'tab='+v.tab].filter(Boolean).join('&');
 const and=a=>a.length<2?a.join(''):a.some(x=>/ and /.test(x))?a.join(', '):a.slice(0,-1).join(', ')+' and '+a.at(-1);
@@ -276,14 +277,16 @@ $('held').innerHTML=C.held.map(([t,d])=>`<div><dt>${esc(t)}</dt><dd>${esc(d)}</d
 
 const rank=l=>!l.date?1:day(l.date)>=now?0:2;
 const lawList=()=>C.legal.filter(hit).sort((a,b)=>rank(a)-rank(b)||(rank(a)===0?day(a.date)-day(b.date):rank(a)===2?day(b.date)-day(a.date):0));
+/* how long an item stays: market and company news one year, innovation two years, review articles four */
+const daysOld=n=>(day(C.updated)-day(n.date))/864e5,YEAR=366;
 /* news about one company that also concerns a material shows under Market and under Companies */
-const inTab={innovation:n=>n.stream==='innovation'||!!n.stage,market:n=>n.stream==='business'&&!['planned','pilot'].includes(n.stage)&&(!n.company||n.mats==='all'||n.mats.length>0),companies:n=>!!n.company};
+const inTab={innovation:n=>(n.stream==='innovation'||!!n.stage)&&daysOld(n)<=(n.review?4:2)*YEAR,market:n=>n.stream==='business'&&daysOld(n)<=YEAR&&!['planned','pilot'].includes(n.stage)&&(!n.company||n.mats==='all'||n.mats.length>0),companies:n=>!!n.company&&daysOld(n)<=YEAR};
 const homeTab=n=>n.stream==='innovation'?'innovation':n.company?'companies':inTab.market(n)?'market':'innovation';
 const STAGE={planned:'Planned',pilot:'Pilot',running:'In production',stopped:'Stopped',mixed:'Several stages'};
 const newsList=t=>C.news.filter(n=>inTab[t](n)&&hit(n)).sort((a,b)=>day(b.date)-day(a.date));
 const evList=()=>C.events.filter(e=>hit(e)&&day(e.until)>=now).sort((a,b)=>day(a.date)-day(b.date));
 let route='all',kind='all';
-const recList=()=>C.news.filter(n=>n.route&&hit(n)).sort((a,b)=>day(b.date)-day(a.date));
+const recList=()=>C.news.filter(n=>n.route&&hit(n)&&daysOld(n)<=(n.stream==='innovation'||n.stage?2:1)*YEAR).sort((a,b)=>day(b.date)-day(a.date));
 
 const chip=(k,id,name,on,dis,full)=>`<button type="button" id="${k}-${id.replace(/\W/g,'_')}" data-k="${k}" data-v="${esc(id)}" aria-pressed="${on}"${dis?' disabled title="Does not go with the current choice"':full&&full!==name?` title="${esc(full)}"`:''}>${esc(name)}</button>`;
 /* nothing below the title moves when the choice changes: the title stays on one line, without the text in brackets if there is no room */
@@ -309,14 +312,16 @@ function head(){
 }
 const fresh=n=>n.added===C.updated&&C.updated!==C.first;
 const card=n=>`<article>
-      <div class="small">${fresh(n)?'<span class="new">New</span> ':''}${n.stage?`<span class="stage">${STAGE[n.stage]}</span> `:''}<b>${esc(matNames(n))}</b>. ${esc(n.kind)}, ${esc(n.dateText||fmt(n.date))}${n.region?', '+esc(n.region):''}</div>
-      <h3>${esc(n.title)}</h3><p>${esc(n.what)}</p><p class="why"><b>Why it matters:</b> ${esc(n.why)}</p>
+      <div class="small">${fresh(n)?'<span class="new">New</span> ':''}${n.stage?`<span class="stage">${STAGE[n.stage]}</span> `:''}${n.review?`<span class="stage">${n.access==='free'?'Free to read':'Paid'}</span> `:''}<b>${esc(matNames(n))}</b>. ${esc(n.kind)}, ${esc(n.dateText||fmt(n.date))}${n.region?', '+esc(n.region):''}</div>
+      <h3>${esc(n.title)}</h3><p>${esc(n.what)}</p>${n.concl?`<p><b>Main conclusion:</b> ${esc(n.concl)}</p>`:''}<p class="why"><b>Why it matters:</b> ${esc(n.why)}</p>
       ${n.open?`<p><b>Still open:</b> ${esc(n.open)}</p>`:''}
-      <div class="small" style="margin-top:8px">${n.next==='Monitor'?'':`Next step: ${esc(low(n.next))}. `}${esc(useText(n.uses))}</div>${links(n.src)}</article>`;
+      <div class="small" style="margin-top:8px">${n.review?'Written from the published summary. ':''}${n.next==='Monitor'?'':`Next step: ${esc(low(n.next))}. `}${esc(useText(n.uses))}</div>${links(n.src)}</article>`;
 /* news by month: the newest months are open until at least `min` items show, older ones are folded; a large line marks a change of year */
-const cards=(all,min=10)=>{
+const cards=(all,min=10,flat=false)=>{
+  const dated=l=>l.map(n=>card(n).replace('<article>',`<article><div class="mon">${esc(day(n.date).toLocaleDateString('en-GB',{month:'long',year:'numeric'}))}</div>`)).join('');
+  if(flat&&all.length>8){const m=innerWidth>860?20:10,cut=all.length>m+2?m:all.length;return `<div class="flat"><div class="list few">${dated(all.slice(0,cut))}</div>${cut<all.length?`<div class="list few rest" hidden>${dated(all.slice(cut))}</div><button type="button" class="restb">Show ${all.length-cut} older reviews</button>`:''}</div>`}
   /* a short list fills both columns, with the month above each item instead of a line for every month */
-  if(all.length<=8&&new Set(all.map(n=>n.date.slice(0,7))).size>1)return `<div class="list few">${all.map(n=>card(n).replace('<article>',`<article><div class="mon">${esc(day(n.date).toLocaleDateString('en-GB',{month:'long',year:'numeric'}))}</div>`)).join('')}</div>`;
+  if(all.length<=8&&new Set(all.map(n=>n.date.slice(0,7))).size>1)return `<div class="list few">${dated(all)}</div>`;
   const g=new Map();for(const n of all){const k=n.date.slice(0,7);g.has(k)?g.get(k).push(n):g.set(k,[n])}
   let shown=0,year='';const cap=innerWidth>860?10:6;
   return [...g].map(([k,l])=>{
@@ -325,14 +330,16 @@ const cards=(all,min=10)=>{
 const showRest=d=>{const x=d.querySelector('.rest');if(x){x.hidden=false;d.querySelector('.restb').hidden=true}};
 const recent=n=>(day(C.updated)-day(n.date))/864e5<=92;
 const FARMED=['cotton','bast','wool','down','leather'];   /* the Farming button, and farms in the line above it, only show for these */
+const STEP={all:n=>!n.review||daysOld(n)<=2*YEAR,research:n=>!n.stage&&!n.review,reviews:n=>!!n.review,scaling:n=>!!n.stage};
 function news(){
   const farmed=inView().some(m=>FARMED.includes(m.id));if(!farmed&&kind==='farming')kind='all';
   $('kinds').innerHTML=farmed?[['all','All'],['materials','Materials and trade'],['farming','Farming']].map(([k,n])=>chip('kin',k,n,kind===k)).join(''):'';$('kinds').hidden=!farmed;$('mktLead').textContent=farmed?'Supply, prices and trade, and news from farms.':'Supply, prices and trade.';
-  $('steps').innerHTML=[['all','All'],['research','Research'],['scaling','Scaling up']].map(([k,n])=>chip('stp',k,n,step===k)).join('');
+  $('steps').innerHTML=[['all','All'],['research','Research'],['reviews','Reviews'],['scaling','Scaling up']].map(([k,n])=>chip('stp',k,n,step===k)).join('');
   for(const s of ['innovation','market','companies']){
-    const full=newsList(s),all=s==='market'&&kind!=='all'?full.filter(n=>(kind==='farming')===!!n.farm):s==='innovation'&&step!=='all'?full.filter(n=>(step==='scaling')===!!n.stage):full;
+    const full=newsList(s),all=s==='market'&&kind!=='all'?full.filter(n=>(kind==='farming')===!!n.farm):s==='innovation'?full.filter(STEP[step]):full;
     const quiet=s==='companies'||s==='market'&&kind!=='all'||s==='innovation'&&step!=='all'?[]:inView().filter(m=>!all.some(n=>n.mats!=='all'&&n.mats.includes(m.id)&&recent(n))).map(m=>low(short(m)));
-    $(s).innerHTML=(all.length?cards(all):none(s==='companies'?'No company news for this choice. Most company news is sorted by product category, so try it without a material.':s==='market'&&kind==='farming'?'No farm news for this choice. It covers cotton, jute, linen, hemp, wool, down and leather.':s==='innovation'&&step!=='all'?`Nothing under ${step==='scaling'?'Scaling up':'Research'} for this choice yet.`:'No news for this choice.'))+(quiet.length?`<p class="quiet">Nothing in the last three months: ${esc(quiet.join(', '))}.</p>`:'');
+    const older=s==='innovation'&&step==='all'?full.length-all.length:0;
+    $(s).innerHTML=(all.length?cards(all,10,s==='innovation'&&step==='reviews'):none(s==='companies'?'No company news for this choice. Most company news is sorted by product category, so try it without a material.':s==='market'&&kind==='farming'?'No farm news for this choice. It covers cotton, jute, linen, hemp, wool, down and leather.':s==='innovation'&&step!=='all'?`Nothing under ${{scaling:'Scaling up',reviews:'Reviews'}[step]||'Research'} for this choice yet.`:'No news for this choice.'))+(older?`<p class="quiet">${older===1?'One older review article is':older+' older review articles are'} under Reviews.</p>`:'')+(quiet.length?`<p class="quiet">Nothing in the last three months: ${esc(quiet.join(', '))}.</p>`:'');
   }
 }
 const LEVEL=['Not found','Laboratory','Pilot','Early commercial','Commercial'];
@@ -430,7 +437,7 @@ $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)t
 $('tabs').addEventListener('keydown',e=>{const k=Object.keys(TABS),i=k.indexOf(v.tab),n={ArrowRight:(i+1)%k.length,ArrowLeft:(i+k.length-1)%k.length,Home:0,End:k.length-1}[e.key];if(n!==undefined){e.preventDefault();tab(k[n],true)}});
 $('next').addEventListener('click',e=>{if(e.target.id==='goLaw'){regions.clear();laws();tab('laws');const d=[...$('laws').querySelectorAll('details')].find(x=>x.querySelector('h3').textContent===e.target.textContent);if(d){d.open=true;d.scrollIntoView({block:'center'})}}
   if(e.target.id==='goEv'){allEv=true;events();tab('overview');$('evs').scrollIntoView()}});
-document.querySelector('main').addEventListener('click',e=>{if(e.target.classList.contains('restb'))showRest(e.target.closest('details'))});
+document.querySelector('main').addEventListener('click',e=>{if(e.target.classList.contains('restb'))showRest(e.target.closest('details,.flat'))});
 $('steps').addEventListener('click',e=>{const b=e.target.closest('button');if(b){step=b.dataset.v;news();$(b.id).focus({preventScroll:true})}});
 $('kinds').addEventListener('click',e=>{const b=e.target.closest('button');if(b){kind=b.dataset.v;news();$(b.id).focus({preventScroll:true})}});
 $('routes').addEventListener('click',e=>{const b=e.target.closest('button');if(b){route=b.dataset.v;recycled();$(b.id).focus({preventScroll:true})}});
