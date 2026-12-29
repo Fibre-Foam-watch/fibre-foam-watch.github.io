@@ -108,7 +108,7 @@ article .small{margin:0 0 4px}article .small b{color:var(--ink)}article .src{mar
 /* overview */
 .now2{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px clamp(28px,4vw,56px)}
 .now2 h2{margin-bottom:4px}.chk{margin-bottom:12px}.now2 h3{margin-bottom:8px}
-.facts2{width:100%;border-collapse:collapse;margin-top:18px}.facts2 td{padding:9px 14px 9px 0;border-top:1px solid var(--line);vertical-align:top;font-size:15.5px}
+.facts2{width:100%;border-collapse:collapse;margin-top:18px;table-layout:fixed}.facts2 td:first-child{width:33%}.facts2 td:nth-child(2){width:44%}.facts2 td{padding:9px 14px 9px 0;border-top:1px solid var(--line);vertical-align:top;font-size:15.5px}
 .facts2 td:nth-child(2){font-weight:650}.eur{display:block;font-weight:400}.facts2 .small{display:block}.by{display:block;font-weight:400;font-size:14px;line-height:1.4;color:var(--soft);margin-top:2px}.by a{color:inherit}
 .gi{margin-top:12px;padding:9px 13px;background:var(--panel);border-inline-start:4px solid var(--gold-fill);font-size:14.5px;line-height:1.45}.gi+.src{margin-top:9px}
 .up{color:var(--blue)}.down{color:var(--gold)}
@@ -153,7 +153,7 @@ footer p{max-width:80ch}
  summary{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}summary .mid{grid-column:1/-1;grid-row:2}.urow{grid-template-columns:minmax(0,1fr)}
  .facts{grid-template-columns:minmax(0,1fr)}
  .evm{grid-template-columns:minmax(0,1fr);gap:9px}.evm>div{display:grid;grid-template-columns:140px minmax(0,1fr);column-gap:8px}.evm b{grid-row:1/3;line-height:1.5;font-size:14.5px}.evm{min-height:162px;grid-auto-rows:48px;align-content:start}.evm a{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px}.wide{display:none}.top{grid-template-columns:minmax(0,1fr);gap:2px}.side{display:contents}.upd{order:-1;margin-bottom:0}.next{font-size:14px}.next>span{justify-content:flex-start}
- .facts2 tr{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:16px;padding-block:10px;border-top:1px solid var(--line)}.facts2 td{border:0;padding:0}.facts2 td:first-child{grid-row:1/3}
+ .facts2 tr{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:16px;padding-block:10px;border-top:1px solid var(--line)}.facts2 td{border:0;padding:0}.facts2 td:first-child{grid-row:1/3}.facts2 td:first-child,.facts2 td:nth-child(2){width:auto}
  .law summary{grid-template-columns:minmax(0,1fr)}.law .body{padding:0 0 18px}.law .when{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline}
 }
 @media(max-width:374px){#steps,#sides,#kinds{flex-wrap:nowrap;gap:4px}:is(#steps,#sides,#kinds) button{flex:1 1 auto;padding-inline:5px;font-size:14px}}
@@ -227,7 +227,7 @@ footer p{max-width:80ch}
 <p style="margin-top:10px">Amounts in other currencies are converted to euro with the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener">European Central Bank reference rate</a> of the day of the price or news.</p>
 <p style="margin-top:10px">Drafted with AI and checked before publishing. © 2026 Fibre Foam watch. All rights reserved. Independent page, not connected to any company or organisation named on it.</p></div></footer>
 
-<script src="content.js?v=90659ce4"></script>
+<script src="content.js?v=6d2b5687"></script>
 <script>
 {
 const C=window.CONTENT,$=id=>document.getElementById(id);
