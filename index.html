@@ -278,10 +278,12 @@ const cards=(all,min=10)=>{
     return `${line}<details class="month"${open?' open':''}><summary><h2>${esc(day(k+'-01').toLocaleDateString('en-GB',{month:'long',year:'numeric'}))}</h2><span class="small">${l.length} ${l.length===1?'item':'items'}</span></summary><div class="list">${l.slice(0,l.length>cap+2?cap:l.length).map(card).join('')}</div>${l.length>cap+2?`<div class="list rest" hidden>${l.slice(cap).map(card).join('')}</div><button type="button" class="restb">Show ${l.length-cap} more from ${esc(day(k+'-01').toLocaleDateString('en-GB',{month:'long'}))}</button>`:''}</details>`}).join('')};
 const showRest=d=>{const x=d.querySelector('.rest');if(x){x.hidden=false;d.querySelector('.restb').hidden=true}};
 const recent=n=>(day(C.updated)-day(n.date))/864e5<=92;
+const FARMED=['cotton','bast','wool','down','leather'];   /* the Farming button only shows for these */
 function news(){
+  const farmed=inView().some(m=>FARMED.includes(m.id));if(!farmed&&kind==='farming')kind='all';
   for(const s of ['innovation','business']){
     const biz=s==='business',full=newsList(s),all=biz&&kind!=='all'?full.filter(n=>kind===(n.company?'companies':n.farm?'farming':'materials')):full;
-    if(biz)$('kinds').innerHTML=[['all','All'],['materials','Materials and trade'],['farming','Farming'],['companies','Companies']].map(([k,n])=>chip('kin',k,n,kind===k)).join('');
+    if(biz)$('kinds').innerHTML=[['all','All'],['materials','Materials and trade'],...(farmed?[['farming','Farming']]:[]),['companies','Companies']].map(([k,n])=>chip('kin',k,n,kind===k)).join('');
     const quiet=biz&&kind!=='all'?[]:inView().filter(m=>!all.some(n=>n.mats!=='all'&&n.mats.includes(m.id)&&recent(n))).map(m=>low(short(m)));
     $(s).innerHTML=(all.length?cards(all):none(biz&&kind==='companies'?'No company news for this choice. Most company news is sorted by product category, so try it without a material.':biz&&kind==='farming'?'No farm news for this choice. It covers cotton, jute, linen, hemp, wool, down and leather.':'No news for this choice.'))+(quiet.length?`<p class="quiet">Nothing in the last three months: ${esc(quiet.join(', '))}.</p>`:'');
   }
