@@ -23,11 +23,11 @@ main{min-height:70vh}section{padding-block:clamp(24px,3vw,40px)}[hidden]{display
 .lead{max-width:66ch;margin-top:12px;color:var(--soft)}[role=tabpanel] .lead:first-child{margin-top:0}
 /* top: the two ways in */
 header{background:var(--field);color:var(--field-ink)}
-header .wrap{padding-block:18px 20px}
+header .wrap{padding-block:11px 20px}
 .top{display:grid;grid-template-columns:minmax(0,1fr) fit-content(54%);gap:4px 32px;align-items:center}
-header h1{font-size:clamp(28px,3.4vw,40px);max-width:none;white-space:nowrap;overflow:hidden;height:clamp(32px,3.81vw,45px);line-height:clamp(32px,3.81vw,45px)}
-.next{font-size:14.5px;line-height:22px;min-height:44px;color:var(--field-soft);text-align:end}.next>span{display:flex;justify-content:flex-end;gap:.3em;white-space:nowrap}.upd{position:absolute;top:0;inset-inline-end:0;font-size:14px;line-height:1.7;color:var(--field-soft)}.next button{all:unset;flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;cursor:pointer;color:#fff;font-weight:650;text-decoration:underline;text-underline-offset:3px}.next button:focus-visible{outline:3px solid #fff;outline-offset:2px}
-.ways{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:14px clamp(24px,3vw,36px);margin-top:14px;position:relative}
+header h1{position:relative;z-index:1;font-size:clamp(28px,3.4vw,40px);max-width:none;white-space:nowrap;overflow:hidden;height:clamp(32px,3.81vw,45px);line-height:clamp(32px,3.81vw,45px)}
+.next{font-size:14.5px;line-height:22px;min-height:44px;color:var(--field-soft);text-align:end}.next>span{display:flex;justify-content:flex-end;gap:.3em;white-space:nowrap}.upd{width:fit-content;margin-inline-start:auto;font-size:13px;line-height:18px;margin-bottom:2px;color:var(--field-soft)}.next button{all:unset;flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;cursor:pointer;color:#fff;font-weight:650;text-decoration:underline;text-underline-offset:3px}.next button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.ways{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:14px clamp(24px,3vw,36px);margin-top:8px}
 fieldset{border:0;margin:0;padding:0}legend{padding:0;font-weight:650;margin-bottom:8px}
 .pick{display:flex;flex-wrap:wrap;gap:8px}
 .pick button{color:#fff;border-color:#7c88bd;flex:1 1 auto;max-width:100%;text-align:center;line-height:1.2}
@@ -146,7 +146,7 @@ footer p{max-width:80ch}
  .tabs{flex:1;justify-content:space-between;gap:0;margin-inline:-6px}.tabs button,.tabs button:first-child{font-size:clamp(11.5px,3.25vw,15px);padding:4px 2px 0;margin:0}.tabs span{display:block;min-width:0;text-align:center;margin:0;font-size:13px;line-height:1.1}
  summary{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}summary .mid{grid-column:1/-1;grid-row:2}
  .facts{grid-template-columns:minmax(0,1fr)}
- .evm{grid-template-columns:minmax(0,1fr);gap:9px}.evm>div{display:grid;grid-template-columns:140px minmax(0,1fr);column-gap:8px}.evm b{grid-row:1/3;line-height:1.5;font-size:14.5px}.evm{min-height:162px;grid-auto-rows:48px;align-content:start}.evm a{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px}.wide{display:none}.top{grid-template-columns:minmax(0,1fr)}.next{font-size:14px}.next>span{justify-content:flex-start}
+ .evm{grid-template-columns:minmax(0,1fr);gap:9px}.evm>div{display:grid;grid-template-columns:140px minmax(0,1fr);column-gap:8px}.evm b{grid-row:1/3;line-height:1.5;font-size:14.5px}.evm{min-height:162px;grid-auto-rows:48px;align-content:start}.evm a{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px}.wide{display:none}.top{grid-template-columns:minmax(0,1fr);gap:2px}.side{display:contents}.upd{order:-1;margin-bottom:0}.next{font-size:14px}.next>span{justify-content:flex-start}
  .facts2 tr{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:16px;padding-block:10px;border-top:1px solid var(--line)}.facts2 td{border:0;padding:0}.facts2 td:first-child{grid-row:1/3}
  .law summary{grid-template-columns:minmax(0,1fr)}.law .body{padding:0 0 18px}.law .when{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline}
 }
@@ -155,8 +155,8 @@ footer p{max-width:80ch}
 </head>
 <body>
 <header><div class="art" id="art"></div><div class="wrap">
-  <div class="top"><h1 id="title">All materials</h1><p class="next" id="next"></p></div>
-  <div class="ways"><span class="upd">Updated <span id="updated"></span></span>
+  <div class="top"><h1 id="title">All materials</h1><div class="side"><p class="upd">Updated <span id="updated"></span></p><p class="next" id="next"></p></div></div>
+  <div class="ways">
     <fieldset><legend>Material</legend><div class="pick" id="mats"></div></fieldset>
     <fieldset><legend>Product category</legend><div class="pick" id="uses"></div></fieldset>
   </div>
