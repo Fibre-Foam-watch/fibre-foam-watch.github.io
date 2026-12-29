@@ -59,7 +59,7 @@ header{position:relative;overflow:hidden;isolation:isolate}
 .tabs button:first-child{margin-inline-start:-14px}
 .tabs button:hover{color:var(--ink)}
 .tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--red)}
-.tabs span{font-weight:400;font-size:14px;margin-inline-start:5px;color:var(--soft)}
+.tabs span{display:inline-block;min-width:2.3ch;text-align:start;font-variant-numeric:tabular-nums;font-weight:400;font-size:14px;margin-inline-start:5px;color:var(--soft)}.tabs button:first-child span{display:none}
 #copy{margin-block:5px}
 button{font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:0 13px;min-height:44px;cursor:pointer;flex:none}
 button:hover{border-color:var(--ink)}
@@ -144,7 +144,7 @@ footer p{max-width:80ch}
  .ways{grid-template-columns:minmax(0,1fr);gap:16px}.pick{gap:6px}.pick button{padding:0 8px;min-height:42px}
  .now2{grid-template-columns:minmax(0,1fr)}.rec{grid-template-columns:minmax(0,1fr)}.rec.th{display:none}.rt{display:block;font-size:14px;color:var(--soft)}
  .list{grid-template-columns:minmax(0,1fr)}#copy{display:none}
- .tabs{flex:1;justify-content:space-between;gap:0;margin-inline:-6px}.tabs button,.tabs button:first-child{font-size:clamp(11.5px,3.25vw,15px);padding:4px 2px 0;margin:0}.tabs span{display:block;margin:0;font-size:13px;line-height:1.1}
+ .tabs{flex:1;justify-content:space-between;gap:0;margin-inline:-6px}.tabs button,.tabs button:first-child{font-size:clamp(11.5px,3.25vw,15px);padding:4px 2px 0;margin:0}.tabs span{display:block;min-width:0;text-align:center;margin:0;font-size:13px;line-height:1.1}
  summary{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}summary .mid{grid-column:1/-1;grid-row:2}
  .facts{grid-template-columns:minmax(0,1fr)}
  .evm{grid-template-columns:minmax(0,1fr);gap:9px}.evm>div{display:grid;grid-template-columns:140px minmax(0,1fr);column-gap:8px}.evm b{grid-row:1/3;line-height:1.5;font-size:14.5px}.evm{min-height:162px;grid-auto-rows:48px;align-content:start}.evm a{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px}.wide{display:none}.next{min-height:6.2em}.next button{display:block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -311,7 +311,8 @@ function head(){
   $('mats').innerHTML=inRows([chip('mat','all','All',!v.mat.size),...C.materials.map(x=>chip('mat',x.id,short(x),v.mat.has(x.id),!matOk(x.id),x.name))],4,3,4);
   $('uses').innerHTML=inRows([chip('use','all','All',!v.use.size),...Object.entries(C.uses).map(([k,n])=>chip('use',k,n,v.use.has(k),!useOk(k)))],4,2);
   const count={innovation:newsList('innovation').length,market:newsList('market').length,companies:newsList('companies').length,recycled:recList().length,laws:lawList().length};
-  for(const b of $('tabs').children){const c=String(count[b.dataset.t]??''),e=b.lastElementChild;if(e.textContent!==c)e.textContent=c}
+  let moved=false;for(const b of $('tabs').children){const c=String(count[b.dataset.t]??''),e=b.lastElementChild;if(e.textContent!==c){e.textContent=c;moved=true}}
+  if(moved)redraw();
   $('recTitle').textContent=ms.length||us.length?`Recycling: ${low(t)}`:'Recycling';
   $('srcTitle').textContent=ms.length===1?`Where ${low(short(ms[0]))} ${/s$|^MMCF$/.test(short(ms[0]))?'come':'comes'} from`:ms.length>1?`Where ${ms.length>3?'these materials':and(ms.map(m=>low(short(m))))} come from`:us.length?`Where the materials for ${and(us.map(low))} come from`:'Where the materials come from';
 }
@@ -414,6 +415,8 @@ function events(){
 }
 $('evs').addEventListener('click',e=>{if(e.target.id==='evAll'){allEv=!allEv;events();$('evAll').focus({preventScroll:true})}});
 function save(){const q=query();try{localStorage.setItem('tmw-view',q)}catch(e){}try{history.replaceState(null,'',q?'?'+q:location.pathname)}catch(e){}}
+/* Safari draws only part of the tab row when its numbers change: ask for one full drawing. The numbers also have a fixed width, so that the tabs never shift */
+function redraw(){requestAnimationFrame(()=>{const t=$('tabs');t.style.opacity='.99';requestAnimationFrame(()=>{t.style.opacity=''})})}
 function tab(t,focus){
   v.tab=t;
   for(const b of $('tabs').children){const on=b.dataset.t===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;if(on&&focus)b.focus({preventScroll:true})}
@@ -441,8 +444,7 @@ $('kinds').addEventListener('click',e=>{const b=e.target.closest('button');if(b)
 $('routes').addEventListener('click',e=>{const b=e.target.closest('button');if(b){route=b.dataset.v;recycled();$(b.id).focus({preventScroll:true})}});
 $('copy').addEventListener('click',async()=>{const u=location.href.split(/[?#]/)[0]+(query()?'?'+query():'')+(v.tab==='innovation'&&step!=='all'?'&show='+step:'');let t='Link copied';try{await navigator.clipboard.writeText(u)}catch(e){t='Copy the address bar'}$('copy').textContent=t;setTimeout(()=>{$('copy').textContent='Copy link to this view'},1800)});
 let w=innerWidth;addEventListener('resize',()=>{if(innerWidth!==w){w=innerWidth;head();fit();steady()}});
-/* Safari can skip drawing the tabs once after a refresh: ask for one more drawing when the page has loaded */
-addEventListener('pageshow',()=>requestAnimationFrame(()=>{const t=$('tabs');t.style.opacity='.99';requestAnimationFrame(()=>{t.style.opacity=''})}));
+addEventListener('pageshow',redraw);
 draw();steady();document.fonts?.ready.then(steady);
 }
 </script>
