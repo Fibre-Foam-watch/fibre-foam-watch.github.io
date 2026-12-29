@@ -571,11 +571,11 @@ window.CONTENT = {
     },
     {
       stream: "innovation", kind: "University", date: "2026-12-12", mats: ["polyester", "cotton"], uses: ["home", "mattress", "sofas"],
-      title: "Titanium catalyst frees cotton from polyester blends", route: "chemical",
-      what: "Researchers in Tokyo and Osaka turned the polyester in blended waste into reusable chemicals and recovered the cotton with its fibres intact.",
+      title: "Titanium catalyst recycles polyester mixed with cotton", route: "chemical",
+      what: "Researchers in Tokyo and Osaka turned the polyester in textile waste, including mixes with cotton, into reusable chemicals and new polyesters.",
       why: "Polycotton is common in bed linen and covers, and is hard to recycle today.",
-      open: "Laboratory scale. The recovered cotton was not made into new textiles.", next: "Monitor",
-      src: [["Karmactive on the JACS Au paper", "https://www.karmactive.com/titanium-catalyst-blended-textile-waste-recycling/"]]
+      open: "Laboratory scale. The paper's summary does not say what condition the cotton was in.", next: "Monitor",
+      src: [["JACS Au paper", "https://doi.org/10.1021/jacsau.6c01540"]]
     },
     {
       stream: "innovation", kind: "University", date: "2026-12-11", mats: ["polyester", "cotton"], uses: ["home", "mattress", "sofas"],
