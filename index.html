@@ -28,13 +28,15 @@ header .wrap{padding-block:18px 24px}
 .brand b{color:#fff}
 header h1{font-size:clamp(28px,3.4vw,40px);max-width:none;white-space:nowrap;overflow:hidden;height:clamp(32px,3.81vw,45px);line-height:clamp(32px,3.81vw,45px)}header .lead{color:var(--field-soft);margin-top:8px;max-width:540px;text-wrap:balance;display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
 .next{margin-top:6px;font-size:15px;color:var(--field-soft)}.next button{all:unset;cursor:pointer;color:#fff;font-weight:650;text-decoration:underline;text-underline-offset:3px}.next button:focus-visible{outline:3px solid #fff;outline-offset:2px}
-.ways{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:14px clamp(24px,4vw,56px);margin-top:18px}
+.ways{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:14px clamp(24px,3vw,36px);margin-top:18px}
 fieldset{border:0;margin:0;padding:0}legend{padding:0;font-weight:650;margin-bottom:8px}
 .pick{display:flex;flex-wrap:wrap;gap:8px}
 .pick button{color:#fff;border-color:#7c88bd;flex:1 1 auto;max-width:100%;text-align:center;line-height:1.2}
 /* rows of equal length and never one button alone: fixed groups when narrow, columns when there is room */
 fieldset{container-type:inline-size}.pick{flex-direction:column}.row{display:flex;flex-wrap:wrap;gap:inherit}.pick button{padding-inline:8px;white-space:nowrap}
-@container (min-width:530px){#mats{display:grid;grid-template-columns:repeat(5,auto)}#mats .row{display:contents}}
+@container (max-width:362px){#mats button{font-size:14px;padding-inline:5px}}
+@container (max-width:318px){#mats button{font-size:12.5px;padding-inline:3px}}
+@container (min-width:590px){#mats{display:grid;grid-template-columns:repeat(6,auto);gap:8px 6px}#mats .row{display:contents}#mats button{padding-inline:7px}#mat-down{grid-column:span 2}}
 @container (max-width:314px){#uses{display:grid;grid-template-columns:repeat(2,auto)}#uses .row{display:contents}#uses button{font-size:14px;padding-inline:4px}}
 @container (min-width:366px){#uses{display:grid;grid-template-columns:repeat(3,auto)}#uses .row{display:contents}}
 @container (min-width:640px){#uses{grid-template-columns:repeat(6,auto)}}
@@ -215,7 +217,7 @@ footer p{max-width:80ch}
 <p style="margin-top:10px">Amounts in other currencies are converted to euro with the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener">European Central Bank reference rate</a> of the day of the price or news.</p>
 <p style="margin-top:10px">Drafted with AI and checked before publishing. © 2026 Fibre Foam watch. All rights reserved. Independent page, not connected to any company or organisation named on it.</p></div></footer>
 
-<script src="content.js?v=5d0fb094"></script>
+<script src="content.js?v=b189597e"></script>
 <script>
 {
 const C=window.CONTENT,$=id=>document.getElementById(id);
@@ -263,7 +265,7 @@ const matOk=m=>!v.use.size||[...v.use].some(u=>fits(m,u)),useOk=u=>!v.mat.size||
 const query=()=>[v.mat.size&&'material='+[...v.mat].join(','),v.use.size&&'category='+[...v.use].join(','),v.tab!=='overview'&&'tab='+v.tab].filter(Boolean).join('&');
 const and=a=>a.length<2?a.join(''):a.some(x=>/ and /.test(x))?a.join(', '):a.slice(0,-1).join(', ')+' and '+a.at(-1);
 
-const LAW={'All materials':'all','All textiles':['polyester','cotton','pp','bast','mmcf','wool'],Jute:['bast'],Hemp:['bast'],Linen:['bast'],...Object.fromEntries(C.materials.map(m=>[short(m),[m.id]]))};
+const LAW={'All materials':'all','All textiles':['polyester','cotton','pp','synth','bast','mmcf','wool'],Jute:['bast'],Hemp:['bast'],Linen:['bast'],...Object.fromEntries(C.materials.map(m=>[short(m),[m.id]]))};
 for(const l of C.legal){const a=l.materials.map(t=>LAW[t]);if(a.includes(undefined))console.error('Unknown material in law:',l.title);l.mats=a.includes('all')?'all':a.flat()}
 const useHit=x=>!v.use.size||x.uses.some(u=>v.use.has(u));
 const hit=x=>(!v.mat.size||x.mats==='all'||x.mats.some(m=>v.mat.has(m)))&&useHit(x);
@@ -305,7 +307,7 @@ function head(){
   const ne=evList()[0];
   $('next').innerHTML=(nx?`<span>Next legal date: ${esc(fmt(nx.date))}, <button type="button" id="goLaw">${esc(nx.title)}</button></span>`:'')+(ne?`<span>Next event: ${esc(ne.dateText)}, <button type="button" id="goEv">${esc(ne.title)}</button></span>`:'');
   const inRows=(l,...n)=>n.map(k=>`<div class="row">${l.splice(0,k).join('')}</div>`).join('')+l.join('');
-  $('mats').innerHTML=inRows([chip('mat','all','All',!v.mat.size),...C.materials.map(x=>chip('mat',x.id,short(x),v.mat.has(x.id),!matOk(x.id),x.name))],4,3,3);
+  $('mats').innerHTML=inRows([chip('mat','all','All',!v.mat.size),...C.materials.map(x=>chip('mat',x.id,short(x),v.mat.has(x.id),!matOk(x.id),x.name))],4,3,4);
   $('uses').innerHTML=inRows([chip('use','all','All',!v.use.size),...Object.entries(C.uses).map(([k,n])=>chip('use',k,n,v.use.has(k),!useOk(k)))],4,2);
   const count={innovation:newsList('innovation').length,market:newsList('market').length,companies:newsList('companies').length,recycled:recList().length,laws:lawList().length};
   for(const b of $('tabs').children){const c=String(count[b.dataset.t]??''),e=b.lastElementChild;if(e.textContent!==c)e.textContent=c}

@@ -16,7 +16,8 @@ window.CONTENT = {
     { id: "foam", name: "Foam", uses: ["mattress", "bedding", "sofas"] },
     { id: "cotton", name: "Cotton", uses: ["home", "mattress", "rug", "bedding", "sofas"] },
     { id: "pp", name: "Polypropylene", uses: ["mattress", "rug", "sofas"] },
-    { id: "bast", name: "Bast fibres (jute, linen, hemp)", short: "Bast fibres", uses: ["home", "rug", "sofas"] },
+    { id: "synth", name: "Other synthetics (polyamide, elastane, acrylic)", short: "Other synthetics", uses: ["home", "rug", "sofas"] },
+    { id: "bast", name: "Bast and other plant fibres (jute, linen, hemp, coir, sisal)", short: "Bast fibres", uses: ["home", "rug", "sofas"] },
     { id: "mmcf", name: "MMCF", uses: ["home", "mattress", "rug", "bedding"] },
     { id: "down", name: "Down and feather", uses: ["bedding", "sofas"] },
     { id: "wool", name: "Wool", uses: ["home", "mattress", "rug", "bedding", "sofas"] },
@@ -36,7 +37,7 @@ window.CONTENT = {
         ["Used in home textiles", "About 18%", "15 million t a year", "2025, read from a chart", { t: "year", next: "2027-10-15" }],
         ["Recycled share", "12%", "Flat", "2025, 97% from bottles", { t: "year", next: "2027-10-15" }]],
       chart: { title: "World production, million t", data: [["2023", 71], ["2024", 77.7], ["2025", 82.5]] },
-      now: "Polyester is the largest fibre by far, at 59% of all fibre, and it keeps growing. Virgin supply is plentiful, but raw material costs pushed the price to a yearly high in October 2026. Recycled polyester comes almost entirely from bottles. Fibre recycled from old textiles is still scarce, and large purchase deals have proved fragile.",
+      now: "Polyester is the largest fibre by far, at 59% of all fibre, and it keeps growing. Virgin supply is plentiful, but raw material costs have swung since the Strait of Hormuz was closed in March, and the price peaked in October 2026. Recycled polyester comes almost entirely from bottles. Fibre recycled from old textiles is still scarce, and large purchase deals have proved fragile.",
       raw: "Polyester is made from about 73% PTA and 27% MEG by weight, both mostly from oil. In China, part of the MEG is made from coal.",
       watch: ["Whether the new recycling plant in India starts as planned", "Duty reviews in Indonesia, which change the cost by country of origin", "EU ecodesign rules for textiles: consultation open until 9 March 2027"],
       src: [["Textile Exchange", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["CEIC, Zhengzhou exchange", "https://www.ceicdata.com/en/china/zhengzhou-commodity-exchange-commodity-futures-settlement-price-daily/cn-settlement-price-zce-polyester-staple-fiber-1st-month"], ["Polyestertime", "https://www.polyestertime.com/polyester-staple-fiber-price-surge/"]] },
@@ -70,10 +71,23 @@ window.CONTENT = {
         ["China's polymer capacity", "49.2 million t", "Up 71% since 2020", "2025", { t: "year", next: "2027-07-05" }],
         ["Recycled share", "0.4%", "Very low", "2025", { t: "year", next: "2027-10-15" }]],
       chart: { title: "World fibre production, million t", data: [["2021", 3], ["2022", 3.1], ["2023", 3.1], ["2024", 3.2], ["2025", 3.3]] },
-      now: "There is more than enough capacity, mostly in China, yet the price is about 40% higher than a year ago because raw material became more expensive. It eased by about 2% in December. For rugs, China and Türkiye supply most machine-made carpets. Almost no recycled material goes into fibre.",
+      now: "There is more than enough capacity, mostly in China, yet the price is about 40% higher than a year ago, because the closure of the Strait of Hormuz in March made raw material expensive. It eased by about 2% in December. For rugs, China and Türkiye supply most machine-made carpets. Almost no recycled material goes into fibre.",
       raw: "Polypropylene fibre is made almost 100% from propylene, a gas that comes mostly from oil refining and petrochemical plants. Colour and additives make up the small rest.",
       watch: ["Whether prices keep easing in early 2027", "Plant closures in Japan, Southeast Asia and Europe", "US duties on rugs, which differ by country"],
       src: [["Trading Economics", "https://tradingeconomics.com/commodity/polypropylene"], ["Rhodium Group", "https://rhg.com/wp-content/uploads/2026/11/Chinas-Chemicals-Capacity-Buildout.pdf"], ["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"]] },
+    { mat: "synth", checked: "2026-12-29", status: "Ample, mostly for rugs and stretch covers",
+      facts: [
+        ["Polyamide, world production", "7.3 million t", "Up 4% in a year", "2025", { t: "year", next: "2027-10-15" }],
+        ["Price, polyamide yarn in China", "16,950 yuan per tonne (€2.38 per kg)", "Up 0.6% since 21 December", "SunSirs, 29 Dec 2026", { t: "price", at: "2026-12-29" }],
+        ["Polyamide used in home textiles", "About 22%", "1.6 million t a year", "2025, read from a chart", { t: "year", next: "2027-10-15" }],
+        ["Elastane, world production", "1.6 million t", "1% of all fibres", "2025", { t: "year", next: "2027-10-15" }],
+        ["Acrylic, world production", "Just under 1.6 million t", "Slowly declining", "2025", { t: "year", next: "2027-10-15" }],
+        ["Recycled share", "3%", "Slow growth", "2025, polyamide. Elastane 3.4%, acrylic 1%", { t: "year", next: "2027-10-15" }]],
+      chart: { title: "World polyamide production, million t", data: [["2020", 5.4], ["2021", 5.9], ["2022", 6.2], ["2023", 6.7], ["2024", 7], ["2025", 7.3]] },
+      now: "Polyamide, also called nylon, is the hard-wearing fibre in many carpets. Elastane gives stretch to sofa covers, usually as a few percent of the fabric, but even that makes recycling harder. Acrylic goes into blankets and some carpets, and its market is shrinking. China has about 55% of polyamide 6 capacity, more than the market needs.",
+      raw: "Polyamide 6 is made from caprolactam, which comes from oil. Elastane is by definition at least 85% polyurethane.",
+      watch: ["New plants that recycle polyamide from textiles", "Ways to separate elastane from other fibres", "Oil prices and the Strait of Hormuz"],
+      src: [["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["SunSirs on polyamide", "https://www.sunsirs.com/uk/prodetail-911.html"], ["Polyestertime on polyamide", "https://www.polyestertime.com/global-nylon-6-and-nylon-66-market/"]] },
     { mat: "bast", checked: "2026-12-29", status: "Jute restricted, linen growing, hemp scarce",
       facts: [
         ["Jute, world production", "2.9 million t (FAO), 3.7 million t (Textile Exchange)", "Down 5% in a year (FAO)", "FAO 2024/25, Textile Exchange 2025", { t: "year", next: "2027-07-05" }],
@@ -184,6 +198,17 @@ window.CONTENT = {
       src: [["Rhodium Group", "https://rhg.com/wp-content/uploads/2026/11/Chinas-Chemicals-Capacity-Buildout.pdf"], ["Kohan Textile Journal", "https://kohantextilejournal.com/the-best-turkish-carpet-brands/"], ["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"]]
     },
     {
+      id: "synth", next: "2027-07-05", name: "Other synthetics", uses: ["home", "rug", "sofas"],
+      volume: "Polyamide 7.3, elastane 1.6, acrylic 1.6 million t (2025)", measure: "Share of polyamide 6 capacity, estimate",
+      shares: [["China", 55], ["Rest of Asia", 20], ["Europe", 15], ["North America", 10]], leadLabel: "China, about 55%",
+      concentration: "High", supply: "Ample", supplyNote: "China has more polyamide capacity than the market needs.",
+      made: "China leads in polyamide and elastane. Carpet yarn from polyamide is also made in Europe and North America.",
+      processed: "Carpet yarn goes to carpet makers in the USA and Europe. Elastane is wrapped or knitted in small amounts into cotton and polyester fabrics.",
+      limits: "Costs follow oil. Too much capacity keeps margins low, so plants outside China may close.",
+      quality: "Weak", qualityNote: "The capacity shares are rounded estimates from one trade source and include plastics. No reliable country data was found for fibre alone.",
+      src: [["Polyestertime on polyamide", "https://www.polyestertime.com/global-nylon-6-and-nylon-66-market/"], ["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["Menacovering on Aquafil", "https://menacovering.com/aquafil-carpet-yarns-econyl-growth"]]
+    },
+    {
       id: "jute", next: "2027-07-05", mat: "bast", name: "Jute", fx: ["2026-11-30"], uses: ["home", "rug"],
       volume: "2.9 million t (2024/25)", measure: "Share of production, 2024/25",
       shares: [["Bangladesh", 51.6], ["India", 44.8], ["China", 1.2], ["Pakistan", 1.0]], leadLabel: "Bangladesh 52%",
@@ -272,6 +297,105 @@ window.CONTENT = {
      background: true = older than the period, kept because it still matters */
   news: [
     {
+      stream: "business", kind: "Prices", date: "2026-12-29", region: "Global", mats: ["polyester", "pp", "foam", "synth"], uses: ["home", "mattress", "rug", "bedding", "sofas"],
+      title: "Hormuz crisis keeps raw material costs unstable",
+      what: "The Strait of Hormuz, a main route for oil and chemicals, was closed in March because of the war with Iran. Polypropylene rose 24% that month. After new tanker attacks in December, oil is back at about $91 (€85) per barrel.",
+      why: "Polyester, polypropylene, polyamide and foam all start from oil, so quotes may change quickly.",
+      open: "Each material reacts differently, and too much capacity in China holds prices down.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Polyestertime, 29 December", "https://www.polyestertime.com/oil-prices-us-iran-war-3/"], ["Manufacturing Dive, March", "https://www.manufacturingdive.com/news/manufacturers-brace-price-increases-strait-of-hormuz-closure-oil-petrochemicals/815661/"], ["Textiles Resources, June", "https://www.textilesresources.com/news/crude-linked-cost-surge-reshaping-polyester-staple-fibre-pricing-across-asia/"]]
+    },
+    {
+      stream: "business", kind: "Trade", date: "2026-12-17", region: "Global", mats: "all", uses: ["home", "mattress", "rug", "bedding", "sofas"],
+      title: "Shipping from Asia to Europe costs 15% more in a week",
+      what: "A 40-foot container from Shanghai to Rotterdam cost $4,869 (€4,546) in the week of 17 December, and to Genoa $6,670 (€6,227). Drewry points to new surcharges by the shipping lines.",
+      why: "Bulky goods such as sofas, mattresses and duvets feel freight costs most.",
+      open: "Spot prices. Contract rates can be quite different.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Drewry World Container Index", "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry"]]
+    },
+    {
+      stream: "business", kind: "Trade", date: "2026-10-06", region: "Global", mats: "all", uses: ["home", "bedding"],
+      title: "China gains share in home textiles for the EU and USA",
+      what: "From January to July 2026 China supplied 42% of EU home textile imports, up from 38%, while Pakistan fell from 22% to 19%. In the USA China reached 37% and India fell to 25%. India's exports were down 7%.",
+      why: "Dependence on China is growing in finished goods too, not only in fibres.",
+      open: "Figures from one consultancy. The months after July are not included.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Wazir Advisors", "https://wazir.in/report/global-indian-home-textile-consumption-trade-update-october-2026/"]]
+    },
+    {
+      stream: "innovation", kind: "University", date: "2026-12-02", mats: ["synth"], label: "Polyamide", uses: ["rug"], route: "chemical",
+      title: "Cheap catalysts recycle dyed nylon carpets",
+      what: "Northwestern University broke mixed polyamide 6 waste, including carpets, down into its building block within minutes, without solvents or careful sorting.",
+      why: "Dyes and blends are what makes old carpets hard to recycle today.",
+      open: "Laboratory results. A continuous plant still has to be shown.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Northwestern Engineering", "https://www.mccormick.northwestern.edu/news/articles/2026/12/a-cheaper-cleaner-path-to-recycling-stubborn-nylon/"], ["TexSPACE Today", "https://www.texspacetoday.com/can-cheap-catalysts-make-nylon-6-recycling-work-at-industrial-scale/"]]
+    },
+    {
+      stream: "business", kind: "Investment", date: "2026-07-22", region: "Europe", company: "Syntetica", mats: ["synth"], label: "Polyamide", uses: ["home"], route: "chemical",
+      title: "French start-up raises $30 million for nylon recycling", stage: "planned",
+      what: "Syntetica raised $30 million (€26 million) for its first commercial recycling of both common types of polyamide from mixed textile waste. It says the types do not have to be separated first.",
+      why: "Could bring recycled polyamide from textiles instead of fishing nets.",
+      open: "Investors come mainly from clothing. No start date was found.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Kohan Textile Journal", "https://kohantextilejournal.com/syntetica-raises-30-million-nylon-textile-recycling/"]]
+    },
+    {
+      stream: "business", kind: "Capacity", date: "2026-04-22", region: "UK", company: "Epoch Biodesign", mats: ["synth"], label: "Polyamide", uses: ["rug"], route: "chemical",
+      title: "London plant to recycle nylon with enzymes", stage: "planned",
+      what: "Epoch Biodesign announced a plant for polyamide 6,6 that takes carpet fibre as well as clothing with elastane and airbag fabric. It should handle hundreds of tonnes a year.",
+      why: "One of the few routes for polyamide 6,6 carpets.",
+      open: "The opening was planned for the third quarter of 2026 and could not be confirmed.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Resource Media", "https://resourcemedia.eco/article/epoch-biodesign-to-open-worlds-largest-enzymatic-nylon-66-plant-in-london"]]
+    },
+    {
+      stream: "business", kind: "Closure", date: "2026-05-27", region: "North America", company: "Aquafil", mats: ["synth"], label: "Polyamide", uses: ["rug"], route: "mechanical",
+      title: "Aquafil closes its US carpet recycling site", stage: "stopped",
+      what: "The plant in Phoenix took old carpets apart to recover polyamide. So many of them were polyester that it no longer paid off, the company says.",
+      why: "Mixed carpet waste is a problem for every recycler. Rugs from one material are easier to recover.",
+      open: "Recycled polyamide yarn continues to be made in Europe.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Floor Daily", "https://www.floordaily.net/floorfocus/sustainability-producer-update-highlight-of-new-programs-products-and-initiatives-from-flo/"]]
+    },
+    {
+      stream: "business", kind: "Prices", date: "2026-10-10", region: "Asia", company: "Hyosung", mats: ["synth"], label: "Elastane", uses: ["home", "sofas"],
+      title: "Elastane maker Hyosung raises its prices",
+      what: "The South Korean company added 1,000 yuan per tonne (€0.13 per kg) in China from 8 October. Chinese producers followed only partly. China used 10% more elastane in the first eight months of 2026, and stocks fell.",
+      why: "Stretch covers contain little elastane, so the effect on fabric prices is small.",
+      open: "Demand comes mainly from sportswear.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["BigGo Finance", "https://finance.biggo.com/news/e44423f7-a4e2-464a-bef5-3e18416e9879"]]
+    },
+    {
+      stream: "business", kind: "Exports", date: "2026-11-02", region: "Asia", mats: ["bast"], label: "Coir", uses: ["rug"],
+      title: "India's coir exports reach a new level",
+      what: "India exported coir goods worth 66 billion rupees (€620 million) in the year to March 2026, led by coir pith for gardening and tufted mats. The country makes about two thirds of the world's coir.",
+      why: "Door mats and natural rugs depend largely on one country.",
+      open: "The figure includes garden products, and the source gives no comparison with the year before.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Whalesbook", "https://www.whalesbook.com/news/English/agriculture/Indias-Coir-Exports-Reach-indian-rupee6614-Crore-in-FY26/6ae850784fc30694db5766df"]]
+    },
+    {
+      stream: "innovation", kind: "Journal paper", date: "2026-03-08", mats: ["leather"], label: "Leather alternatives", uses: ["sofas"],
+      title: "Plant-based leather alternatives lack stretch for sofas",
+      what: "Materials from fungi, plant fibres and coated textiles were stretched again and again. None recovered its shape as well as real leather in all tests, even with a high share of plastic.",
+      why: "Upholstery has to spring back. Ask for elasticity and creep tests before a trial.",
+      open: "Read from the summary. The materials tested are not named there.",
+      next: "Request data", added: "2026-12-29",
+      src: [["Cellulose (Springer)", "https://doi.org/10.1007/s10570-026-06994-5"]]
+    },
+    {
+      stream: "innovation", kind: "Product launch", date: "2026-06-25", mats: ["leather"], label: "Leather alternatives", uses: ["sofas"],
+      title: "Upholstery material made from used algae film", stage: "pilot",
+      what: "The Australian studio Other Matter turns its own used algae-based sign film into a leather-like upholstery material. It was shown on seats in Copenhagen in June.",
+      why: "An example of upholstery without PVC or polyurethane.",
+      open: "Made in small batches. No wear data was found.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Viable Earth", "https://viable.earth/lifestyle/other-matter-introduces-algae-based-bio-leather-upholstery/"]]
+    },
+    {
       stream: "business", kind: "Capacity", date: "2026-11-16", region: "Europe", company: "Circulose", mats: ["cotton", "mmcf"], uses: ["home"], route: "chemical",
       title: "Circulose restarts its cotton recycling plant", stage: "running",
       what: "The plant in Sundsvall, Sweden makes pulp again from discarded cotton textiles. Fibre makers turn it into viscose or lyocell. The company says 16 brands have committed to volumes and aims for 60,000 tonnes a year.",
@@ -308,7 +432,7 @@ window.CONTENT = {
       src: [["STADLER", "https://w-stadler.com/company/news/detail/from-textile-waste-to-spinning-grade-fiber-stadler-group-engineers-integrated-sorting-solution-for-igers-in-italy"]]
     },
     {
-      stream: "business", kind: "Investment", date: "2026-09-17", region: "North America", company: "Ravel", mats: ["polyester", "cotton"], uses: ["home"], route: "chemical",
+      stream: "business", kind: "Investment", date: "2026-09-17", region: "North America", company: "Ravel", mats: ["polyester", "cotton", "synth"], uses: ["home"], route: "chemical",
       title: "US start-up Ravel raises money to recycle blends", stage: "pilot",
       what: "The Seattle company raised $8.2 million (€7.1 million) to scale up from its pilot plant. It says its process purifies mixed textiles, such as polyester with elastane, into single fibres.",
       why: "Blends are the main obstacle in textile recycling.",
@@ -1407,6 +1531,10 @@ window.CONTENT = {
       mech: [3, "Can be melted and respun, but very little recycled material goes into fibre."],
       chem: [2, "Dissolving polypropylene out of old carpets has been tested by Fraunhofer."],
       src: [["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["New Atlas on Fraunhofer", "https://refractor.io/environment/recycling-polypropylene-discarded-carpets/"]] },
+    { mat: "synth", next: "2027-10-15", share: "3% recycled", shareNote: "2025, polyamide. Elastane 3.4%, acrylic 1%",
+      mech: [3, "Production waste and fishing nets are melted and spun again."],
+      chem: [4, "Polyamide 6 from old carpets and nets is broken down to its building block and made new, for example into Econyl."],
+      src: [["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["Menacovering on Aquafil", "https://menacovering.com/aquafil-carpet-yarns-econyl-growth"]] },
     { mat: "bast", next: "2027-07-05", share: "No figure", shareNote: "No global data found",
       mech: [2, "Hemp and wool blends with recycled wool are being tested for carpets and upholstery."],
       chem: [1, "Hemp waste has been studied as a raw material for lyocell."],
@@ -1432,20 +1560,41 @@ window.CONTENT = {
   /* ------------------------------------------------ EVENTS AHEAD: only the large international ones.
      until = last day of the last edition, so a card with two editions stays until both are over */
   events: [
-    { date: "2027-01-12", until: "2027-01-15", dateText: "12–15 January 2027", place: "Frankfurt, Germany", title: "Heimtextil", what: "The largest home textiles fair worldwide. More room for bedding, mattresses and sleep in 2027.", mats: ["polyester", "cotton", "bast", "down", "mmcf", "wool"], uses: ["home", "bedding", "sofas"], src: [["Heimtextil", "https://heimtextil.messefrankfurt.com/frankfurt/en.html"]] },
+    { date: "2027-01-12", until: "2027-01-15", dateText: "12–15 January 2027", place: "Frankfurt, Germany", title: "Heimtextil", what: "The largest home textiles fair worldwide. More room for bedding, mattresses and sleep in 2027.", mats: ["polyester", "synth", "cotton", "bast", "down", "mmcf", "wool"], uses: ["home", "bedding", "sofas"], src: [["Heimtextil", "https://heimtextil.messefrankfurt.com/frankfurt/en.html"]] },
     { date: "2027-02-17", until: "2027-02-20", dateText: "17–20 February 2027", place: "New Delhi, India", title: "Bharat Tex", what: "India's global textile expo, from fibre to finished products.", mats: ["polyester", "cotton", "bast", "mmcf", "wool"], uses: ["home", "rug", "bedding"], src: [["Embassy of India", "https://www.indianembassynetherlands.gov.in/section/forthcomming/4th-edition-of-bharat-tex-the-global-textile-expo-at-bharat-mandapam-pragati-maidan-new-delhi-from-17-to-20-february-2027/"]] },
     { date: "2027-02-23", until: "2027-02-25", dateText: "23–25 February 2027", place: "Milan, Italy", title: "Lineapelle", what: "International fair for leather and materials.", mats: ["leather"], uses: ["sofas"], src: [["Lineapelle", "https://www.lineapelle-fair.it/en/lineapelle-fair"]] },
-    { date: "2027-03-10", until: "2027-08-27", dateText: "10–12 March and 25–27 August 2027", place: "Shanghai, China", title: "Intertextile Shanghai Home Textiles", what: "Asia's leading home textiles fair. The August edition is the larger one.", mats: ["polyester", "cotton", "bast", "down", "mmcf", "wool"], uses: ["home", "bedding", "sofas"], src: [["Spring edition", "https://intertextile-shanghai-hometextiles-spring.hk.messefrankfurt.com/shanghai/en.html"], ["Autumn edition", "https://intertextile-shanghai-hometextiles-autumn.hk.messefrankfurt.com/shanghai/en.html"]] },
+    { date: "2027-03-10", until: "2027-08-27", dateText: "10–12 March and 25–27 August 2027", place: "Shanghai, China", title: "Intertextile Shanghai Home Textiles", what: "Asia's leading home textiles fair. The August edition is the larger one.", mats: ["polyester", "synth", "cotton", "bast", "down", "mmcf", "wool"], uses: ["home", "bedding", "sofas"], src: [["Spring edition", "https://intertextile-shanghai-hometextiles-spring.hk.messefrankfurt.com/shanghai/en.html"], ["Autumn edition", "https://intertextile-shanghai-hometextiles-autumn.hk.messefrankfurt.com/shanghai/en.html"]] },
     { date: "2027-03-18", until: "2027-03-31", dateText: "18–21 and 28–31 March 2027", place: "Guangzhou, China", title: "CIFF and interzum guangzhou", what: "China's main furniture fair. The supplier fair for foam, covers and machinery runs on 28–31 March.", mats: ["foam", "polyester", "pp", "leather"], uses: ["mattress", "sofas"], src: [["CIFF", "https://www.cifffurniturefair.com/landing-page/"], ["interzum guangzhou", "https://www.interzum-guangzhou.com/about/"]] },
     { date: "2027-05-11", until: "2027-05-14", dateText: "11–14 May 2027", place: "Cologne, Germany", title: "interzum", what: "World fair for furniture and mattress suppliers, including foams and covers.", mats: ["foam", "polyester", "pp", "leather"], uses: ["mattress", "sofas"], src: [["interzum", "https://www.interzum.com/"]] },
-    { date: "2027-05-26", until: "2027-05-28", dateText: "26–28 May 2027", place: "Shanghai, China", title: "DOMOTEX asia/CHINAFLOOR", what: "Asia's main fair for carpets, rugs and flooring.", mats: ["polyester", "pp", "bast", "wool", "cotton"], uses: ["rug"], src: [["DOMOTEX asia", "https://www.domotexasiachinafloor.com/en/"]] },
-    { date: "2027-06-16", until: "2027-06-17", dateText: "16–17 June 2027", place: "Brussels, Belgium", title: "Textiles Recycling Expo", what: "International fair and conference on textile recycling.", mats: ["polyester", "cotton", "pp", "bast", "mmcf", "wool"], uses: ["home", "mattress", "rug", "bedding", "sofas"], src: [["EURATEX", "https://euratex.eu/news/textiles-recycling-expo-2026-builds-on-successful-debut-with-record-attendance-global-participation-and-expanded-industry-collaboration/"]] },
+    { date: "2027-05-26", until: "2027-05-28", dateText: "26–28 May 2027", place: "Shanghai, China", title: "DOMOTEX asia/CHINAFLOOR", what: "Asia's main fair for carpets, rugs and flooring.", mats: ["polyester", "synth", "pp", "bast", "wool", "cotton"], uses: ["rug"], src: [["DOMOTEX asia", "https://www.domotexasiachinafloor.com/en/"]] },
+    { date: "2027-06-16", until: "2027-06-17", dateText: "16–17 June 2027", place: "Brussels, Belgium", title: "Textiles Recycling Expo", what: "International fair and conference on textile recycling.", mats: ["polyester", "synth", "cotton", "pp", "bast", "mmcf", "wool"], uses: ["home", "mattress", "rug", "bedding", "sofas"], src: [["EURATEX", "https://euratex.eu/news/textiles-recycling-expo-2026-builds-on-successful-debut-with-record-attendance-global-participation-and-expanded-industry-collaboration/"]] },
     { date: "2027-09-01", until: "2027-09-03", dateText: "1–3 September 2027", place: "Shanghai, China", title: "All China Leather Exhibition", what: "China's main leather fair.", mats: ["leather"], uses: ["sofas"], src: [["World Footwear", "https://www.worldfootwear.com/news/acle-2026-records-all-time-high-in-visits/11799.html"]] },
-    { date: "2027-09-16", until: "2027-09-22", dateText: "16–22 September 2027", place: "Hannover, Germany", title: "ITMA", what: "The world's largest textile machinery fair, held every four years. Includes recycling and research areas.", mats: ["polyester", "cotton", "pp", "bast", "mmcf", "wool"], uses: ["home", "mattress", "rug", "bedding", "sofas"], src: [["Deutsche Messe", "https://www.messe.de/en/messen/details/itma-2027"]] }
+    { date: "2027-09-16", until: "2027-09-22", dateText: "16–22 September 2027", place: "Hannover, Germany", title: "ITMA", what: "The world's largest textile machinery fair, held every four years. Includes recycling and research areas.", mats: ["polyester", "synth", "cotton", "pp", "bast", "mmcf", "wool"], uses: ["home", "mattress", "rug", "bedding", "sofas"], src: [["Deutsche Messe", "https://www.messe.de/en/messen/details/itma-2027"]] }
   ],
 
   /* ------------------------------------------------ LEGAL TRACKER: WORLDWIDE */
   legal: [
+    {
+      region: "EU", title: "Limit on PFHxA, a group of PFAS (REACH)", status: "Adopted", date: "2027-10-10", dateLabel: "Applies to home textiles from",
+      what: "Regulation 2024/2462 limits PFHxA and related substances. Clothing and footwear have been covered since 10 October 2026. Other textiles, leather, fur and hides for consumers follow on 10 October 2027.",
+      why: "Concerns water- and stain-repellent finishes, for example on upholstery, tablecloths and outdoor cushions. Ask suppliers now which finish they use.",
+      materials: ["All textiles", "Leather"], uses: ["home", "mattress", "rug", "bedding", "sofas"], check: "secondary",
+      src: [["EU regulation 2024/2462", "https://eur-lex.europa.eu/eli/reg/2024/2462/oj"], ["Adherent", "https://www.adherent.com/blog/pfas-in-textiles-recent-developments-in-the-eu/"], ["Mondaq", "https://www.mondaq.com/unitedstates/environmental-law/1854170/new-eu-pfhxa-limits-take-effect-amid-expanding-pfas-rules-for-apparel-and-textiles"]]
+    },
+    {
+      region: "EU", title: "France: ban on PFAS in textiles", status: "In force", date: "2030-01-01", dateText: "2030", dateLabel: "Wider scope from",
+      what: "Since 1 January 2026 France bans PFAS in clothing, footwear and waterproofing products. In 2030 the ban is set to widen to other textiles.",
+      why: "Goes further than EU law, so the finish of all textiles sold in France needs checking before 2030.",
+      materials: ["All textiles"], uses: ["home", "mattress", "rug", "bedding", "sofas"], check: "secondary",
+      src: [["Adherent", "https://www.adherent.com/blog/pfas-in-textiles-recent-developments-in-the-eu/"]]
+    },
+    {
+      region: "North America", title: "New Hampshire: ban on PFAS in rugs and upholstery", status: "Adopted", date: "2027-01-01", dateLabel: "Applies from",
+      what: "The US state bans PFAS that were added on purpose in carpets and rugs, upholstered furniture, textile furnishings and textile treatments.",
+      why: "Colorado adds outdoor upholstery on the same day, and other states have similar rules. Ask for written confirmation for goods sold in the USA.",
+      materials: ["All textiles", "Leather"], uses: ["home", "rug", "sofas"], check: "secondary",
+      src: [["Eurofins overview", "https://sustainabilityservices.eurofins.com/news/pfas-regulations-overview-2026-for-consumer-products/"]]
+    },
     {
       region: "EU", title: "EU–India free trade agreement", status: "In preparation", date: "2027-06-30", dateText: "Summer 2027", dateLabel: "Planned start",
       what: "Signed on 16 December 2026. EU duties of up to 12% on Indian textiles, including home textiles, and all EU duties on Indian leather end when it takes effect. The European Parliament still has to agree.",
