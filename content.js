@@ -112,7 +112,7 @@ window.CONTENT = {
       now: "Down is a by-product of duck and goose meat, so supply follows meat production and not bedding demand. China makes over 80% of it. Prices have fallen by about a fifth since June. The share certified to the RDS standard grew to 13% in 2025, and bird flu is active in Hungary, one of the certified sources.",
       watch: ["Bird flu in Hungary and Poland this winter", "Whether the price drop reaches duvet and pillow quotes", "China's new rules for fillings, in force since July 2026"],
       src: [["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["Longbridge", "https://longbridge.com/en/topics/45920183"], ["FOUR PAWS", "https://media.4-paws.org/5/c/9/f/5c9fb9af9159e86197ddd66dc5a2487be12db774/2026-05_Down-Industry-Factsheet.pdf"]] },
-    { mat: "mmcf", checked: "2026-12-29", status: "Growing, led by lyocell",
+    { mat: "mmcf", checked: "2026-12-29", status: "Growing, both viscose and lyocell",
       facts: [
         ["World production", "9.1 million t", "Up 8% in a year", "2025, including acetate", { t: "year", next: "2027-10-15" }],
         ["Of which viscose", "7.2 million t", "Up 7% in a year", "2025", { t: "year", next: "2027-10-15" }],
@@ -122,7 +122,7 @@ window.CONTENT = {
         ["Price, viscose staple fibre in China", "14,360 yuan per tonne (€2.01 per kg)", "Down 3% since late November", "SunSirs, 29 Dec 2026", { t: "price", at: "2026-12-29" }],
         ["Recycled share", "1.5%", "Up from 1.1% in 2024", "2025", { t: "year", next: "2027-10-15" }]],
       chart: { title: "World production, million t", data: [["2022", 7.4], ["2023", 7.9], ["2024", 8.4], ["2025", 9.1]] },
-      now: "MMCF stands for man-made cellulosic fibres: viscose, lyocell and modal, mostly made from wood pulp. Viscose is by far the largest, and China has about 60% of its capacity. Growth is in lyocell, where Chinese producers keep adding lines while Lenzing closes two older European sites. The main risk is the origin of the wood behind the pulp.",
+      now: "MMCF stands for man-made cellulosic fibres: viscose, lyocell and modal, mostly made from wood pulp. Viscose is by far the largest and grew by 7% in 2025. China has about 60% of its capacity. In lyocell, Chinese producers keep adding lines, while Lenzing closes two older European sites. The main risk is the origin of the wood behind the pulp.",
       raw: "The finished fibre is almost 100% cellulose from dissolving pulp, which is mostly made from wood. Making 1 kg of viscose also takes about 0.5–0.8 kg of caustic soda, which does not stay in the fibre. Lyocell uses a solvent that is largely recovered.",
       watch: ["Closure of Lenzing's site in Heiligenkreuz at the end of 2026", "Pulp origin, after new reports on Indonesian forests", "Trials with straw and textile waste instead of wood"],
       src: [["SunSirs on viscose", "https://www.sunsirs.com/uk/prodetail-1017.html"], ["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["CCFGroup on lyocell", "https://www.ccfgroup.com/newscenter/newsview.php?Class_ID=D00000&Info_ID=2026072330092"], ["CCFGroup on viscose", "https://viscose.ccfgroup.com/2025/disp.php?id=2865"], ["Changing Markets on chemicals", "https://changingmarkets.org/wp-content/uploads/2023/10/CHANGING_MARKETS_DIRTY_FASHION_REPORT_SPREAD_WEB.pdf"]] },
@@ -158,10 +158,10 @@ window.CONTENT = {
       volume: "82.5 million t of fibre (2025)", measure: "Share of production, 2024",
       shares: [["China", 65]], leadLabel: "China, over 65%",
       concentration: "High", supply: "Ample", supplyNote: "Plenty of virgin fibre. Textile-to-textile recycled fibre is scarce.",
-      made: "China grows the most wool by weight. Australia leads in fine wool for clothing. New Zealand and the UK are known for the coarser wool used in rugs.",
+      made: "China leads by far. India follows with about 7–8% of world capacity, Vietnam, Indonesia and Thailand together with 6–7%, and Türkiye with 3–4%.",
       processed: "Yarn and fabric are made in the same countries. In 2024, 95% of new polyester fibre and filament equipment went to China.",
       limits: "Recycled polyester reached 9.7 million t in 2025, but 97% of it came from plastic bottles. Trade duties are splitting the market by country.",
-      quality: "Partial", qualityNote: "Country shares are FAO figures for 2024. The wool industry's own figures for single countries can differ.",
+      quality: "Partial", qualityNote: "The shares are estimates. For China, the machinery association ITMF says over 65% of production (2024) and Polyestertime 60–65% of capacity (2026).",
       src: [["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["ITMF figures, Fashionating World", "https://www.fashionatingworld.com/new1-2/the-polyester-pipeline-why-the-world-still-weaves-through-china"], ["Polyestertime", "https://www.polyestertime.com/global-polyester-market/"]]
     },
     {
@@ -172,7 +172,7 @@ window.CONTENT = {
       made: "The chemicals decide the sourcing risk: China has about 46% of world MDI capacity, 55% of TDI and 60% of polyols.",
       processed: "Foam is bulky and expensive to ship, so blocks are normally made near the mattress or sofa factory.",
       limits: "TDI plants outside China have closed or cut output, including at BASF and Tosoh. An outage at one large site moves prices worldwide.",
-      quality: "Partial", qualityNote: "Another industry report puts China's TDI share at about 45%. China made about 1.5 million t of flexible foam in 2024. Other countries are not published separately.",
+      quality: "Partial", qualityNote: "Another industry report puts China's TDI share at about 45%. China makes about 1.5 million t of flexible foam a year. Other countries are not published separately.",
       src: [["PUdaily", "https://www.pudaily.com/news/64354/the-global-south-pivot-decoding-chinas-pu-export-surge"], ["Tianxia Gongchang", "https://faxiangongchang.com/en/reports/china-mdi-polyurethane-2026"], ["IAL Consultants", "https://news.ialconsultants.com/post/asia-pacific-s-growing-polyurethane-production-china-at-the-forefront"]]
     },
     {
@@ -226,7 +226,7 @@ window.CONTENT = {
       concentration: "High", supply: "Growing", supplyNote: "Third record growing area in a row in 2026, but prices remain high.",
       made: "Northern France, Belgium and the Netherlands. Belarus, Russia, Ukraine and China are smaller sources.",
       processed: "Fibre is separated from the straw close to the fields. Much of the spinning takes place in China and India, with some returning to Europe.",
-      limits: "Quality and yield depend on the weather of a single coastal region. Long fibre cost €5.89 per kg in March 2026, up 7.7% in three months.",
+      limits: "Quality and yield depend on the weather of a single coastal region. Long fibre cost €5.92 per kg in October 2026, 9% more than a year earlier.",
       quality: "Partial", qualityNote: "The growing area is well documented. The world volume is an estimate, because no complete global statistics exist.",
       src: [["Alliance for European Flax-Linen & Hemp", "https://allianceflaxlinenhemp.eu/en/flax-linen-hemp-economic-observatory/flax-linen-and-hemp-economic-observatory-figures-2025"], ["Safilin on the 2026 harvest", "https://www.safilin.fr/2026-flax-harvest/?lang=en"], ["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"]]
     },
@@ -325,7 +325,7 @@ window.CONTENT = {
     },
     {
       stream: "innovation", kind: "University", date: "2026-12-02", mats: ["synth"], label: "Polyamide", uses: ["rug"], route: "chemical",
-      title: "Cheap catalysts recycle dyed nylon carpets",
+      title: "Cheap catalysts break down dyed nylon waste",
       what: "Northwestern University broke mixed polyamide 6 waste, including carpets, down into its building block within minutes, without solvents or careful sorting.",
       why: "Dyes and blends are what makes old carpets hard to recycle today.",
       open: "Laboratory results. A continuous plant still has to be shown.",
@@ -370,7 +370,7 @@ window.CONTENT = {
     },
     {
       stream: "business", kind: "Exports", date: "2026-11-02", region: "Asia", mats: ["bast"], label: "Coir", uses: ["rug"],
-      title: "India's coir exports reach a new level",
+      title: "India dominates the world's coir supply",
       what: "India exported coir goods worth 66 billion rupees (€620 million) in the year to March 2026, led by coir pith for gardening and tufted mats. The country makes about two thirds of the world's coir.",
       why: "Door mats and natural rugs depend largely on one country.",
       open: "The figure includes garden products, and the source gives no comparison with the year before.",
@@ -379,7 +379,7 @@ window.CONTENT = {
     },
     {
       stream: "innovation", kind: "Journal paper", date: "2026-03-08", mats: ["leather"], label: "Leather alternatives", uses: ["sofas"],
-      title: "Plant-based leather alternatives lack stretch for sofas",
+      title: "Bio-based leather alternatives lack stretch for sofas",
       what: "Materials from fungi, plant fibres and coated textiles were stretched again and again. None recovered its shape as well as real leather in all tests, even with a high share of plastic.",
       why: "Upholstery has to spring back. Ask for elasticity and creep tests before a trial.",
       open: "Read from the summary. The materials tested are not named there.",
@@ -667,8 +667,8 @@ window.CONTENT = {
     },
     {
       stream: "innovation", kind: "Design school", date: "2026-10-25", dateText: "October 2026", mats: ["bast"], label: "Hemp", uses: ["rug", "sofas"],
-      title: "Hemp upholstery holds its shape better than wool",
-      what: "Students at UMPRUM in Prague made hemp carpets and upholstered furniture for Dutch Design Week. A hemp armchair cover was firmer than a similar wool one and kept its shape better.",
+      title: "Students test hemp for rugs and upholstery",
+      what: "Students at UMPRUM in Prague made hemp carpets and upholstered furniture for Dutch Design Week. They found a hemp armchair cover firmer than a similar wool one.",
       why: "Points to upholstery and rugs as good uses for hemp, where softness matters less.",
       open: "A designer's observation, not a laboratory test.", next: "Explore a trial", background: true,
       src: [["Lampoon", "https://lampoonmagazine.com/umprum-sow-hemp-czech-hemp-textile-industry/"]]
@@ -767,7 +767,7 @@ window.CONTENT = {
       title: "Swiss brand On launches 90% textile-to-textile shirt", stage: "running", route: "chemical",
       what: "On's first high-volume product arrives in January 2027 with fibre from Cyclone. It also signed a multi-year deal with Loop Industries.",
       why: "More than one supplier can deliver volume, even after the Syre setback.",
-      open: "Price and tonnage are not disclosed.", next: "Request data",
+      open: "Clothing only so far. Price and tonnage are not disclosed.", next: "Request data",
       src: [["Just Style", "https://www.just-style.com/news/on-textile-to-textile-recycling-apparel/"]]
     },
     {
@@ -813,7 +813,7 @@ window.CONTENT = {
     {
       stream: "business", kind: "Trade", date: "2026-12-07", region: "Asia", mats: ["cotton"], uses: ["home", "mattress", "rug", "bedding", "sofas"],
       title: "India's duty-free cotton window closes 31 December",
-      what: "India's crop is estimated at its lowest since 2005–06 and imports at a record 9.5 million bales. An 11% import duty returns after 31 December unless the waiver is extended.",
+      what: "A textiles ministry panel puts India's crop at its lowest since 2005–06 and imports at a record 9.5 million bales. An 11% import duty returns after 31 December unless the waiver is extended.",
       why: "Indian bed linen and towels could become more expensive in early 2027.",
       open: "Mills want an extension. No decision was found.", next: "Monitor",
       src: [["KNN India", "https://knnindia.co.in/news/newsdetails/sectors/textilegarmentshandicraft/indias-cotton-imports-may-hit-record-95-million-tonnes-as-domestic-output-falls"], ["CMB News", "https://commodity-board.com/india-s-cotton-crunch-record-shortfall-turns-importer-again"]]
@@ -954,7 +954,7 @@ window.CONTENT = {
       stream: "business", company: "Natuzzi", kind: "Results", date: "2026-12-15", region: "EU", mats: [], uses: ["sofas"],
       title: "Natuzzi loss widens, factories to be consolidated",
       what: "The Italian sofa maker reports third-quarter sales of €57.5 million, down from €74.4 million, and a loss of €14.4 million. Its 2027–2031 plan foresees fewer unprofitable own stores and a smaller factory network.",
-      why: "A well-known sofa supplier is restructuring. Trading of its shares in New York was due to resume on 21 December.",
+      why: "A well-known sofa supplier is restructuring.",
       open: "The plan does not say which factories are affected.",
       next: "Monitor", added: "2026-12-29",
       src: [["Natuzzi press release", "https://www.financialcontent.com/article/bizwire-2026-12-15-natuzzi-announces-third-quarter-2026-financial-results-and-outlines-the-strategic-priorities-of-its-20272031-business-plan"]]
@@ -1236,9 +1236,9 @@ window.CONTENT = {
     {
       stream: "business", farm: true, kind: "Harvest", date: "2026-11-26", region: "Asia", mats: ["cotton"], uses: ["home", "mattress", "rug", "bedding", "sofas"],
       title: "India expects its smallest cotton crop since 2009",
-      what: "The farm ministry puts the 2026/27 crop at 4.2 million tonnes, 11% less than last year. The Cotton Association of India expects 4.8 million tonnes. June rain came late, and farmers are planting less cotton because of pests and better-paid crops.",
+      what: "The farm ministry puts the 2026/27 crop at 4.2 million tonnes, 11% less than last year and its lowest figure since 2009–10. The Cotton Association of India expects 4.8 million tonnes. June rain came late, and farmers are planting less cotton because of pests and better-paid crops.",
       why: "India is the second largest grower. Its mills need more imported cotton, which supports world prices.",
-      open: "Both are first estimates and will be revised.",
+      open: "First estimates, which will be revised. The textiles ministry uses its own statistics and calls it the lowest since 2005–06.",
       next: "Monitor", added: "2026-12-29",
       src: [["Indian government", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2342093&lang=1&reg=3"], ["Cotton Association estimate", "https://www.textilesresources.com/news/india-cotton-crop-estimate-2026-27/"], ["StartupOriginals on the causes", "https://startuporiginals.substack.com/p/indias-cotton-crop-is-set-to-fall"]]
     },
@@ -1697,7 +1697,7 @@ window.CONTENT = {
       region: "Global", title: "Materials Matter Standard replaces GRS, RCS and RWS", status: "Voluntary standard", date: "2026-12-31", dateLabel: "Starts",
       what: "Textile Exchange's new standard takes over from the recycled content and responsible wool standards. It becomes mandatory for certified companies on 31 December 2027.",
       why: "Suppliers with recycled or wool certificates must switch during 2027. The down (RDS) and organic cotton (OCS) standards are not affected.",
-      materials: ["Polyester", "Polypropylene", "Cotton", "MMCF", "Wool"], uses: ["home", "mattress", "rug", "bedding", "sofas"], check: "secondary",
+      materials: ["Polyester", "Polypropylene", "Other synthetics", "Cotton", "MMCF", "Wool"], uses: ["home", "mattress", "rug", "bedding", "sofas"], check: "secondary",
       src: [["Textile School", "https://www.textileschool.com/42395/grs-to-materials-matter-standard/"], ["Textile Exchange", "https://textileexchange.org/materials-matter-standards-transition/"]]
     },
     {
@@ -1816,7 +1816,7 @@ window.CONTENT = {
       region: "North America", title: "US ban on goods linked to Xinjiang (UFLPA)", status: "In force", date: "2026-07-31", dateText: "July 2026", dateLabel: "Last extended",
       what: "The list of banned companies grew to 187, with new names in cotton and garments among others.",
       why: "Cotton origin must be documented all the way back to the fibre for goods entering the USA.",
-      materials: ["Cotton"], uses: ["home", "mattress", "bedding", "sofas"], check: "official",
+      materials: ["Cotton"], uses: ["home", "mattress", "rug", "bedding", "sofas"], check: "official",
       src: [["US State Department", "https://www.state.gov/releases/office-of-the-spokesperson/2026/07/additions-to-the-uyghur-forced-labor-prevention-act-entity-list"]]
     },
     {
