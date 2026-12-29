@@ -307,6 +307,12 @@ window.CONTENT = {
      next:   Monitor | Request data | Explore a trial
      added:  date the item was added. Items added in the latest update are marked "New"
      background: true = older than the period, kept because it still matters */
+  /* the two groups under Companies. brands = sells to consumers: own shops, or a name consumers know. producers = makes materials or products for other companies. A company that does both stands in both lists */
+  companyGroups: {
+    brands: ["A.H. Beard", "DFS", "Dunelm", "H&M", "H&M HOME", "Healthcare (MLILY)", "JYSK", "Kuka Home", "La-Z-Boy", "Luolai", "Maisons du Monde", "Man Wah", "Natuzzi", "On", "Pacific Lifestyle", "Romo and Jacaranda", "Sleemon (Xilinmen)", "Somnigroup", "Wayfair", "XXXLutz and Porta"],
+    producers: ["Aquafil", "Belysse", "Bonaudo and Siva", "Bremworth", "Carbios and Wankai", "Circulose", "Epoch Biodesign", "Filatex", "Gruber Polstermöbel", "Healthcare (MLILY)", "Hilding Anders", "Huaying", "Hyosung", "Igers", "KPX Chemical", "Kuka Home", "Lenzing", "Loop and Ester Industries", "Man Wah", "Nau Verde", "Next-Gen Leather", "Oriental Weavers", "Pacific Lifestyle", "Polipol", "PureCycle", "Purtiso", "Ravel", "Reju", "Romo and Jacaranda", "Somnigroup", "Spinnova", "Syntetica", "Tarkett", "Trident", "Victoria and Balta", "Welspun", "Westbridge"]
+  },
+
   news: [
     {
       stream: "innovation", review: true, kind: "Review article", date: "2026-10-14", mats: ["synth"], uses: ["home", "rug"], label: "Polyamide",
