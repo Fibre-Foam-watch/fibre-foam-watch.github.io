@@ -291,7 +291,7 @@ function news(){
 const LEVEL=['Not found','Laboratory','Pilot','Early commercial','Commercial'];
 function recycled(){
   const cell=(name,[l,t])=>`<div><span class="rt">${name}</span><div class="lvl">${l?`<i aria-hidden="true">${[1,2,3,4].map(x=>`<u${x<=l?' class="on"':''}></u>`).join('')}</i>`:''}${LEVEL[l]}</div><p>${esc(t)}</p></div>`;
-  $('recRows').innerHTML='<div class="rec th" aria-hidden="true"><span></span><span>Mechanical</span><span>Chemical</span></div>'+C.recycling.filter(x=>inView().includes(M[x.mat])).map(x=>`<div class="rec"><div><h3>${esc(short(M[x.mat]))}</h3>${links(x.src)}</div>${cell('Mechanical',x.mech)}${cell('Chemical',x.chem)}</div>`).join('');
+  $('recRows').innerHTML='<div class="rec th" aria-hidden="true"><span>Recycled share</span><span>Mechanical</span><span>Chemical</span></div>'+C.recycling.filter(x=>inView().includes(M[x.mat])).map(x=>`<div class="rec"><div><h3>${esc(short(M[x.mat]))}</h3><div><b>${esc(x.share)}</b></div><div class="small">${esc(x.shareNote)}</div>${links(x.src)}</div>${cell('Mechanical',x.mech)}${cell('Chemical',x.chem)}</div>`).join('');
   const all=recList(),list=all.filter(n=>route==='all'||n.route===route||n.route==='general');
   $('routes').innerHTML=[['all','All'],['mechanical','Mechanical'],['chemical','Chemical']].map(([k,n])=>chip('rou',k,n,route===k)).join('');
   $('recNews').innerHTML=list.length?cards(list,4):none('No recycling news for this choice.');
