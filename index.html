@@ -76,10 +76,11 @@ details[open] summary h3::after{content:"–"}
 .track{display:flex;height:36px;background:var(--panel);border-radius:3px;overflow:hidden}
 .seg{display:flex;align-items:center;padding-inline:9px;font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;color:var(--t);background:var(--c);border-inline-end:2px solid var(--bg)}
 /* one colour per region, the same in every bar */
-.cn{--c:var(--gold-fill);--t:#1b1d2e}.as{--c:light-dark(#6389dc,#6f93e6);--t:#14162a}.eu{--c:light-dark(#a3dcf5,#a6e0f7);--t:#14162a}.na{--c:light-dark(#23398b,#3451b8);--t:#fff}.ot{--c:#7f7667;--t:#fff}
+.cn{--c:var(--gold-fill);--t:#1b1d2e}.as{--c:light-dark(#6389dc,#6f93e6);--t:#14162a}.eu{--c:light-dark(#a3dcf5,#a6e0f7);--t:#14162a}.na{--c:light-dark(#23398b,#3451b8);--t:#fff}.sa{--c:#5f9462;--t:#14162a}.oc{--c:#87523c;--t:#fff}
 .seg.rw{flex:1;background:none;color:var(--soft);border:0;font-weight:500}
 .key{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:12px;font-size:14px;color:var(--soft)}.key i{display:inline-block;width:13px;height:13px;border-radius:3px;margin-inline-end:7px;vertical-align:-1px;background:var(--c)}.key .rw{background:var(--panel);box-shadow:inset 0 0 0 1px var(--soft)}
-.seg.bare{padding:0}
+.seg.bare{padding:0}.seg.sm{padding-inline:4px;font-size:12.5px;justify-content:center}.seg.rw.sm{justify-content:flex-start}.mid .small{margin-top:5px}
+#tip{position:fixed;z-index:9;pointer-events:none;background:var(--ink);color:var(--bg);font-size:14px;font-weight:600;line-height:1.3;padding:5px 10px;border-radius:5px;max-width:min(320px,90vw)}
 .supply b{display:block}
 .facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 32px;padding:6px 0 24px}
 .facts dt{font-weight:650;font-size:15px}.facts dd{margin:2px 0 0;font-size:15px}
@@ -177,7 +178,7 @@ footer p{max-width:80ch}
   <div id="ov"></div>
   <h2 class="sub" id="srcTitle"></h2>
   <p class="lead" style="margin-top:8px">Each bar shows the largest producers, coloured by region. What is measured differs and is stated under each bar. Open a row for processing countries, supply limits and data quality.</p>
-  <p class="key"><span><i class="cn"></i>China</span><span><i class="as"></i>Rest of Asia</span><span><i class="eu"></i>Europe</span><span><i class="na"></i>North America</span><span><i class="ot"></i>South America and Oceania</span><span><i class="rw"></i>RoW = rest of world</span></p>
+  <p class="key"><span><i class="cn"></i>China</span><span><i class="as"></i>Rest of Asia</span><span><i class="eu"></i>Europe</span><span><i class="na"></i>North America</span><span><i class="sa"></i>South America</span><span><i class="oc"></i>Oceania</span><span><i class="rw"></i>RoW = rest of world</span></p>
   <div class="rows" id="rows"></div>
 </div></section>
 
@@ -378,17 +379,18 @@ $('ov').addEventListener('click',e=>{
   if(b.dataset.mat){v.mat.clear();v.mat.add(b.dataset.mat);draw();scrollTo({top:0,behavior:'instant'})}
   else{kind='all';step='all';news();tab(b.dataset.go);const h=[...document.querySelectorAll('#'+b.dataset.go+' h3')].find(x=>x.textContent===b.dataset.title);if(h){const d=h.closest('details');if(d){d.open=true;showRest(d)}h.scrollIntoView({block:'center'})}}
 });
-const REGION={China:'cn'};for(const [k,l] of Object.entries({as:'India,Pakistan,Bangladesh,Uzbekistan,Türkiye,North Korea,Rest of Asia,Vietnam, Indonesia, Thailand'.split(/,(?! )/),eu:['Western Europe','Europe','EU','France','Netherlands'],na:['USA','North America'],ot:['Brazil','Argentina','Australia','New Zealand']}))for(const c of l)REGION[c]=k;
+const REGION={China:'cn'};for(const [k,l] of Object.entries({as:'India,Pakistan,Bangladesh,Uzbekistan,Türkiye,North Korea,Rest of Asia,Vietnam, Indonesia, Thailand'.split(/,(?! )/),eu:['Western Europe','Europe','EU','France','Netherlands'],na:['USA','North America'],sa:['Brazil','Argentina'],oc:['Australia','New Zealand']}))for(const c of l)REGION[c]=k;
+const SHORTER={'New Zealand':'NZ','North America':'N. Am.','Vietnam, Indonesia, Thailand':'SE Asia'};
 const pct=([,p,t])=>t||Math.round(p)+'%';   /* a share can have its own text, such as 60–65% */
 function sourcing(){
   const list=srcRows();
   $('rows').innerHTML=list.map(m=>{
     const rest=100-m.shares.reduce((a,x)=>a+x[1],0),exact=/^[^\d,]+ \d+%$/.test(m.leadLabel),row=exact?`RoW ${Math.round(rest)}%`:'RoW';
     const segs=m.shares.map((x,i)=>{const [c,p]=x,lab=i===0?m.leadLabel:`${c} ${pct(x)}`;if(!REGION[c])console.error('No region for',c);
-      return `<span class="seg ${REGION[c]||'ot'}" data-full="${esc(lab)}" data-c="${esc(c)}" style="width:${p}%" title="${esc(i===0?m.leadLabel:lab)}">${esc(lab)}</span>`}).join('')+(rest>.5?`<span class="seg rw" data-full="${row}" data-c="RoW" title="Rest of world${exact?` ${Math.round(rest)}%`:': the source gives no more countries'}">${row}</span>`:'');
+      return `<span class="seg ${REGION[c]||'as'}" data-full="${esc(lab)}" data-c="${esc(c)}" style="width:${p}%" data-tip="${esc(i===0?m.leadLabel:lab)}">${esc(lab)}</span>`}).join('')+(rest>.5?`<span class="seg rw" data-full="${row}" data-c="RoW" data-tip="Rest of world${exact?` ${Math.round(rest)}%`:': the source gives no more countries'}">${row}</span>`:'');
     return `<details id="m-${m.id}"${list.length===1?' open':''}><summary>
       <div><h3>${esc(m.name)}</h3><div class="small">${esc(m.volume)}</div>${cite(m.src,...m.from.vol)}</div>
-      <div class="mid"><div class="track">${segs}</div><div class="small">${esc(m.measure)}</div>${cite(m.src,...m.from.bar)}</div>
+      <div class="mid"><div class="track" role="img" aria-label="${esc(m.shares.map((x,i)=>i?`${x[0]} ${pct(x)}`:m.leadLabel).join('; ')+(rest>.5?'; rest of world'+(exact?` ${Math.round(rest)}%`:''):''))}">${segs}</div><div class="small">${esc(m.measure)}</div>${cite(m.src,...m.from.bar)}</div>
       <div class="supply small"><b style="color:var(--ink)">${esc(m.supply)}</b>${esc(m.supplyNote)}</div></summary>
       <dl class="facts">
       <div><dt>Grown or made in</dt><dd>${esc(m.made)}</dd></div>
@@ -400,7 +402,12 @@ function sourcing(){
       <div>${links(m.src)}</div></dl></details>`}).join('');
 }
 /* show the full label, else the country name, else nothing, so no label is ever cut off */
-function fit(){for(const s of document.querySelectorAll('.seg')){s.classList.remove('bare');s.textContent=s.dataset.full;if(s.scrollWidth>s.clientWidth)s.textContent=s.dataset.c;if(s.scrollWidth>s.clientWidth){s.textContent='';s.classList.add('bare')}}}
+/* the longest name that fits with air on both sides: with percentage, name, small name, short form. If none fits the part stays empty and shows its name on hover */
+function fit(){const g=document.createRange();for(const s of document.querySelectorAll('.seg')){const c=s.dataset.c,ok=(t,small)=>{s.textContent=t;s.classList.toggle('sm',small);g.selectNodeContents(s);return g.getBoundingClientRect().width+(small?8:17)<=s.clientWidth};
+  s.classList.remove('bare');if(!s.clientWidth)continue;if(!(ok(s.dataset.full,false)||ok(c,false)||ok(c,true)||SHORTER[c]&&ok(SHORTER[c],true))){s.textContent='';s.classList.add('bare')}}}
+{const tip=document.createElement('div');tip.id='tip';tip.hidden=true;document.body.append(tip);const hide=()=>{tip.hidden=true};
+ $('rows').addEventListener('pointerover',e=>{const s=e.pointerType==='mouse'&&e.target.closest('.seg');if(!s)return hide();tip.textContent=s.dataset.tip;tip.hidden=false;const b=s.getBoundingClientRect(),w=tip.offsetWidth;tip.style.left=Math.max(8,Math.min(innerWidth-w-8,b.left+b.width/2-w/2))+'px';tip.style.top=b.top-tip.offsetHeight-7+'px'});
+ $('rows').addEventListener('pointerleave',hide);addEventListener('scroll',hide,{passive:true})}
 function laws(){
   $('regions').innerHTML=chip('reg','all','All regions',!regions.size)+REG.map(x=>chip('reg',x,x,regions.has(x))).join('');
   const list=lawList().filter(l=>!regions.size||regions.has(l.region));
