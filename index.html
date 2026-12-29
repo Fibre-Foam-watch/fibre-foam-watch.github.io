@@ -105,6 +105,10 @@ article .small{margin:0 0 4px}article .small b{color:var(--ink)}article .src{mar
 .rt{display:none}
 h2.sub+.regions{margin-top:12px}
 /* events */
+.next span{display:block}
+.evs{padding-bottom:20px;margin-bottom:30px;border-bottom:1px solid var(--line)}.evs:empty{display:none}
+.evh{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 18px}.evh h2{font-size:22px}.evh button{min-height:40px}
+.evm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 32px;margin-top:8px}.evm b{display:block;color:var(--red);font-size:15px}.evm a{font-weight:650}.evm .small{display:block}
 .ev{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:26px 32px;margin-top:20px}
 .ev b{display:block;font-size:17px;color:var(--red)}.ev h3{margin-top:2px}.ev p{font-size:15.5px;margin-top:4px}
 /* legal */
@@ -122,9 +126,10 @@ footer p{max-width:80ch}
  .ways{grid-template-columns:minmax(0,1fr);gap:16px}.pick{gap:6px}.pick button{padding:0 10px;min-height:42px}
  .now2{grid-template-columns:minmax(0,1fr)}.rec{grid-template-columns:minmax(0,1fr)}.rec.th{display:none}.rt{display:block;font-size:14px;color:var(--soft)}
  .list{grid-template-columns:minmax(0,1fr)}#copy{display:none}
- .tabs{flex:1;justify-content:space-between;gap:0;margin-inline:-6px}.tabs button,.tabs button:first-child{font-size:clamp(12.5px,3.45vw,15px);padding:4px 3px 0;margin:0}.tabs span{display:block;margin:0;font-size:13px;line-height:1.1}
+ .tabs{flex:1;justify-content:space-between;gap:0;margin-inline:-6px}.tabs button,.tabs button:first-child{font-size:clamp(11.5px,3.25vw,15px);padding:4px 2px 0;margin:0}.tabs span{display:block;margin:0;font-size:13px;line-height:1.1}
  summary{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}summary .mid{grid-column:1/-1;grid-row:2}
  .facts{grid-template-columns:minmax(0,1fr)}
+ .evm{grid-template-columns:minmax(0,1fr);gap:9px}.evm>div{display:grid;grid-template-columns:166px minmax(0,1fr);column-gap:10px}.evm b{grid-row:1/3;line-height:1.55}
  .facts2 tr{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:16px;padding-block:10px;border-top:1px solid var(--line)}.facts2 td{border:0;padding:0}.facts2 td:first-child{grid-row:1/3}
  .law summary{grid-template-columns:minmax(0,1fr)}.law .body{padding:0 0 18px}.law .when{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline}
 }
@@ -150,6 +155,7 @@ footer p{max-width:80ch}
 
 <main>
 <section id="p-overview" role="tabpanel" aria-labelledby="t-overview"><div class="wrap">
+  <div class="evs" id="evs"></div>
   <div id="ov"></div>
   <h2 class="sub" id="srcTitle"></h2>
   <p class="lead" style="margin-top:8px">Each bar shows the largest producers, with China in red. What is measured differs and is stated under each bar. Open a row for processing countries, supply limits and data quality.</p>
@@ -161,10 +167,15 @@ footer p{max-width:80ch}
   <div id="innovation"></div>
 </div></section>
 
-<section id="p-business" role="tabpanel" aria-labelledby="t-business" hidden><div class="wrap">
-  <p class="lead">Market, prices and trade, news from farms, and selected company news from large markets.</p>
-  <div class="regions" id="kinds" role="group" aria-label="Kind of business news"></div>
-  <div id="business"></div>
+<section id="p-market" role="tabpanel" aria-labelledby="t-market" hidden><div class="wrap">
+  <p class="lead">Supply, prices and trade, and news from farms.</p>
+  <div class="regions" id="kinds" role="group" aria-label="Kind of market news"></div>
+  <div id="market"></div>
+</div></section>
+
+<section id="p-companies" role="tabpanel" aria-labelledby="t-companies" hidden><div class="wrap">
+  <p class="lead">Selected news from retailers, brands and producers in large markets.</p>
+  <div id="companies"></div>
 </div></section>
 
 <section id="p-recycled" role="tabpanel" aria-labelledby="t-recycled" hidden><div class="wrap">
@@ -181,11 +192,6 @@ footer p{max-width:80ch}
   <div class="rows" id="laws"></div>
   <h2 class="sub">Left out until confirmed</h2>
   <dl class="held" id="held"></dl>
-</div></section>
-
-<section id="p-events" role="tabpanel" aria-labelledby="t-events" hidden><div class="wrap">
-  <p class="lead">The large international fairs for materials, home textiles and furniture.</p>
-  <div class="ev" id="ev"></div>
 </div></section>
 </main>
 
@@ -208,7 +214,8 @@ const short=m=>m.short||m.name;
 {const at=Object.fromEntries(C.materials.map((m,i)=>[m.id,i]));for(const l of [C.overview,C.recycling,C.sourcing])l.sort((a,b)=>at[a.mat||a.id]-at[b.mat||b.id])}
 const now=new Date();now.setHours(0,0,0,0);
 const low=s=>/^[A-Z]{2}/.test(s)?s:s.charAt(0).toLowerCase()+s.slice(1);   /* keeps MMCF in capitals */
-const TABS={overview:'Overview',innovation:'Innovation',business:'Business',recycled:'Recycling',laws:'Laws',events:'Events'};
+const TABS={overview:'Overview',innovation:'Innovation',market:'Market',companies:'Companies',recycled:'Recycling',laws:'Laws'};
+let allEv=false;   /* all fairs open in the overview */
 
 /* the view: any number of materials and categories (none = all) and one tab. Kept in the address so it can be shared or bookmarked. */
 const v={mat:new Set(),use:new Set(),tab:'overview'},regions=new Set();
@@ -222,7 +229,7 @@ const matOk=m=>!v.use.size||[...v.use].some(u=>fits(m,u)),useOk=u=>!v.mat.size||
   for(const x of (q.get('material')||'').split(',')){const m=old[x]||x;if(m in M)v.mat.add(m)}
   for(const u of (q.get('category')||'').split(','))if(u in C.uses&&useOk(u))v.use.add(u);
   for(const m of [...v.mat])if(!matOk(m))v.mat.delete(m);
-  if(q.get('tab') in TABS)v.tab=q.get('tab');   /* old links to the former Sourcing tab open the overview */
+  const t={business:'market',events:'overview'}[q.get('tab')]||q.get('tab');if(t in TABS)v.tab=t;if(q.get('tab')==='events')allEv=true;   /* old links keep working */
 }
 const query=()=>[v.mat.size&&'material='+[...v.mat].join(','),v.use.size&&'category='+[...v.use].join(','),v.tab!=='overview'&&'tab='+v.tab].filter(Boolean).join('&');
 const and=a=>a.length<2?a.join(''):a.some(x=>/ and /.test(x))?a.join(', '):a.slice(0,-1).join(', ')+' and '+a.at(-1);
@@ -241,7 +248,10 @@ $('held').innerHTML=C.held.map(([t,d])=>`<div><dt>${esc(t)}</dt><dd>${esc(d)}</d
 
 const rank=l=>!l.date?1:day(l.date)>=now?0:2;
 const lawList=()=>C.legal.filter(hit).sort((a,b)=>rank(a)-rank(b)||(rank(a)===0?day(a.date)-day(b.date):rank(a)===2?day(b.date)-day(a.date):0));
-const newsList=s=>C.news.filter(n=>n.stream===s&&hit(n)).sort((a,b)=>day(b.date)-day(a.date));
+/* news about one company that also concerns a material shows under Market and under Companies */
+const inTab={innovation:n=>n.stream==='innovation',market:n=>n.stream==='business'&&(!n.company||n.mats==='all'||n.mats.length>0),companies:n=>!!n.company};
+const homeTab=n=>n.stream==='innovation'?'innovation':n.company?'companies':'market';
+const newsList=t=>C.news.filter(n=>inTab[t](n)&&hit(n)).sort((a,b)=>day(b.date)-day(a.date));
 const evList=()=>C.events.filter(e=>hit(e)&&day(e.until)>=now).sort((a,b)=>day(a.date)-day(b.date));
 let route='all',kind='all';
 const recList=()=>C.news.filter(n=>n.route&&hit(n)).sort((a,b)=>day(b.date)-day(a.date));
@@ -255,10 +265,11 @@ function head(){
   $('title').textContent=t;document.title=(ms.length||us.length?t+' | ':'')+'Fibre Foam watch';
   $('lead').textContent=ms.length&&ms.length<=3?'Supply: '+rows.map(x=>(rows.length>1?low(x.name)+' ':'')+low(x.supply)).join(', ')+'.'+(rows.length===1?' '+rows[0].supplyNote:''):ms.length||us.length?`${list.length} materials: ${list.map(x=>low(short(x))).join(', ')}.`:'Choose one or more materials and categories.';
   const nx=lawList().find(l=>rank(l)===0&&!l.dateText&&!(ms.length&&l.noDeadline&&ms.every(m=>l.noDeadline.includes(m.id))));
-  $('next').innerHTML=nx?`Next legal date: ${esc(fmt(nx.date))}, <button type="button" id="goLaw">${esc(nx.title)}</button>`:'';
+  const ne=evList()[0];
+  $('next').innerHTML=(nx?`<span>Next legal date: ${esc(fmt(nx.date))}, <button type="button" id="goLaw">${esc(nx.title)}</button></span>`:'')+(ne?`<span>Next event: ${esc(ne.dateText)}, <button type="button" id="goEv">${esc(ne.title)}</button></span>`:'');
   $('mats').innerHTML=chip('mat','all','All',!v.mat.size)+C.materials.map(x=>chip('mat',x.id,short(x),v.mat.has(x.id),!matOk(x.id),x.name)).join('');
   $('uses').innerHTML=chip('use','all','All',!v.use.size)+Object.entries(C.uses).map(([k,n])=>chip('use',k,n,v.use.has(k),!useOk(k))).join('');
-  const count={innovation:newsList('innovation').length,business:newsList('business').length,recycled:recList().length,laws:lawList().length,events:evList().length};
+  const count={innovation:newsList('innovation').length,market:newsList('market').length,companies:newsList('companies').length,recycled:recList().length,laws:lawList().length};
   $('tabs').innerHTML=Object.entries(TABS).map(([k,n])=>`<button type="button" role="tab" id="t-${k}" data-t="${k}" aria-controls="p-${k}" aria-selected="${v.tab===k}" tabindex="${v.tab===k?0:-1}">${n}<span>${count[k]??''}</span></button>`).join('');
   $('recTitle').textContent=ms.length||us.length?`Recycling: ${low(t)}`:'Recycling';
   $('srcTitle').textContent=ms.length===1?`Where ${low(short(ms[0]))} ${/s$|^MMCF$/.test(short(ms[0]))?'come':'comes'} from`:ms.length>1?`Where ${ms.length>3?'these materials':and(ms.map(m=>low(short(m))))} come from`:us.length?`Where the materials for ${and(us.map(low))} come from`:'Where the materials come from';
@@ -281,11 +292,11 @@ const recent=n=>(day(C.updated)-day(n.date))/864e5<=92;
 const FARMED=['cotton','bast','wool','down','leather'];   /* the Farming button only shows for these */
 function news(){
   const farmed=inView().some(m=>FARMED.includes(m.id));if(!farmed&&kind==='farming')kind='all';
-  for(const s of ['innovation','business']){
-    const biz=s==='business',full=newsList(s),all=biz&&kind!=='all'?full.filter(n=>kind===(n.company?'companies':n.farm?'farming':'materials')):full;
-    if(biz)$('kinds').innerHTML=[['all','All'],['materials','Materials and trade'],...(farmed?[['farming','Farming']]:[]),['companies','Companies']].map(([k,n])=>chip('kin',k,n,kind===k)).join('');
-    const quiet=biz&&kind!=='all'?[]:inView().filter(m=>!all.some(n=>n.mats!=='all'&&n.mats.includes(m.id)&&recent(n))).map(m=>low(short(m)));
-    $(s).innerHTML=(all.length?cards(all):none(biz&&kind==='companies'?'No company news for this choice. Most company news is sorted by product category, so try it without a material.':biz&&kind==='farming'?'No farm news for this choice. It covers cotton, jute, linen, hemp, wool, down and leather.':'No news for this choice.'))+(quiet.length?`<p class="quiet">Nothing in the last three months: ${esc(quiet.join(', '))}.</p>`:'');
+  $('kinds').innerHTML=farmed?[['all','All'],['materials','Materials and trade'],['farming','Farming']].map(([k,n])=>chip('kin',k,n,kind===k)).join(''):'';$('kinds').hidden=!farmed;
+  for(const s of ['innovation','market','companies']){
+    const full=newsList(s),all=s==='market'&&kind!=='all'?full.filter(n=>(kind==='farming')===!!n.farm):full;
+    const quiet=s==='companies'||s==='market'&&kind!=='all'?[]:inView().filter(m=>!all.some(n=>n.mats!=='all'&&n.mats.includes(m.id)&&recent(n))).map(m=>low(short(m)));
+    $(s).innerHTML=(all.length?cards(all):none(s==='companies'?'No company news for this choice. Most company news is sorted by product category, so try it without a material.':s==='market'&&kind==='farming'?'No farm news for this choice. It covers cotton, jute, linen, hemp, wool, down and leather.':'No news for this choice.'))+(quiet.length?`<p class="quiet">Nothing in the last three months: ${esc(quiet.join(', '))}.</p>`:'');
   }
 }
 const LEVEL=['Not found','Laboratory','Pilot','Early commercial','Commercial'];
@@ -298,12 +309,12 @@ function recycled(){
 }
 /* overview: a start page for one material, or a list of cards for several */
 const dir=t=>/^Up/.test(t)?'up':/^Down/.test(t)?'down':'';
-const headline=(n,who)=>`<p><button type="button" data-go="${n.stream}" data-title="${esc(n.title)}">${esc(n.title)}</button><span class="small" style="display:block">${esc(who||TABS[n.stream])}, ${esc(n.dateText||fmt(n.date))}</span></p>`;
-const companies=()=>{const l=v.use.size?newsList('business').filter(n=>n.company).slice(0,5):[];return l.length?`<h2 class="sub">Company news</h2><div class="heads">${l.map(n=>headline(n,n.company)).join('')}</div>`:''};
+const headline=(n,who)=>`<p><button type="button" data-go="${homeTab(n)}" data-title="${esc(n.title)}">${esc(n.title)}</button><span class="small" style="display:block">${esc(who||TABS[homeTab(n)])}, ${esc(n.dateText||fmt(n.date))}</span></p>`;
+const companies=()=>{const l=v.use.size?newsList('companies').slice(0,5):[];return l.length?`<h2 class="sub">Company news</h2><div class="heads">${l.map(n=>headline(n,n.company)).join('')}</div>`:''};
 function overview(){
   const ids=inView().map(m=>m.id),list=C.overview.filter(o=>ids.includes(o.mat));
   if(list.length===1){
-    const o=list[0],m=M[o.mat],news=[...newsList('business').slice(0,2),...newsList('innovation').slice(0,2)].filter(n=>n.mats!=='all'),max=o.chart?Math.max(...o.chart.data.map(d=>d[1])):0;
+    const o=list[0],m=M[o.mat],news=[...newsList('market').slice(0,2),...newsList('innovation').slice(0,2)].filter(n=>n.mats!=='all'),max=o.chart?Math.max(...o.chart.data.map(d=>d[1])):0;
     $('ov').innerHTML=`<div class="now2"><div><h2>${esc(o.status)}</h2><p>${esc(o.now)}</p>${o.raw?`<p style="margin-top:10px"><b>Raw materials:</b> ${esc(o.raw)}</p>`:''}
       <table class="facts2"><tbody>${o.facts.map(([a,b,c,d])=>`<tr><td>${esc(a)}<span class="small">${esc(d)}</span></td><td>${esc(b)}</td><td class="${dir(c)}">${esc(c)}</td></tr>`).join('')}</tbody></table>${o.facts.some(f=>/^Price/.test(f[0]))?'<p class="gi"><b>General information.</b> Prices come from the source and date shown. They are not quotes, and your price depends on quality, volume and place.</p>':''}${links(o.src)}</div>
       <div>${o.chart?`<h3>${esc(o.chart.title)}</h3><div class="bars" style="margin-bottom:26px">${o.chart.data.map(([y,x])=>`<div><span>${esc(y)}</span><i style="width:${x/max*100}%"></i><b>${x}</b></div>`).join('')}</div>`:''}
@@ -347,9 +358,14 @@ function laws(){
       <div><h3>${esc(l.title)}</h3><p class="small">${esc(l.region)}. ${esc(status)}</p></div><p>${esc(l.why)}</p></summary>
       <div class="body"><p>${esc(l.what)}</p><p class="small" style="margin-top:7px">${esc(l.materials.join(', '))}. ${esc(useText(l.uses))}. ${l.check==='official'?'Checked against the official source':'From a secondary source'}.</p>${links(l.src)}</div></details>`}).join('')||none('No laws or standards match this choice of region.');
 }
+/* fairs: a slim strip with the next three at the top of the overview, all of them with details on request */
 function events(){
-  $('ev').innerHTML=evList().map(e=>`<div><b>${esc(e.dateText)}</b><h3>${esc(e.title)}</h3><div class="small">${esc(e.place)}</div><p>${esc(e.what)}</p>${links(e.src)}</div>`).join('')||none('No upcoming events listed for this view.');
+  const l=evList();
+  $('evs').innerHTML=l.length?`<div class="evh"><h2>Coming events</h2><button type="button" id="evAll" aria-expanded="${allEv}">${allEv?'Show less':l.length>3?`Show all ${l.length}`:'Show details'}</button></div>`+
+    (allEv?`<div class="ev">${l.map(e=>`<div><b>${esc(e.dateText)}</b><h3>${esc(e.title)}</h3><div class="small">${esc(e.place)}</div><p>${esc(e.what)}</p>${links(e.src)}</div>`).join('')}</div>`
+    :`<div class="evm">${l.slice(0,3).map(e=>`<div><b>${esc(e.dateText)}</b><a href="${esc(e.src[0][1])}" target="_blank" rel="noopener">${esc(e.title)}</a><span class="small">${esc(e.place)}</span></div>`).join('')}</div>`):'';
 }
+$('evs').addEventListener('click',e=>{if(e.target.id==='evAll'){allEv=!allEv;events();$('evAll').focus({preventScroll:true})}});
 function save(){const q=query();try{localStorage.setItem('tmw-view',q)}catch(e){}try{history.replaceState(null,'',q?'?'+q:location.pathname)}catch(e){}}
 function tab(t,focus){
   v.tab=t;
@@ -370,7 +386,8 @@ document.querySelector('.ways').addEventListener('click',e=>{
 $('regions').addEventListener('click',e=>{const b=e.target.closest('button');if(b){flip(regions,b.dataset.v);laws();$(b.id).focus({preventScroll:true})}});
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)tab(b.dataset.t)});
 $('tabs').addEventListener('keydown',e=>{const k=Object.keys(TABS),i=k.indexOf(v.tab),n={ArrowRight:(i+1)%k.length,ArrowLeft:(i+k.length-1)%k.length,Home:0,End:k.length-1}[e.key];if(n!==undefined){e.preventDefault();tab(k[n],true)}});
-$('next').addEventListener('click',e=>{if(e.target.id==='goLaw'){regions.clear();laws();tab('laws');const d=[...$('laws').querySelectorAll('details')].find(x=>x.querySelector('h3').textContent===e.target.textContent);if(d){d.open=true;d.scrollIntoView({block:'center'})}}});
+$('next').addEventListener('click',e=>{if(e.target.id==='goLaw'){regions.clear();laws();tab('laws');const d=[...$('laws').querySelectorAll('details')].find(x=>x.querySelector('h3').textContent===e.target.textContent);if(d){d.open=true;d.scrollIntoView({block:'center'})}}
+  if(e.target.id==='goEv'){allEv=true;events();tab('overview');$('evs').scrollIntoView()}});
 document.querySelector('main').addEventListener('click',e=>{if(e.target.classList.contains('restb'))showRest(e.target.closest('details'))});
 $('kinds').addEventListener('click',e=>{const b=e.target.closest('button');if(b){kind=b.dataset.v;news();$(b.id).focus({preventScroll:true})}});
 $('routes').addEventListener('click',e=>{const b=e.target.closest('button');if(b){route=b.dataset.v;recycled();$(b.id).focus({preventScroll:true})}});
