@@ -86,7 +86,7 @@ article .small{margin:0 0 4px}article .small b{color:var(--ink)}article .src{mar
 .now2{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px clamp(28px,4vw,56px)}
 .now2 h2{margin-bottom:4px}.chk{margin-bottom:12px}.now2 h3{margin-bottom:8px}
 .facts2{width:100%;border-collapse:collapse;margin-top:18px}.facts2 td{padding:9px 14px 9px 0;border-top:1px solid var(--line);vertical-align:top;font-size:15.5px}
-.facts2 td:nth-child(2){font-weight:650}.facts2 .small{display:block}
+.facts2 td:nth-child(2){font-weight:650}.eur{display:block;font-weight:400}.facts2 .small{display:block}
 .gi{margin-top:12px;padding:9px 13px;background:var(--panel);border-inline-start:4px solid var(--red-fill);font-size:14.5px;line-height:1.45}.gi+.src{margin-top:9px}
 .up{color:var(--blue)}.down{color:var(--red)}
 .bars{display:grid;gap:5px}.bars div{display:grid;grid-template-columns:52px minmax(0,1fr) 44px;gap:10px;align-items:center;font-size:14px}.bars i{display:block;height:16px;background:var(--blue);border-radius:2px}.bars b{text-align:end;font-weight:600}
@@ -196,6 +196,7 @@ footer p{max-width:80ch}
 </main>
 
 <footer><div class="wrap"><p>Summaries are written for this page, with links to the originals. Journal papers are peer-reviewed and summarised from their abstracts. University, project and conference news is not peer-reviewed. “Why it matters” and “Next step” are suggestions, and processing countries without a figure are general industry knowledge. Prices are general information from the source and date shown next to them. Nothing here is legal advice: check the official text before acting on it.</p>
+<p style="margin-top:10px">Amounts in other currencies are converted to euro with the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener">European Central Bank reference rate</a> of the day of the price or news.</p>
 <p style="margin-top:10px">Drafted with AI and checked before publishing. © 2026 Fibre Foam watch. All rights reserved. Independent page, not connected to any company or organisation named on it.</p></div></footer>
 
 <script src="content.js"></script>
@@ -316,11 +317,11 @@ function overview(){
   if(list.length===1){
     const o=list[0],m=M[o.mat],news=[...newsList('market').slice(0,2),...newsList('innovation').slice(0,2)].filter(n=>n.mats!=='all'),max=o.chart?Math.max(...o.chart.data.map(d=>d[1])):0;
     $('ov').innerHTML=`<div class="now2"><div><h2>${esc(o.status)}</h2><p class="small chk">Checked ${fmt(o.checked)}</p><p>${esc(o.now)}</p>${o.raw?`<p style="margin-top:10px"><b>Raw materials:</b> ${esc(o.raw)}</p>`:''}
-      <table class="facts2"><tbody>${o.facts.map(([a,b,c,d])=>`<tr><td>${esc(a)}<span class="small">${esc(d)}</span></td><td>${esc(b)}</td><td class="${dir(c)}">${esc(c)}</td></tr>`).join('')}</tbody></table>${o.facts.some(f=>/^Price/.test(f[0]))?'<p class="gi"><b>General information.</b> Prices come from the source and date shown. They are not quotes, and your price depends on quality, volume and place.</p>':''}${links(o.src)}</div>
+      <table class="facts2"><tbody>${o.facts.map(([a,b,c,d])=>`<tr><td>${esc(a)}<span class="small">${esc(d)}</span></td><td>${esc(b).replace(/ \((€[^)]*)\)$/,'<span class="eur">$1</span>')}</td><td class="${dir(c)}">${esc(c)}</td></tr>`).join('')}</tbody></table>${o.facts.some(f=>/^Price/.test(f[0]))?'<p class="gi"><b>General information.</b> Prices come from the source and date shown. They are not quotes, and your price depends on quality, volume and place. Euro values use the European Central Bank rate of the same day. Changes in percent are in the original currency.</p>':''}${links(o.src)}</div>
       <div>${o.chart?`<h3>${esc(o.chart.title)}</h3><div class="bars" style="margin-bottom:26px">${o.chart.data.map(([y,x])=>`<div><span>${esc(y)}</span><i style="width:${x/max*100}%"></i><b>${x}</b></div>`).join('')}</div>`:''}
       <h3>What to watch</h3><ul class="watch">${o.watch.map(w=>`<li>${esc(w)}</li>`).join('')}</ul>
       <h3 style="margin-top:24px">Latest news</h3><div class="heads">${news.map(n=>headline(n)).join('')||'<p>Nothing recent.</p>'}</div></div></div>`;
-  }else $('ov').innerHTML=`<h2>Where the materials stand</h2>${list.some(o=>o.facts.slice(0,2).some(f=>/^Price/.test(f[0])))?'<p class="gi"><b>General information.</b> Prices come from the source and date shown and are not quotes.</p>':''}<div class="mgrid">${list.map(o=>`<div class="mcard"><button type="button" data-mat="${o.mat}">${esc(short(M[o.mat]))}</button><p><b>${esc(o.status)}</b></p>${o.facts.slice(0,2).map(([a,b,c,d])=>`<p>${esc(a)}: ${esc(b)}. <span class="${dir(c)}">${esc(c)}</span>${/^Price/.test(a)?` <span class="small">(${esc(d)})</span>`:''}</p>`).join('')}</div>`).join('')}</div>`+companies();
+  }else $('ov').innerHTML=`<h2>Where the materials stand</h2>${list.some(o=>o.facts.slice(0,2).some(f=>/^Price/.test(f[0])))?'<p class="gi"><b>General information.</b> Prices come from the source and date shown and are not quotes. Changes in percent are in the original currency.</p>':''}<div class="mgrid">${list.map(o=>`<div class="mcard"><button type="button" data-mat="${o.mat}">${esc(short(M[o.mat]))}</button><p><b>${esc(o.status)}</b></p>${o.facts.slice(0,2).map(([a,b,c,d])=>`<p>${esc(a)}: ${esc(b)}. <span class="${dir(c)}">${esc(c)}</span>${/^Price/.test(a)?` <span class="small">(${esc(d)})</span>`:''}</p>`).join('')}</div>`).join('')}</div>`+companies();
 }
 $('ov').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;

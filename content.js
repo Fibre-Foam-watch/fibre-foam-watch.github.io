@@ -31,7 +31,7 @@ window.CONTENT = {
     { mat: "polyester", checked: "2026-12-29", status: "Growing, higher cost",
       facts: [
         ["World production", "82.5 million t", "Up 6% in a year", "2025", { t: "year", next: "2027-10-15" }],
-        ["Price, staple fibre in China", "7,734 yuan per tonne", "Down 15% since October", "Futures. CEIC, 29 Dec 2026", { t: "price", at: "2026-12-29" }],
+        ["Price, staple fibre in China", "7,734 yuan per tonne (€1.08 per kg)", "Down 15% since October", "Futures. CEIC, 29 Dec 2026", { t: "price", at: "2026-12-29" }],
         ["Largest producer", "China, over 65%", "High dependence", "2024", { t: "year", next: "2027-01-25" }],
         ["Used in home textiles", "About 18%", "15 million t a year", "2025, read from a chart", { t: "year", next: "2027-10-15" }],
         ["Recycled share", "12%", "Flat", "2025, 97% from bottles", { t: "year", next: "2027-10-15" }]],
@@ -45,7 +45,7 @@ window.CONTENT = {
         ["Production, Asia-Pacific", "About 2.7 million t", "Up slightly in a year", "2025, calculated from industry shares", { t: "year", next: "2027-07-05" }],
         ["Production, Europe, Middle East, Africa", "2 million t", "Flat", "2025", { t: "year", next: "2027-07-05" }],
         ["Production, China", "About 1.5 million t", "Largest in Asia", "2025, calculated from industry shares", { t: "year", next: "2027-07-05" }],
-        ["Price of the raw material TDI, China", "15,767 yuan per tonne", "Up 1.5% in a week", "ECHEMI, 28 Dec 2026", { t: "price", at: "2026-12-28" }],
+        ["Price of the raw material TDI, China", "15,767 yuan per tonne (€2.21 per kg)", "Up 1.5% in a week", "ECHEMI, 28 Dec 2026", { t: "price", at: "2026-12-28" }],
         ["Key chemical TDI", "China, about 55%", "High dependence", "Share of world capacity, PUdaily, April 2026", { t: "year", next: "2027-07-05" }],
         ["Recycled share", "No figure", "Unknown", "No global data found", { t: "year", next: "2027-07-05" }]],
       now: "Flexible polyurethane foam is made close to where it is used, so there is no single world market for it. The chemicals behind it are global, and more than half of the capacity is in China. Demand in Europe is weak, while Asia grows. Recycled polyol from old mattresses is available from a few suppliers.",
@@ -56,7 +56,7 @@ window.CONTENT = {
       facts: [
         ["World crop", "25.2 million t", "Down 5% in a year", "2026/27 forecast", { t: "forecast", at: "2026-12-10", next: "2027-01-18" }],
         ["World stocks", "14.7 million t", "Down 9% in a year", "End of 2026/27", { t: "forecast", at: "2026-12-10", next: "2027-01-18" }],
-        ["Price, New York futures", "84 US cents per lb", "Up 30% in a year", "Trading Economics, 29 Dec 2026", { t: "price", at: "2026-12-29" }],
+        ["Price, New York futures", "84 US cents per lb (€1.73 per kg)", "Up 30% in a year", "Trading Economics, 29 Dec 2026", { t: "price", at: "2026-12-29" }],
         ["Used in home textiles", "About 16%", "4 million t a year", "2025, read from a chart", { t: "year", next: "2027-10-15" }],
         ["Recycled share", "1%", "Very low", "2025", { t: "year", next: "2027-10-15" }]],
       chart: { title: "World crop, million t", data: [["19/20", 25.7], ["20/21", 24.7], ["21/22", 24.9], ["22/23", 25.2], ["23/24", 24.5], ["24/25", 26], ["25/26", 26.5], ["26/27", 25.2]] },
@@ -66,7 +66,7 @@ window.CONTENT = {
     { mat: "pp", checked: "2026-12-29", status: "Plenty of capacity, prices up",
       facts: [
         ["World fibre production", "3.3 million t", "Up 3% in a year", "2025", { t: "year", next: "2027-10-15" }],
-        ["Price, China", "8,694 yuan per tonne", "Up 40% in a year", "Trading Economics, 29 Dec 2026", { t: "price", at: "2026-12-29" }],
+        ["Price, China", "8,694 yuan per tonne (€1.22 per kg)", "Up 40% in a year", "Trading Economics, 29 Dec 2026", { t: "price", at: "2026-12-29" }],
         ["China's polymer capacity", "49.2 million t", "Up 71% since 2020", "2025", { t: "year", next: "2027-07-05" }],
         ["Recycled share", "0.4%", "Very low", "2025", { t: "year", next: "2027-10-15" }]],
       chart: { title: "World fibre production, million t", data: [["2021", 3], ["2022", 3.1], ["2023", 3.1], ["2024", 3.2], ["2025", 3.3]] },
@@ -78,7 +78,7 @@ window.CONTENT = {
       facts: [
         ["Jute, world production", "2.9 million t (FAO), 3.7 million t (Textile Exchange)", "Down 5% in a year (FAO)", "FAO 2024/25, Textile Exchange 2025", { t: "year", next: "2027-07-05" }],
         ["Jute, crop in India", "1.75 million t (government), about 1.6 million t (trade)", "Up 3% in a year (government)", "2026/27 estimates. The government figure includes mesta", { t: "forecast", at: "2026-11-26", next: "2027-03-15" }],
-        ["Price, raw jute in India", "14,900 rupees per 100 kg", "Up 13% in two months", "W. G. Clasen, 30 Nov 2026", { t: "price", at: "2026-11-30", next: "2027-01-11" }],
+        ["Price, raw jute in India", "14,900 rupees per 100 kg (€1.48 per kg)", "Up 13% in two months", "W. G. Clasen, 30 Nov 2026", { t: "price", at: "2026-11-30", next: "2027-01-11" }],
         ["Linen, area in Western Europe", "222,600 hectares", "Up 11% in a year", "2026 harvest", { t: "year", next: "2027-07-05" }],
         ["Price, linen long fibre", "€5.92 per kg", "Up 9% in a year", "Flax-linen alliance, October 2026", { t: "price", at: "2026-10-31", next: "2027-03-31" }],
         ["Linen, world production", "0.3 million t", "0.2% of all fibres", "2025", { t: "year", next: "2027-10-15" }],
@@ -90,7 +90,7 @@ window.CONTENT = {
     { mat: "down", checked: "2026-12-29", status: "Balanced, prices down",
       facts: [
         ["World production", "0.70 million t", "Up 5% in a year", "2025", { t: "year", next: "2027-10-15" }],
-        ["Price, white duck down in China", "About 400 yuan per kg", "Down 19% since June", "Longbridge, 21 Dec 2026", { t: "price", at: "2026-12-21" }],
+        ["Price, white duck down in China", "About 400 yuan per kg (€56 per kg)", "Down 19% since June", "Longbridge, 21 Dec 2026", { t: "price", at: "2026-12-21" }],
         ["Largest producer", "China, over 80%", "High dependence", "Estimate, FOUR PAWS, May 2026", { t: "year", next: "2027-07-05" }],
         ["Certified down (RDS)", "13%", "Up from 11% in 2024", "2025, share of new down", { t: "year", next: "2027-10-15" }],
         ["Recycled share", "1%", "Very low", "2025", { t: "year", next: "2027-10-15" }]],
@@ -105,7 +105,7 @@ window.CONTENT = {
         ["Of which lyocell", "0.5 million t", "6% of all MMCF", "2025", { t: "year", next: "2027-10-15" }],
         ["Viscose used in home textiles", "About 6%", "0.4 million t a year", "2025, read from a chart", { t: "year", next: "2027-10-15" }],
         ["Lyocell capacity in China", "1.15 million t", "Growing", "Expected for end of 2026", { t: "year", next: "2027-01-25" }],
-        ["Price, viscose staple fibre in China", "14,360 yuan per tonne", "Down 3% since late November", "SunSirs, 29 Dec 2026", { t: "price", at: "2026-12-29" }],
+        ["Price, viscose staple fibre in China", "14,360 yuan per tonne (€2.01 per kg)", "Down 3% since late November", "SunSirs, 29 Dec 2026", { t: "price", at: "2026-12-29" }],
         ["Recycled share", "1.5%", "Up from 1.1% in 2024", "2025", { t: "year", next: "2027-10-15" }]],
       chart: { title: "World production, million t", data: [["2022", 7.4], ["2023", 7.9], ["2024", 8.4], ["2025", 9.1]] },
       now: "MMCF stands for man-made cellulosic fibres: viscose, lyocell and modal, mostly made from wood pulp. Viscose is by far the largest, and China has about 60% of its capacity. Growth is in lyocell, where Chinese producers keep adding lines while Lenzing closes two older European sites. The main risk is the origin of the wood behind the pulp.",
@@ -116,8 +116,8 @@ window.CONTENT = {
       facts: [
         ["World production, greasy", "1.8 million t", "Down 4% since 2020", "2025", { t: "year", next: "2027-10-15" }],
         ["Used in home textiles", "About 36%", "Rugs, upholstery, blankets", "2025, read from a chart", { t: "year", next: "2027-10-15" }],
-        ["Price, fine wool in Australia", "A$17.60 per kg", "Up 14% in a year", "Australian Wool Innovation, 16 Dec 2026", { t: "price", at: "2026-12-16" }],
-        ["Price, coarse wool in New Zealand", "NZ$5.59 per kg", "Down 3% in two weeks", "Fusca indicator, 17 Dec 2026", { t: "price", at: "2026-12-17" }],
+        ["Price, fine wool in Australia", "A$17.60 per kg (€10.52 per kg)", "Up 14% in a year", "Australian Wool Innovation, 16 Dec 2026", { t: "price", at: "2026-12-16" }],
+        ["Price, coarse wool in New Zealand", "NZ$5.59 per kg (€2.79 per kg)", "Down 3% in two weeks", "Fusca indicator, 17 Dec 2026", { t: "price", at: "2026-12-17" }],
         ["Largest producers", "China 20%, Australia 16%", "Spread over many countries", "2025", { t: "year", next: "2027-10-15" }],
         ["Recycled share", "8%", "Flat", "2025", { t: "year", next: "2027-10-15" }]],
       chart: { title: "World production, million t greasy", data: [["2000", 2.27], ["2005", 2.21], ["2010", 1.99], ["2015", 2.05], ["2020", 1.86], ["2025", 1.78]] },
@@ -129,7 +129,7 @@ window.CONTENT = {
         ["Raw cattle hides", "9.5 million t", "68% of all hides", "2025, based on FAO data for 2024", { t: "year", next: "2027-10-15" }],
         ["All hides and skins", "14 million t", "Up 10% since 2020", "2025, based on FAO data for 2024", { t: "year", next: "2027-10-15" }],
         ["Hides not used for leather", "30–40%", "High", "2025, estimate", { t: "year", next: "2027-10-15" }],
-        ["Price, US dairy cow hide", "$7 to $7.50 each", "Very low", "USDA, 28 Dec 2026", { t: "price", at: "2026-12-28" }],
+        ["Price, US dairy cow hide", "$7 to $7.50 each (€6.56–7.02 each)", "Very low", "USDA, 28 Dec 2026", { t: "price", at: "2026-12-28" }],
         ["Largest source", "China 16%", "Spread over many countries", "2025, based on FAO data for 2024", { t: "year", next: "2027-07-05" }],
         ["Recycled share", "No figure", "Unknown", "No global data found", { t: "year", next: "2027-07-05" }]],
       now: "Hides are a by-product of beef and dairy, so supply does not follow demand for leather. Raw hides are plentiful and cheap, and about a third are never made into leather. The value is added in tanning, where Italy, Brazil and China are large. The EU took leather out of its deforestation law in September 2026, which lowers the paperwork but not the questions about origin.",
@@ -184,13 +184,13 @@ window.CONTENT = {
       src: [["Rhodium Group", "https://rhg.com/wp-content/uploads/2026/11/Chinas-Chemicals-Capacity-Buildout.pdf"], ["Kohan Textile Journal", "https://kohantextilejournal.com/the-best-turkish-carpet-brands/"], ["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"]]
     },
     {
-      id: "jute", next: "2027-07-05", mat: "bast", name: "Jute", uses: ["home", "rug"],
+      id: "jute", next: "2027-07-05", mat: "bast", name: "Jute", fx: ["2026-11-30"], uses: ["home", "rug"],
       volume: "2.9 million t (2024/25)", measure: "Share of production, 2024/25",
       shares: [["Bangladesh", 51.6], ["India", 44.8], ["China", 1.2], ["Pakistan", 1.0]], leadLabel: "Bangladesh 52%",
       concentration: "High", supply: "Restricted", supplyNote: "Bangladesh controls raw jute exports, and India taxes Bangladeshi jute goods.",
       made: "Bangladesh and India together grow about 96% of the world's jute.",
       processed: "Bangladesh exports about 80% of the world's traded jute products. India uses most of its own.",
-      limits: "Raw jute has needed export approval in Bangladesh since September 2025. Indian prices halved in July 2026, then rose to 14,900 rupees per 100 kg by the end of November because mills have low stocks.",
+      limits: "Raw jute has needed export approval in Bangladesh since September 2025. Indian prices halved in July 2026, then rose to 14,900 rupees per 100 kg (€1.48 per kg) by the end of November because mills have low stocks.",
       quality: "Good", qualityNote: "Based on FAO data. For India's 2026/27 crop the government expects 1.75 million t and the trade about 1.6 million t.",
       src: [["PACRA jute study 2026", "https://www.pacra.com/view/storage/app/Jute%20sector%20report%202026_1791874313.pdf"], ["Jute market report, W. G. Clasen", "https://www.wgc.de/media/pages/produkte/jute/67a7631d94-1796133984/en_jute-marketreport_11.2026.pdf"]]
     },
@@ -217,13 +217,13 @@ window.CONTENT = {
       src: [["Alliance for European Flax-Linen & Hemp", "https://allianceflaxlinenhemp.eu/en/flax-linen-hemp-economic-observatory"], ["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"]]
     },
     {
-      id: "down", next: "2027-07-05", name: "Down and feather", uses: ["bedding", "sofas"],
+      id: "down", next: "2027-07-05", name: "Down and feather", fx: ["2026-06-03", "2026-12-21"], uses: ["bedding", "sofas"],
       volume: "0.70 million t (2025)", measure: "Share of down production",
       shares: [["China", 80]], leadLabel: "China, over 80%",
       concentration: "High", supply: "Balanced", supplyNote: "A by-product of duck and goose meat, so supply cannot grow on demand.",
       made: "China dominates. Smaller sources with certified supply include Poland, Vietnam, Hungary, Taiwan and Ukraine.",
       processed: "Mostly China, with bedding makers in Central Europe.",
-      limits: "In 2025, 13% of new down was certified to the RDS standard, up from 11% the year before. White duck down fell from about 492 to 400 yuan per kg between June and December 2026.",
+      limits: "In 2025, 13% of new down was certified to the RDS standard, up from 11% the year before. White duck down fell from about 492 yuan per kg (€63 per kg) in early June to about 400 yuan per kg (€56 per kg) in December 2026.",
       quality: "Partial", qualityNote: "Published figures for China run from 70% to over 80%. The price comes from one source.",
       src: [["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["FOUR PAWS factsheet", "https://media.4-paws.org/5/c/9/f/5c9fb9af9159e86197ddd66dc5a2487be12db774/2026-05_Down-Industry-Factsheet.pdf"], ["Longbridge on prices", "https://longbridge.com/en/topics/45920183"]]
     },
@@ -484,7 +484,7 @@ window.CONTENT = {
     {
       stream: "business", kind: "Capacity", date: "2026-12-13", region: "North America", mats: ["bast"], label: "Hemp", uses: ["home", "rug", "sofas"],
       title: "US hemp processors move to ready-to-spin fibre",
-      what: "IND HEMP added a line in Montana and now offers softened hemp fibre for spinners and nonwoven makers. Renaissance Fiber raised about $2.2 million for its first commercial plant in North Carolina.",
+      what: "IND HEMP added a line in Montana and now offers softened hemp fibre for spinners and nonwoven makers. Renaissance Fiber raised about $2.2 million (€2.0 million) for its first commercial plant in North Carolina.",
       why: "Processing is the bottleneck for textile hemp, so new lines matter more than new fields.",
       open: "The Renaissance plant was still being built. Volumes and prices are not given.", next: "Request data",
       src: [["Textile World", "https://www.textileworld.com/textile-world/fiber-world/2026/12/ind-hemp-adds-cottonizing-line/"], ["Cannabis Aficionado on Renaissance", "https://cannabisaficionado.com/renaissance-fiber-hemp-textile-financing-2026/"]]
@@ -508,7 +508,7 @@ window.CONTENT = {
     {
       stream: "business", kind: "Trade", date: "2026-12-26", region: "Asia", mats: ["bast"], label: "Jute", uses: ["home", "rug"],
       title: "India adds a second duty on jute from Bangladesh",
-      what: "On 26 December India put a duty of about $102–140 per tonne on jute goods from Bangladesh for five years, to offset subsidies. It comes on top of the anti-dumping duties.",
+      what: "On 26 December India put a duty of about $102–140 per tonne (€95–131) on jute goods from Bangladesh for five years, to offset subsidies. It comes on top of the anti-dumping duties.",
       why: "Bangladeshi mills may look for other customers, which could help rug buyers outside India.",
       next: "Monitor",
       src: [["Prothom Alo", "https://en.prothomalo.com/business/local/xzk4d2ivos"]]
@@ -516,7 +516,7 @@ window.CONTENT = {
     {
       stream: "business", company: "H&M", kind: "Company", date: "2026-12-22", region: "Global", mats: ["polyester"], uses: ["home", "mattress", "rug", "bedding", "sofas"],
       title: "H&M ends $600 million Syre polyester deal", route: "chemical",
-      what: "H&M is selling its stake in the textile-to-textile recycler and ending a seven-year purchase agreement. Syre dropped a planned US plant and still pursues one in Vietnam.",
+      what: "H&M is selling its stake in the textile-to-textile recycler and ending a seven-year purchase agreement worth $600 million (€561 million). Syre dropped a planned US plant and still pursues one in Vietnam.",
       why: "Announced purchase deals are not secured supply. Check plans that count on textile-based polyester before 2030.",
       open: "The reasons given are general: differing views on strategy.", next: "Monitor",
       src: [["FashionUnited", "https://fashionunited.com/news/business/h-m-group-exits-syre-and-scraps-600-million-dollar-recycled-polyester-deal/2026122276436"]]
@@ -539,16 +539,16 @@ window.CONTENT = {
     },
     {
       stream: "business", kind: "Prices", date: "2026-12-29", region: "Asia", mats: ["polyester"], uses: ["home", "mattress", "bedding", "sofas"],
-      title: "Polyester fibre 15% below its October record",
-      what: "On the futures exchange in Zhengzhou, staple fibre closed at 7,734 yuan per tonne on 29 December. The record of 9,122 yuan was set on 9 October.",
+      title: "Polyester fibre 15% below its October record", fx: ["2026-12-29", "2026-10-09"],
+      what: "On the futures exchange in Zhengzhou, staple fibre closed at 7,734 yuan per tonne (€1.08 per kg) on 29 December. The record of 9,122 yuan (€1.22 per kg) was set on 9 October.",
       why: "Suppliers who raised prices in the autumn may have room to lower them again.",
       open: "These are futures prices for a standard spinning grade. Fibre for fillings is priced separately.", next: "Monitor",
       src: [["CEIC, Zhengzhou exchange", "https://www.ceicdata.com/en/china/zhengzhou-commodity-exchange-commodity-futures-settlement-price-daily/cn-settlement-price-zce-polyester-staple-fiber-1st-month"]]
     },
     {
       stream: "business", kind: "Prices", date: "2026-12-18", region: "Oceania", mats: ["wool"], uses: ["home", "mattress", "rug", "bedding", "sofas"],
-      title: "Australian wool eases in the last sales of 2026",
-      what: "The main price indicator fell for a second week to 1,760 Australian cents per kg. Good fine Merino held up better, while coarser crossbred types weakened.",
+      title: "Australian wool eases in the last sales of 2026", fx: ["2026-12-16"],
+      what: "The main price indicator fell for a second week to 1,760 Australian cents per kg (€10.52 per kg). Good fine Merino held up better, while coarser crossbred types weakened.",
       why: "Fine wool for textiles costs more. Coarse wool for rugs follows its own market, led by New Zealand.",
       next: "Monitor",
       src: [["Global Cotton on the AWI report", "https://onglobalcotton.com/australian-wool-market-closes-2026-on-subdued-note-amid-weaker-prices/"], ["Elders", "https://elders.com.au/for-farmers/market-insights/latest-wool-market-update/"]]
@@ -587,8 +587,8 @@ window.CONTENT = {
     },
     {
       stream: "business", kind: "Prices", date: "2026-12-01", dateText: "December 2026", region: "Asia", mats: ["down"], uses: ["bedding", "sofas"],
-      title: "Duck down price falls 19% in six months",
-      what: "White duck down dropped from about 492 yuan per kg in early June to around 400 yuan in December.",
+      title: "Duck down price falls 19% in six months", fx: ["2026-06-03", "2026-12-21"],
+      what: "White duck down dropped from about 492 yuan per kg (€63 per kg) in early June to around 400 yuan (€56 per kg) in December.",
       why: "A good moment to review duvet and pillow costs for 2027.",
       open: "One source. Bird flu in Europe could change the picture.", next: "Request data",
       src: [["Longbridge", "https://longbridge.com/en/topics/45920183"]]
@@ -604,7 +604,7 @@ window.CONTENT = {
     {
       stream: "business", kind: "Trade", date: "2026-10-31", dateText: "January–October 2026", region: "Europe and Türkiye", mats: ["pp", "polyester"], uses: ["rug"],
       title: "Türkiye ships $1.8 billion of machine-made carpets",
-      what: "Total Turkish carpet exports reached about $2.3 billion in ten months. Machine-made carpets made up $1.8 billion of that.",
+      what: "Total Turkish carpet exports reached about $2.3 billion (€2.1 billion) in ten months. Machine-made carpets made up $1.8 billion (€1.6 billion) of that.",
       why: "Türkiye is the main alternative to China for machine-made rugs.",
       open: "The figures are not split by fibre.", next: "Monitor", background: true,
       src: [["Kohan Textile Journal", "https://kohantextilejournal.com/the-best-turkish-carpet-brands/"]]
@@ -620,7 +620,7 @@ window.CONTENT = {
     {
       stream: "business", kind: "Prices", date: "2026-12-28", region: "North America", mats: ["leather"], uses: ["sofas"],
       title: "US cow hides sell for $2 to $8 each",
-      what: "In the week before Christmas, branded cow hides brought about $2 each and dairy cow hides $7 to $7.50, according to the US farm ministry.",
+      what: "In the week before Christmas, branded cow hides brought about $2 each (€1.87 each) and dairy cow hides $7 to $7.50 (€6.56–7.02), according to the US farm ministry.",
       why: "Raw hides are cheap, so leather prices depend mostly on tanning and finishing.",
       open: "The report changes every week and showed no steer hides this time.",
       next: "Monitor", background: true,
@@ -628,8 +628,8 @@ window.CONTENT = {
     },
     {
       stream: "business", kind: "Prices", date: "2026-05-05", region: "Oceania", mats: ["wool"], uses: ["rug", "sofas"],
-      title: "New Zealand coarse wool price more than doubles",
-      what: "The strong wool indicator reached NZ$5.34 per kg in March 2026, up from NZ$2.26 in mid-2022, because sheep numbers fell faster than demand grew.",
+      title: "New Zealand coarse wool price more than doubles", fx: ["2026-03-16", "2022-06-30"],
+      what: "The strong wool indicator reached NZ$5.34 per kg (€2.72 per kg) in March 2026, up from NZ$2.26 (€1.35 per kg) in mid-2022, because sheep numbers fell faster than demand grew.",
       why: "This is the wool used in rugs, so higher rug costs are likely to last.",
       open: "", next: "Monitor", background: true,
       src: [["B2B News", "https://b2bnews.co.nz/news/nz-wool-prices-up-130-percent-as-supply-shrinks-faster-than-demand-grows/"]]
@@ -654,7 +654,7 @@ window.CONTENT = {
     {
       stream: "business", company: "Dunelm", kind: "Results", date: "2026-10-15", region: "UK", mats: [], uses: ["home", "bedding"],
       title: "Dunelm sales recover after a warm summer",
-      what: "The UK home retailer reports sales of £433 million for the 13 weeks to 26 September, up 1.1%. Growth returned to about 4% in the last seven weeks.",
+      what: "The UK home retailer reports sales of £433 million (€512 million) for the 13 weeks to 26 September, up 1.1%. Growth returned to about 4% in the last seven weeks.",
       why: "Shows how strongly warm weather can hold back sales of home goods.",
       next: "Monitor", added: "2026-12-29",
       src: [["Furniture News", "https://furniturenews.net/news/dunelm-makes-progress-following-warm-weather"]]
@@ -671,7 +671,7 @@ window.CONTENT = {
     {
       stream: "business", company: "Victoria and Balta", kind: "Finance", date: "2026-12-21", region: "EU", mats: [], uses: ["rug"],
       title: "Balta owner Victoria borrows £50 million at 15%",
-      what: "The flooring group reports first-half sales of £553.9 million, up 4.8%, but lower underlying profit. It is moving Balta production from Belgium to Türkiye, where output is getting close to the planned volume. It wants a new financing plan by 22 January 2027.",
+      what: "The flooring group reports first-half sales of £553.9 million (€661 million), up 4.8%, but lower underlying profit. It is moving Balta production from Belgium to Türkiye, where output is getting close to the planned volume. The new loan is £50 million (€60 million), and the group wants a full financing plan by 22 January 2027.",
       why: "A large European rug supplier is under financial pressure. Buyers may want a second source.",
       next: "Request data", added: "2026-12-29",
       src: [["Victoria half-year report", "https://www.investegate.co.uk/announcement/rns/victoria--vcp/half-year-report/9942329"], ["AskTraders on the loan", "https://www.asktraders.com/analysis/victoria-raises-50m-from-noteholders-at-15-interest/"]]
@@ -679,7 +679,7 @@ window.CONTENT = {
     {
       stream: "business", company: "Oriental Weavers", kind: "Results", date: "2026-11-20", region: "Global", mats: [], uses: ["rug"],
       title: "Oriental Weavers raises its 2026 sales target",
-      what: "The Egyptian carpet maker now expects revenue of EGP 29 billion ($524 million), about 19% above 2025. Net profit for January to September rose 59%.",
+      what: "The Egyptian carpet maker now expects revenue of EGP 29 billion ($524 million, €477 million), about 19% above 2025. Net profit for January to September rose 59%.",
       why: "A weaker Egyptian pound makes its rugs cheaper abroad, which strengthens Egypt as a source.",
       open: "Read in the press, not in the company report.",
       next: "Monitor", added: "2026-12-29",
@@ -704,7 +704,7 @@ window.CONTENT = {
     {
       stream: "business", company: "Somnigroup", kind: "Acquisition", date: "2026-11-09", region: "North America", mats: [], uses: ["mattress"],
       title: "Tempur owner Somnigroup completes Leggett & Platt purchase",
-      what: "The deal with the bedding component maker closed on 26 August 2026. Third-quarter sales rose 10.8% to $2.35 billion, mainly because Leggett & Platt was included.",
+      what: "The deal with the bedding component maker closed on 26 August 2026. Third-quarter sales rose 10.8% to $2.35 billion (€2.1 billion), mainly because Leggett & Platt was included.",
       why: "A large mattress group now owns a component supplier that also serves its competitors.",
       next: "Monitor", added: "2026-12-29",
       src: [["Somnigroup, SEC filing", "https://www.sec.gov/Archives/edgar/data/0001206264/000120626426000129/sgireports3q2026results.htm"]]
@@ -729,7 +729,7 @@ window.CONTENT = {
     {
       stream: "business", company: "La-Z-Boy", kind: "Results", date: "2026-11-17", region: "North America", mats: [], uses: ["sofas"],
       title: "La-Z-Boy grows through its own stores",
-      what: "Sales for the quarter to 24 October rose 1% to $526 million. Written sales in its own stores rose 11%.",
+      what: "Sales for the quarter to 24 October rose 1% to $526 million (€479 million). Written sales in its own stores rose 11%.",
       why: "A large US sofa maker is still growing, just before import duties on sofas are due to rise.",
       next: "Monitor", added: "2026-12-29",
       src: [["La-Z-Boy, SEC filing", "https://www.sec.gov/Archives/edgar/data/0000057131/000005713126000042/fy27q2pressrelease.htm"]]
@@ -737,7 +737,7 @@ window.CONTENT = {
     {
       stream: "business", company: "Man Wah", kind: "Results", date: "2026-11-16", region: "Asia", mats: [], uses: ["sofas"],
       title: "Man Wah sells 18% fewer sofas in China",
-      what: "Revenue in China fell 11.6% in the six months to September 2026, while the number of sofas it exported rose about 12%. Profit fell 84% to HK$185 million. The company names higher production costs and write-downs on a US company it bought.",
+      what: "Revenue in China fell 11.6% in the six months to September 2026, while the number of sofas it exported rose about 12%. Profit fell 84% to HK$185 million (€21 million). The company names higher production costs and write-downs on a US company it bought.",
       why: "One of China's largest sofa makers is shifting towards export as demand at home weakens.",
       next: "Monitor", added: "2026-12-29",
       src: [["Man Wah interim report", "https://www.manwahholdings.com/en/upload/file/20261116/20261116150217.pdf"]]
@@ -745,7 +745,7 @@ window.CONTENT = {
     {
       stream: "business", company: "Kuka Home", kind: "Results", date: "2026-10-27", region: "Asia", mats: [], uses: ["sofas"],
       title: "Kuka Home reports lower sales and profit",
-      what: "The Chinese sofa maker reports sales of 14.7 billion yuan for January to September, down 1.9%. Net profit fell 9.9%.",
+      what: "The Chinese sofa maker reports sales of 14.7 billion yuan (€2.0 billion) for January to September, down 1.9%. Net profit fell 9.9%.",
       why: "Together with Man Wah, it points to weak demand for upholstered furniture in China.",
       open: "The figures are unaudited.",
       next: "Monitor", added: "2026-12-29",
@@ -754,7 +754,7 @@ window.CONTENT = {
     {
       stream: "business", company: "Sleemon (Xilinmen)", kind: "Ownership", date: "2026-12-08", region: "Asia", mats: [], uses: ["mattress"],
       title: "Main owner of mattress maker Sleemon enters court restructuring",
-      what: "A court in Shaoxing accepted the restructuring of the main shareholder on 8 December. The company says production runs as normal, but that control of the company may change. Its nine-month sales were 5.8 billion yuan, down 6.1%.",
+      what: "A court in Shaoxing accepted the restructuring of the main shareholder on 8 December. The company says production runs as normal, but that control of the company may change. Its nine-month sales were 5.8 billion yuan (€801 million), down 6.1%.",
       why: "Sleemon led online mattress sales in China in the second quarter. Buyers should follow who takes over.",
       open: "Whether the restructuring succeeds.",
       next: "Monitor", added: "2026-12-29",
@@ -763,7 +763,7 @@ window.CONTENT = {
     {
       stream: "business", company: "Healthcare (MLILY)", kind: "Results", date: "2026-11-02", region: "Asia", mats: [], uses: ["mattress", "bedding"],
       title: "Factory fire pushes foam mattress maker MLILY into loss",
-      what: "Sales for January to September rose 7.5% to 7.26 billion yuan, but a fire at its factory in the eastern USA led to a net loss of 375 million yuan. It is also closing its factory in Spain. Pillow sales grew 27.6% in the third quarter.",
+      what: "Sales for January to September rose 7.5% to 7.26 billion yuan (€974 million), but a fire at its factory in the eastern USA led to a net loss of 375 million yuan (€50 million). It is also closing its factory in Spain. Pillow sales grew 27.6% in the third quarter.",
       why: "Supply to Europe will come from China and Serbia instead of Spain.",
       next: "Request data", added: "2026-12-29",
       src: [["Leju Finance (Chinese)", "https://m.lejucaijing.com/news-7523312205203960868.html"]]
@@ -771,7 +771,7 @@ window.CONTENT = {
     {
       stream: "business", company: "Luolai", kind: "Results", date: "2026-10-26", region: "Asia", mats: [], uses: ["home"],
       title: "Chinese bedding group Luolai grows profit by 28%",
-      what: "Sales for January to September rose 5.4% to 3.57 billion yuan and net profit rose 27.9%.",
+      what: "Sales for January to September rose 5.4% to 3.57 billion yuan (€479 million) and net profit rose 27.9%.",
       why: "Results differ widely between Chinese bedding makers: Mercury Home Textile reported a 22% lower profit for the third quarter.",
       next: "Monitor", added: "2026-12-29",
       src: [["Sina Finance (Chinese)", "https://finance.sina.com.cn/stock/aiassist/yjbg/2026-10-26/doc-iniwqarn2474192.shtml"], ["Sina on Mercury (Chinese)", "https://finance.sina.com.cn/7x24/2026-10-28/doc-iniwukpw3391115.shtml"]]
@@ -804,7 +804,7 @@ window.CONTENT = {
     {
       stream: "business", company: "Wayfair", kind: "Results", date: "2026-11-04", region: "North America", mats: [], uses: ["home", "mattress", "rug", "sofas"],
       title: "Wayfair grows 11% in a flat US market",
-      what: "The online retailer reports third-quarter sales of $3.4 billion, up 9.7%. US sales rose 11.4%, while it describes the US market as roughly flat.",
+      what: "The online retailer reports third-quarter sales of $3.4 billion (€3.0 billion), up 9.7%. US sales rose 11.4%, while it describes the US market as roughly flat.",
       why: "Wayfair is taking market share from other US sellers of home goods.",
       next: "Monitor", added: "2026-12-29",
       src: [["Wayfair, SEC filing", "https://www.sec.gov/Archives/edgar/data/0001616707/000161670726000195/a2026-11x04ex991.htm"]]
@@ -858,7 +858,7 @@ window.CONTENT = {
     {
       stream: "business", kind: "Trade", date: "2026-12-11", region: "Global", mats: ["leather"], uses: ["sofas"],
       title: "Brazil's leather exports fall 18% in November",
-      what: "Exports were worth $79.4 million. From January to November the total was $979.5 million, 5.5% less than a year earlier.",
+      what: "Exports were worth $79.4 million (€73 million). From January to November the total was $979.5 million (€905 million), 5.5% less than a year earlier.",
       why: "Another sign that demand for leather stays weak worldwide.",
       next: "Monitor", added: "2026-12-29",
       src: [["Abrameq (Portuguese)", "https://www.abrameq.com.br/post/exporta%C3%A7%C3%B5es-de-couro-do-brasil-seguem-em-queda"]]
@@ -1055,8 +1055,8 @@ window.CONTENT = {
     },
     {
       stream: "business", farm: true, kind: "Prices", date: "2026-10-01", region: "Asia", mats: ["bast"], label: "Jute", uses: ["home", "rug"],
-      title: "Indian jute prices halve, then climb again",
-      what: "Raw jute fell from 18,300 rupees per 100 kg on 9 July to 9,100 on 1 August, before the new crop. By the end of September it was back at 13,200.",
+      title: "Indian jute prices halve, then climb again", fx: ["2026-07-09", "2026-08-01", "2026-09-30"],
+      what: "Raw jute fell from 18,300 rupees per 100 kg (€1.68 per kg) on 9 July to 9,100 rupees (€0.83 per kg) on 1 August, before the new crop. By the end of September it was back at 13,200 rupees (€1.21 per kg).",
       why: "Such swings make fixed prices for jute rugs risky for both sides.",
       open: "Prices are quotes from the traders' association for one grade (TD-5).",
       next: "Monitor", added: "2026-12-29",
@@ -1084,7 +1084,7 @@ window.CONTENT = {
     {
       stream: "business", company: "Welspun", kind: "Results", date: "2026-11-02", region: "Asia", mats: ["cotton"], uses: ["home", "bedding", "rug"],
       title: "Welspun grows with towels, bed linen and US pillows",
-      what: "The Indian home textiles maker reports quarterly sales of 28.7 billion rupees, up 16.9%. Exports of home textiles rose 18.3%, and its pillow business in the USA grew 2.4 times.",
+      what: "The Indian home textiles maker reports quarterly sales of 28.7 billion rupees (€270 million), up 16.9%. Exports of home textiles rose 18.3%, and its pillow business in the USA grew 2.4 times.",
       why: "One of the largest makers of towels and bed linen is moving into filled bedding made in the USA.",
       next: "Monitor", added: "2026-12-29",
       src: [["Textile Insights", "https://textileinsights.in/welspun-living-achieves-net-cash-position-as-growth-and-margins-strengthen/"]]
@@ -1092,7 +1092,7 @@ window.CONTENT = {
     {
       stream: "business", company: "Trident", kind: "Results", date: "2026-11-03", region: "Asia", mats: ["cotton"], uses: ["home"],
       title: "Trident sells less but earns almost twice as much",
-      what: "The Indian maker of yarn, towels and bed linen reports quarterly income of 17.4 billion rupees, down 3.7%. Net profit rose 93% to 1.8 billion rupees.",
+      what: "The Indian maker of yarn, towels and bed linen reports quarterly income of 17.4 billion rupees (€164 million), down 3.7%. Net profit rose 93% to 1.8 billion rupees (€17 million).",
       why: "Better margins despite weaker sales, just before Indian cotton gets scarcer.",
       next: "Monitor", added: "2026-12-29",
       src: [["Trident investor presentation", "https://www.bseindia.com/xml-data/corpfiling/AttachHis/36307813-f06a-4b76-8522-fb0b33c8596b.pdf"]]
@@ -1228,7 +1228,7 @@ window.CONTENT = {
     {
       stream: "business", kind: "Working conditions", date: "2026-12-08", region: "Asia", mats: ["cotton", "polyester", "mmcf"], uses: ["home"],
       title: "Bangladesh raises its minimum wage for garment workers",
-      what: "The lowest monthly wage rises from 12,500 to 17,000 taka (about $137) from December. Unions had asked for 32,000 taka and call the new level too low.",
+      what: "The lowest monthly wage rises from 12,500 taka (€93) to 17,000 taka (about $137, €126) from December. Unions had asked for 32,000 taka (€238) and call the new level too low.",
       why: "Sewing costs in Bangladesh will rise. Ask home textile suppliers which wage rules apply to them.",
       open: "The rule is for garment factories. Whether it covers home textiles was not confirmed.",
       next: "Request data", added: "2026-12-29",
@@ -1255,7 +1255,7 @@ window.CONTENT = {
     {
       stream: "business", company: "Huaying", kind: "Results", date: "2026-10-29", region: "Asia", mats: ["down"], uses: ["bedding"],
       title: "Chinese duck and down producer Huaying makes a loss",
-      what: "Sales for January to September rose 7% to 4.06 billion yuan, but the company lost about 36 million yuan.",
+      what: "Sales for January to September rose 7% to 4.06 billion yuan (€548 million), but the company lost about 36 million yuan (€4.9 million).",
       why: "Down is a by-product of duck meat. When the meat side loses money, the supply of down can shrink.",
       open: "The report does not split the result between meat and down.",
       next: "Monitor", added: "2026-12-29",
@@ -1520,7 +1520,7 @@ window.CONTENT = {
     },
     {
       region: "Asia", title: "India: duties on jute goods from Bangladesh", status: "In force", date: "2026-12-26", dateLabel: "New duty since",
-      what: "A new five-year duty of about $101–140 per tonne comes on top of anti-dumping duties of up to $445 per tonne.",
+      what: "A new five-year duty of about $102–140 per tonne (€95–131) comes on top of anti-dumping duties of up to $445 per tonne (€416).",
       why: "Bangladesh and India grow almost all jute, so trade between them affects prices for rugs everywhere.",
       materials: ["Jute"], uses: ["home", "rug"], check: "secondary",
       src: [["Prothom Alo", "https://en.prothomalo.com/business/local/xzk4d2ivos"], ["The Daily Star", "https://www.thedailystar.net/business/economy/news/india-slaps-new-anti-dumping-duties-bangladesh-jute-goods-4285456"]]
