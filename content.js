@@ -29,58 +29,58 @@ window.CONTENT = {
      raw:   main raw materials, for materials made from chemicals or pulp */
   overview: [
     { mat: "polyester", status: "Growing, higher cost",
-      facts: [["World production", "82.5 million t", "Up 6% in a year", "2025"], ["Price, staple fibre in China", "7,734 yuan per tonne", "Down 15% since October", "29 Dec 2026, futures"], ["Largest producer", "China, over 65%", "High dependence", "2024"], ["Used in home textiles", "About 18%", "15 million t a year", "2025, read from a chart"], ["Recycled share", "12%", "Flat", "2025, 97% from bottles"]],
+      facts: [["World production", "82.5 million t", "Up 6% in a year", "2025"], ["Price, staple fibre in China", "7,734 yuan per tonne", "Down 15% since October", "Futures. CEIC, 29 Dec 2026"], ["Largest producer", "China, over 65%", "High dependence", "2024"], ["Used in home textiles", "About 18%", "15 million t a year", "2025, read from a chart"], ["Recycled share", "12%", "Flat", "2025, 97% from bottles"]],
       chart: { title: "World production, million t", data: [["2023", 71], ["2024", 77.7], ["2025", 82.5]] },
       now: "Polyester is the largest fibre by far, at 59% of all fibre, and it keeps growing. Virgin supply is plentiful, but raw material costs pushed the price to a yearly high in October 2026. Recycled polyester comes almost entirely from bottles. Fibre recycled from old textiles is still scarce, and large purchase deals have proved fragile.",
       raw: "Polyester is made from about 73% PTA and 27% MEG by weight, both mostly from oil. In China, part of the MEG is made from coal.",
       watch: ["Whether the new recycling plant in India starts as planned", "Duty reviews in Indonesia, which change the cost by country of origin", "EU ecodesign rules for textiles: consultation open until 9 March 2027"],
       src: [["Textile Exchange", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["CEIC, Zhengzhou exchange", "https://www.ceicdata.com/en/china/zhengzhou-commodity-exchange-commodity-futures-settlement-price-daily/cn-settlement-price-zce-polyester-staple-fiber-1st-month"], ["Polyestertime", "https://www.polyestertime.com/polyester-staple-fiber-price-surge/"]] },
     { mat: "foam", status: "Ample, weak demand in Europe",
-      facts: [["Production, Asia-Pacific", "About 2.7 million t", "Up slightly in a year", "2025, calculated from industry shares"], ["Production, Europe, Middle East, Africa", "2 million t", "Flat", "2025"], ["Production, China", "About 1.5 million t", "Largest in Asia", "2025, calculated from industry shares"], ["Key chemical TDI", "China, about 55%", "High dependence", "Share of world capacity"], ["Recycled share", "No figure", "Unknown", "No global data found"]],
+      facts: [["Production, Asia-Pacific", "About 2.7 million t", "Up slightly in a year", "2025, calculated from industry shares"], ["Production, Europe, Middle East, Africa", "2 million t", "Flat", "2025"], ["Production, China", "About 1.5 million t", "Largest in Asia", "2025, calculated from industry shares"], ["Price of the raw material TDI, China", "15,767 yuan per tonne", "Up 1.5% in a week", "ECHEMI, 28 Dec 2026"], ["Key chemical TDI", "China, about 55%", "High dependence", "Share of world capacity"], ["Recycled share", "No figure", "Unknown", "No global data found"]],
       now: "Flexible polyurethane foam is made close to where it is used, so there is no single world market for it. The chemicals behind it are global, and more than half of the capacity is in China. Demand in Europe is weak, while Asia grows. Recycled polyol from old mattresses is available from a few suppliers.",
       raw: "Typical foam is made from about 60–70% polyols and 25–35% TDI by weight, plus a little water and additives. The shares change with density and firmness. Memory foam often uses MDI instead of TDI.",
       watch: ["Possible EU duties on mattresses from China and Türkiye in 2027", "California's ban on fibreglass in mattresses and furniture from 1 January 2027", "The UK decision on replacing the open-flame test", "Share of recycled polyol that suppliers can offer without losing durability"],
-      src: [["IAL Consultants, Asia", "https://news.ialconsultants.com/post/asia-pacific-s-growing-polyurethane-production-china-at-the-forefront"], ["PU Magazine", "https://www.pu-magazine.com/pu/news/meldungen/20250630_IAL.php"], ["IAL Consultants", "https://news.ialconsultants.com/post/the-evolving-landscape-of-rigid-and-flexible-polyurethane-foams-in-emea"], ["PUdaily", "https://www.pudaily.com/news/64354/the-global-south-pivot-decoding-chinas-pu-export-surge"]] },
+      src: [["ECHEMI on TDI", "https://www.echemi.com/productsInformation/pd20170215195139318-toluene-diisocyanate.html"], ["IAL Consultants, Asia", "https://news.ialconsultants.com/post/asia-pacific-s-growing-polyurethane-production-china-at-the-forefront"], ["PU Magazine", "https://www.pu-magazine.com/pu/news/meldungen/20250630_IAL.php"], ["IAL Consultants", "https://news.ialconsultants.com/post/the-evolving-landscape-of-rigid-and-flexible-polyurethane-foams-in-emea"], ["PUdaily", "https://www.pudaily.com/news/64354/the-global-south-pivot-decoding-chinas-pu-export-surge"]] },
     { mat: "cotton", status: "Tightening, prices up",
-      facts: [["World crop", "25.2 million t", "Down 5% in a year", "2026/27 forecast"], ["World stocks", "14.7 million t", "Down 9% in a year", "End of 2026/27"], ["Price, New York futures", "84 US cents per lb", "Up 30% in a year", "29 Dec 2026"], ["Used in home textiles", "About 16%", "4 million t a year", "2025, read from a chart"], ["Recycled share", "1%", "Very low", "2025"]],
+      facts: [["World crop", "25.2 million t", "Down 5% in a year", "2026/27 forecast"], ["World stocks", "14.7 million t", "Down 9% in a year", "End of 2026/27"], ["Price, New York futures", "84 US cents per lb", "Up 30% in a year", "Trading Economics, 29 Dec 2026"], ["Used in home textiles", "About 16%", "4 million t a year", "2025, read from a chart"], ["Recycled share", "1%", "Very low", "2025"]],
       chart: { title: "World crop, million t", data: [["19/20", 25.7], ["20/21", 24.7], ["21/22", 24.9], ["22/23", 25.2], ["23/24", 24.5], ["24/25", 26], ["25/26", 26.5], ["26/27", 25.2]] },
       now: "The crop is smaller than last year, mainly because of drought in India, and stocks are heading for their lowest level in more than ten years. Prices are about 30% higher than a year ago, although they eased in December. India, normally a large supplier, now has to import more.",
       watch: ["India's 11% import duty, which returns after 31 December unless the waiver is extended", "The next US crop report around 12 January", "Proof of origin for goods sold in the USA"],
       src: [["USDA", "https://www.fas.usda.gov/data/cotton-world-markets-and-trade-12102026"], ["Report summary", "https://www.csfae.cn/en/a/5763/"], ["Trading Economics", "https://tradingeconomics.com/commodity/cotton"], ["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"]] },
     { mat: "pp", status: "Plenty of capacity, prices up",
-      facts: [["World fibre production", "3.3 million t", "Up 3% in a year", "2025"], ["Price, China", "8,585 yuan per t", "Up 39% in a year", "29 Dec 2026"], ["China's polymer capacity", "49.2 million t", "Up 71% since 2020", "2025"], ["Recycled share", "0.4%", "Very low", "2025"]],
+      facts: [["World fibre production", "3.3 million t", "Up 3% in a year", "2025"], ["Price, China", "8,585 yuan per tonne", "Up 39% in a year", "Trading Economics, 29 Dec 2026"], ["China's polymer capacity", "49.2 million t", "Up 71% since 2020", "2025"], ["Recycled share", "0.4%", "Very low", "2025"]],
       chart: { title: "World fibre production, million t", data: [["2021", 3], ["2022", 3.1], ["2023", 3.1], ["2024", 3.2], ["2025", 3.3]] },
       now: "There is more than enough capacity, mostly in China, yet the price is almost 40% higher than a year ago because raw material became more expensive. It eased by about 3% in December. For rugs, China and Türkiye supply most machine-made carpets. Almost no recycled material goes into fibre.",
       raw: "Polypropylene fibre is made almost 100% from propylene, a gas that comes mostly from oil refining and petrochemical plants. Colour and additives make up the small rest.",
       watch: ["Whether prices keep easing in early 2027", "Plant closures in Japan, Southeast Asia and Europe", "US duties on rugs, which differ by country"],
       src: [["Trading Economics", "https://tradingeconomics.com/commodity/polypropylene"], ["Rhodium Group", "https://rhg.com/wp-content/uploads/2026/11/Chinas-Chemicals-Capacity-Buildout.pdf"], ["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"]] },
     { mat: "bast", status: "Jute restricted, linen growing, hemp scarce",
-      facts: [["Jute, world production", "2.9 million t (FAO), 3.7 million t (Textile Exchange)", "Down 5% in a year (FAO)", "FAO 2024/25, Textile Exchange 2025"], ["Jute, crop in India", "1.7 million t", "Up 7% in a year", "2025/26, including mesta"], ["Raw jute, price in India", "13,200 rupees per 100 kg", "Up 45% in two months, after halving in July", "End of September 2026"], ["Linen, area in Western Europe", "220,000 hectares", "Up 10% in a year", "2026"], ["Linen, price of long fibre", "€5.89 per kg", "Up 8% in three months", "March 2026"], ["Linen, world production", "0.3 million t", "Flat", "2025"], ["Hemp, world production", "0.4 million t", "Small market", "2025, all fibre uses"]],
+      facts: [["Jute, world production", "2.9 million t (FAO), 3.7 million t (Textile Exchange)", "Down 5% in a year (FAO)", "FAO 2024/25, Textile Exchange 2025"], ["Jute, crop in India", "1.7 million t", "Up 7% in a year", "2025/26, including mesta"], ["Price, raw jute in India", "13,200 rupees per 100 kg", "Up 45% in two months, after halving in July", "W. G. Clasen, end of September 2026"], ["Linen, area in Western Europe", "220,000 hectares", "Up 10% in a year", "2026"], ["Price, linen long fibre", "€5.92 per kg", "Up 9% in a year", "Flax-linen alliance, October 2026"], ["Linen, world production", "0.3 million t", "Flat", "2025"], ["Hemp, world production", "0.4 million t", "Small market", "2025, all fibre uses"]],
       chart: { title: "World jute production (FAO), million t", data: [["22/23", 3.3], ["23/24", 3.1], ["24/25", 2.9]] },
       now: "Jute depends on Bangladesh and India, and trade between them is getting harder: Bangladesh controls raw jute exports and India has raised its duties. Linen comes mainly from northern France, Belgium and the Netherlands, where the growing area has reached another record. Hemp is widely grown, but few plants can turn it into yarn.",
       watch: ["Bangladesh's export rules for raw jute", "Yield and quality of the 2026 flax harvest", "New lines that make hemp ready for spinning"],
-      src: [["W. G. Clasen on jute prices", "https://www.wgc.de/media/pages/produkte/jute/3d817bbcdf-1791452919/en_jute-marketreport_09.2026.pdf"], ["PACRA jute study", "https://www.pacra.com/view/storage/app/Jute%20sector%20report%202026_1791874313.pdf"], ["Safilin on flax", "https://www.safilin.fr/2026-flax-harvest/?lang=en"], ["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["Government of India on jute", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2307586&reg=48&lang=2"]] },
+      src: [["Flax-linen alliance", "https://allianceflaxlinenhemp.eu/en/flax-linen-hemp-economic-observatory"], ["W. G. Clasen on jute prices", "https://www.wgc.de/media/pages/produkte/jute/3d817bbcdf-1791452919/en_jute-marketreport_09.2026.pdf"], ["PACRA jute study", "https://www.pacra.com/view/storage/app/Jute%20sector%20report%202026_1791874313.pdf"], ["Safilin on flax", "https://www.safilin.fr/2026-flax-harvest/?lang=en"], ["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["Government of India on jute", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2307586&reg=48&lang=2"]] },
     { mat: "down", status: "Balanced, prices down",
-      facts: [["World production", "0.70 million t", "Up 6% in a year", "2025"], ["Price, white duck down in China", "About 400 yuan per kg", "Down 19% since June", "December 2026"], ["Largest producer", "China, about 80%", "High dependence", "Estimate"], ["Certified down", "14%", "Up from 4% in 2024", "2025, share of new down"], ["Recycled share", "1%", "Flat", "2025"]],
+      facts: [["World production", "0.70 million t", "Up 6% in a year", "2025"], ["Price, white duck down in China", "About 400 yuan per kg", "Down 19% since June", "Longbridge, December 2026"], ["Largest producer", "China, about 80%", "High dependence", "Estimate"], ["Certified down", "14%", "Up from 4% in 2024", "2025, share of new down"], ["Recycled share", "1%", "Flat", "2025"]],
       chart: { title: "World production, million t", data: [["2020", 0.53], ["2021", 0.57], ["2022", 0.6], ["2023", 0.63], ["2024", 0.66], ["2025", 0.7]] },
       now: "Down is a by-product of duck and goose meat, so supply follows meat production and not bedding demand. China makes about 80% of it. Prices have fallen by about a fifth since June. Certified supply has grown to about 14%, and bird flu is active in Hungary, one of the certified sources.",
       watch: ["Bird flu in Hungary and Poland this winter", "Whether the price drop reaches duvet and pillow quotes", "China's new rules for fillings, in force since July 2026"],
       src: [["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["Longbridge", "https://longbridge.com/en/topics/45920183"], ["FOUR PAWS", "https://media.4-paws.org/5/c/9/f/5c9fb9af9159e86197ddd66dc5a2487be12db774/2026-05_Down-Industry-Factsheet.pdf"]] },
     { mat: "mmcf", status: "Growing, led by lyocell",
-      facts: [["World production", "9.1 million t", "Up 8% in a year", "2025, including acetate"], ["Of which viscose", "7.2 million t", "Up 7% in a year", "2025"], ["Of which lyocell", "0.5 million t", "Up from 0.4 in 2024", "2025"], ["Viscose used in home textiles", "About 6%", "0.4 million t a year", "2025, read from a chart"], ["Lyocell capacity in China", "1.15 million t", "Growing", "Expected for end of 2026"], ["Lyocell price, China", "15,000 yuan per t", "Down since then", "Peak in May 2026"], ["Recycled share", "1%", "Flat", "2025"]],
+      facts: [["World production", "9.1 million t", "Up 8% in a year", "2025, including acetate"], ["Of which viscose", "7.2 million t", "Up 7% in a year", "2025"], ["Of which lyocell", "0.5 million t", "Up from 0.4 in 2024", "2025"], ["Viscose used in home textiles", "About 6%", "0.4 million t a year", "2025, read from a chart"], ["Lyocell capacity in China", "1.15 million t", "Growing", "Expected for end of 2026"], ["Price, viscose staple fibre in China", "14,360 yuan per tonne", "Down 3% since late November", "SunSirs, 29 Dec 2026"], ["Recycled share", "1%", "Flat", "2025"]],
       chart: { title: "World production, million t", data: [["2022", 7.4], ["2023", 7.9], ["2024", 8.4], ["2025", 9.1]] },
       now: "MMCF stands for man-made cellulosic fibres: viscose, lyocell and modal, mostly made from wood pulp. Viscose is by far the largest, and China has about 60% of its capacity. Growth is in lyocell, where Chinese producers keep adding lines while Lenzing closes two older European sites. The main risk is the origin of the wood behind the pulp.",
       raw: "The finished fibre is almost 100% cellulose from dissolving pulp, which is mostly made from wood. Making 1 kg of viscose also takes about 0.5–0.8 kg of caustic soda, which does not stay in the fibre. Lyocell uses a solvent that is largely recovered.",
       watch: ["Closure of Lenzing's site in Heiligenkreuz at the end of 2026", "Pulp origin, after new reports on Indonesian forests", "Trials with straw and textile waste instead of wood"],
-      src: [["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["CCFGroup on lyocell", "https://www.ccfgroup.com/newscenter/newsview.php?Class_ID=D00000&Info_ID=2026072330092"], ["CCFGroup on viscose", "https://viscose.ccfgroup.com/2025/disp.php?id=2865"], ["Changing Markets on chemicals", "https://changingmarkets.org/wp-content/uploads/2023/10/CHANGING_MARKETS_DIRTY_FASHION_REPORT_SPREAD_WEB.pdf"]] },
+      src: [["SunSirs on viscose", "https://www.sunsirs.com/uk/prodetail-1017.html"], ["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["CCFGroup on lyocell", "https://www.ccfgroup.com/newscenter/newsview.php?Class_ID=D00000&Info_ID=2026072330092"], ["CCFGroup on viscose", "https://viscose.ccfgroup.com/2025/disp.php?id=2865"], ["Changing Markets on chemicals", "https://changingmarkets.org/wp-content/uploads/2023/10/CHANGING_MARKETS_DIRTY_FASHION_REPORT_SPREAD_WEB.pdf"]] },
     { mat: "wool", status: "Shrinking, prices up",
-      facts: [["World production, greasy", "1.8 million t", "Down 6% in a year", "2025"], ["Used in home textiles", "About 36%", "Rugs, upholstery, blankets", "2025, read from a chart"], ["Fine wool price, Australia", "A$17.60 per kg", "Up 14% in a year", "December 2026"], ["Coarse wool price, New Zealand", "NZ$5.34 per kg", "Up 136% since mid-2022", "March 2026"], ["Largest producers", "China 22%, Australia 17%", "Spread over many countries", "2024"], ["Recycled share", "8%", "Up from 7% in 2024", "2025"]],
+      facts: [["World production, greasy", "1.8 million t", "Down 6% in a year", "2025"], ["Used in home textiles", "About 36%", "Rugs, upholstery, blankets", "2025, read from a chart"], ["Price, fine wool in Australia", "A$17.60 per kg", "Up 14% in a year", "Australian Wool Innovation, 16 Dec 2026"], ["Price, coarse wool in New Zealand", "NZ$5.59 per kg", "Down 3% in two weeks", "Fusca indicator, 17 Dec 2026"], ["Largest producers", "China 22%, Australia 17%", "Spread over many countries", "2024"], ["Recycled share", "8%", "Up from 7% in 2024", "2025"]],
       chart: { title: "World production, million t greasy", data: [["2000", 2.27], ["2005", 2.21], ["2010", 1.99], ["2015", 2.05], ["2020", 1.86], ["2025", 1.78]] },
       now: "Wool is a small and shrinking market, and production fell by about 6% in 2025. Australia leads in fine wool for clothing. The coarser wool used in rugs comes mainly from New Zealand, the UK and China, and its price in New Zealand has more than doubled since 2022 because flocks shrank. No other natural fibre is recycled as much.",
       watch: ["Coarse wool prices at the New Zealand auctions", "The switch from the RWS certificate to the new Materials Matter Standard during 2027", "Washable wool without a plastic coating, still in research"],
-      src: [["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["Australian Wool Innovation", "https://www.wool.com/market-intelligence/weekly-price-reports/20262027/week-23-december-2026/"], ["B2B News", "https://b2bnews.co.nz/news/nz-wool-prices-up-130-percent-as-supply-shrinks-faster-than-demand-grows/"]] },
+      src: [["Fusca indicator", "https://www.fusca.co.nz/"], ["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["Australian Wool Innovation", "https://www.wool.com/market-intelligence/weekly-price-reports/20262027/week-23-december-2026/"], ] },
     { mat: "leather", status: "Ample raw hides",
-      facts: [["Raw cattle hides", "9.5 million t", "Up 1% in a year", "2025"], ["All hides and skins", "14 million t", "Up 1% in a year", "2025"], ["Hides not used for leather", "30–40%", "High", "2025, estimate"], ["Price, US dairy cow hide", "$7 to $7.50 each", "Very low", "December 2026"], ["Largest source", "China 16%", "Spread over many countries", "2025"], ["Recycled share", "No figure", "Unknown", "No global data found"]],
+      facts: [["Raw cattle hides", "9.5 million t", "Up 1% in a year", "2025"], ["All hides and skins", "14 million t", "Up 1% in a year", "2025"], ["Hides not used for leather", "30–40%", "High", "2025, estimate"], ["Price, US dairy cow hide", "$7 to $7.50 each", "Very low", "USDA, 28 Dec 2026"], ["Largest source", "China 16%", "Spread over many countries", "2025"], ["Recycled share", "No figure", "Unknown", "No global data found"]],
       now: "Hides are a by-product of beef and dairy, so supply does not follow demand for leather. Raw hides are plentiful and cheap, and about a third are never made into leather. The value is added in tanning, where Italy, Brazil and China are large. The EU took leather out of its deforestation law in September 2026, which lowers the paperwork but not the questions about origin.",
       watch: ["Chrome-free tanning, which is moving from research to supply", "EU ecodesign rules for furniture, planned for 2028", "Customer questions on deforestation, even without the EU duty"],
       src: [["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["Refashion, FAO shares", "https://pro.refashion.fr/en/resource/practical-guide/leather"], ["USDA hide report", "https://www.ams.usda.gov/mnreports/ams_3641.pdf"]] }
@@ -1045,6 +1045,178 @@ window.CONTENT = {
       why: "Better margins despite weaker sales, just before Indian cotton gets scarcer.",
       next: "Monitor", added: "2026-12-29",
       src: [["Trident investor presentation", "https://www.bseindia.com/xml-data/corpfiling/AttachHis/36307813-f06a-4b76-8522-fb0b33c8596b.pdf"]]
+    },
+    /* ---------- papers from the wider search (Europe PMC, OpenAlex) */
+    {
+      stream: "innovation", kind: "Journal paper", date: "2026-10-30", mats: ["polyester", "cotton"], uses: ["home"],
+      title: "Fully recycled polyester-cotton yarn spun at industrial scale", route: "mechanical",
+      what: "Yarn from recycled polyester with up to 50% recycled cotton was made on air-vortex machines and was strong enough for industrial knitting. Using only recycled fibre also lowered the cost.",
+      why: "Shows that fully recycled blends can run on fast standard machines.",
+      open: "Tested for knitting, not for woven bed linen.",
+      next: "Explore a trial", added: "2026-12-29",
+      src: [["Results in Materials (Elsevier)", "https://doi.org/10.1016/j.rinma.2026.101080"]]
+    },
+    {
+      stream: "innovation", kind: "Journal paper", date: "2026-10-08", mats: ["polyester"], uses: ["home", "bedding", "sofas"],
+      title: "Old polyester textiles melted into usable material again", route: "mechanical",
+      what: "In a pilot, polyester from real textile waste lost quality when it was melted. Adding new polyester restored it more reliably than a chemical additive did.",
+      why: "A simple route from textile to textile, if some new material is accepted in the mix.",
+      open: "Pilot scale. The share of new polyester needed is not given in the summary.",
+      next: "Request data", added: "2026-12-29",
+      src: [["Recycling", "https://doi.org/10.3390/recycling11100180"]]
+    },
+    {
+      stream: "innovation", kind: "Journal paper", date: "2026-12-16", mats: ["foam"], uses: ["sofas", "mattress"],
+      title: "Soft foam with wood lignin springs back better",
+      what: "Lignin, a by-product of paper making, replaced part of the oil-based polyol. With a crosslinker, resilience rose from 21% to 58%.",
+      why: "Lignin is cheap and available. Poor resilience was its main weakness in foam.",
+      open: "Laboratory result. Durability over years was not covered in the summary.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Industrial Crops and Products (Elsevier)", "https://doi.org/10.1016/j.indcrop.2026.124993"]]
+    },
+    {
+      stream: "innovation", kind: "Journal paper", date: "2026-10-06", mats: ["foam"], uses: ["sofas", "mattress"],
+      title: "Which flame retardant harms soft foam least",
+      what: "Three additives were compared before and after ageing. Melamine at 4% gave the best balance of strength, sound absorption and heat resistance, especially after humid ageing.",
+      why: "Helps when choosing a fire solution that keeps the comfort of the foam.",
+      open: "The study aimed at sound-absorbing foam, not at furniture fire tests.",
+      next: "Request data", added: "2026-12-29",
+      src: [["Materials & Design (Elsevier)", "https://doi.org/10.1016/j.matdes.2026.117189"]]
+    },
+    {
+      stream: "innovation", kind: "Journal paper", date: "2026-11-12", mats: ["foam"], uses: ["mattress"],
+      title: "Old mattresses shredded whole for building materials", route: "mechanical",
+      what: "A pilot project shredded complete mattresses and used them in light panels and gypsum. With 5–10% in gypsum, compressive strength stayed about the same.",
+      why: "A possible outlet that does not need costly dismantling.",
+      open: "Preliminary tests. Insulation got worse in one of the two routes.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Processes", "https://doi.org/10.3390/pr14223656"]]
+    },
+    {
+      stream: "innovation", kind: "Journal paper", date: "2026-11-07", mats: ["cotton"], uses: ["home"],
+      title: "Fabric design decides how well cotton recycles", route: "mechanical",
+      what: "Thirteen cotton fabrics were torn back into fibre. Loosely woven fabrics kept up to 70% of the fibre long enough for spinning. Fine single-jersey knits did worst.",
+      why: "Bed linen and curtains could be designed today so that they recycle better later.",
+      open: "Laboratory process with new fabrics, not worn ones.",
+      next: "Explore a trial", added: "2026-12-29",
+      src: [["Waste Management (Elsevier)", "https://doi.org/10.1016/j.wasman.2026.115980"]]
+    },
+    {
+      stream: "innovation", kind: "Journal paper", date: "2026-11-04", mats: ["cotton", "leather"], uses: ["sofas"],
+      title: "Old cotton becomes a leather alternative", route: "mechanical",
+      what: "Sheets made from cotton waste were coated with a biodegradable plastic. They became over 6.5 times stronger and passed 2,000 rubbing cycles.",
+      why: "A use for cotton waste that is too short to spin.",
+      open: "The sheets are still stiff, and upholstery usually needs far more rubbing cycles.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Textiles", "https://doi.org/10.3390/textiles6040138"]]
+    },
+    {
+      stream: "innovation", kind: "Journal paper", date: "2026-10-08", mats: ["bast", "cotton"], label: "Hemp, cotton", uses: ["home"],
+      title: "Hemp and recycled cotton share one yarn", route: "mechanical",
+      what: "A yarn with about 42% hemp and recycled cotton kept good quality when mixed with new cotton. It cost about 7.7% less than hemp with new cotton only.",
+      why: "A practical recipe for adding hemp and recycled cotton at the same time.",
+      open: "Yarn tests only. Fabric wear was not covered in the summary.",
+      next: "Explore a trial", added: "2026-12-29",
+      src: [["Waste Management Bulletin (Elsevier)", "https://doi.org/10.1016/j.wmb.2026.100387"]]
+    },
+    {
+      stream: "innovation", kind: "Journal paper", date: "2026-11-06", mats: ["mmcf"], label: "Lyocell", uses: ["home"],
+      title: "Treatment stops lyocell from fraying when washed",
+      what: "Three crosslinking agents kept lyocell fabric from splitting into fine hairs in the wet. Strength and dyeing stayed largely the same.",
+      why: "Fraying is the main weakness of lyocell in bed linen that is washed often.",
+      open: "The safety of the agents for skin contact was not covered.",
+      next: "Request data", added: "2026-12-29",
+      src: [["Langmuir (ACS)", "https://doi.org/10.1021/acs.langmuir.6c04743"]]
+    },
+    {
+      stream: "innovation", kind: "Journal paper", date: "2026-11-14", mats: ["mmcf"], label: "Lyocell", uses: ["home"],
+      title: "Pretreated pulp makes lyocell about 20% stronger",
+      what: "Treating the pulp with alkali and grinding it very cold left far fewer undissolved particles. The threads became about 20% stronger.",
+      why: "Cleaner dissolving could save energy and allow finer fibres.",
+      open: "Single threads from the laboratory.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Carbohydrate Polymers (Elsevier)", "https://doi.org/10.1016/j.carbpol.2026.126037"]]
+    },
+    {
+      stream: "innovation", kind: "Journal paper", date: "2026-11-30", mats: ["wool"], uses: ["home"],
+      title: "Gentler tumble drying for wool",
+      what: "A new heat pump programme dried wool fabric 22% faster with 28% less energy. Shrinkage stayed about the same.",
+      why: "Easier care could make wool more attractive for blankets and covers.",
+      open: "Tested on wool fabric, not on duvets.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Fashion and Textiles", "https://doi.org/10.1186/s40691-026-00490-x"]]
+    },
+    {
+      stream: "innovation", kind: "Journal paper", date: "2026-12-10", mats: ["leather"], uses: ["sofas"],
+      title: "Chrome-free leather suffers more in the wash",
+      what: "After washing, chrome-free leather lost 14% of its area and 73% of its softness. Chrome-tanned leather lost 3% of its area and hardly any softness.",
+      why: "Shows a real weakness to solve before washable chrome-free covers are promised.",
+      open: "The leather was made for shoes, not for furniture.",
+      next: "Request data", added: "2026-12-29",
+      src: [["Materials Research Express", "https://doi.org/10.1088/2053-1591/aec916"]]
+    },
+    {
+      stream: "innovation", kind: "Journal paper", date: "2026-12-01", mats: ["leather"], uses: ["sofas"],
+      title: "Review: leather from mushrooms still needs strengthening",
+      what: "The review covers how leather-like sheets are grown from fungi. Most current work goes into making them stronger, with softeners, crosslinking, pressing and coatings.",
+      why: "Useful overview before talking to suppliers of mushroom leather.",
+      open: "A review of research, not a test of products.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Leather Science and Engineering", "https://doi.org/10.12472/j.issn.1004-7964.202600066"]]
+    },
+    {
+      stream: "innovation", kind: "Journal paper", date: "2026-11-30", mats: ["pp"], uses: ["sofas", "rug"],
+      title: "How polypropylene upholstery resists pilling",
+      what: "Woven fabrics from different bulky polypropylene yarns were brushed and rubbed. The study compares yarn type, weave and the amount of coating on the back.",
+      why: "Pilling is a common complaint with soft polypropylene covers.",
+      open: "The summary does not say which combination was best.",
+      next: "Request data", added: "2026-12-29",
+      src: [["Bilecik University journal", "https://doi.org/10.35193/bseufbd.1736487"]]
+    },
+    /* ---------- working conditions */
+    {
+      stream: "business", kind: "Working conditions", date: "2026-12-08", region: "Asia", mats: ["cotton", "polyester", "mmcf"], uses: ["home"],
+      title: "Bangladesh raises its minimum wage for garment workers",
+      what: "The lowest monthly wage rises from 12,500 to 17,000 taka (about $137) from December. Unions had asked for 32,000 taka and call the new level too low.",
+      why: "Sewing costs in Bangladesh will rise. Ask home textile suppliers which wage rules apply to them.",
+      open: "The rule is for garment factories. Whether it covers home textiles was not confirmed.",
+      next: "Request data", added: "2026-12-29",
+      src: [["Views Bangladesh", "https://viewsbangladesh.com/gazette-published-fixing-minimum-wage-for-rmg-workers-at-tk-17000/"], ["Clean Clothes Campaign", "https://cleanclothes.org/news/2026/minimum-wage-for-garment-workers-in-bangladesh-set-at-exploitative-level-of-17-000-tk-per-month"]]
+    },
+    {
+      stream: "business", kind: "Working conditions", date: "2026-10-21", region: "Asia", mats: ["cotton"], uses: ["home"],
+      title: "Heat makes textile workers ill in Pakistan",
+      what: "The Associated Press interviewed more than a dozen garment workers in Karachi. They reported fainting, little ventilation and lost wages when ill. All but one had lost pay because of heat.",
+      why: "Pakistan is a main source of bed linen and towels. Heat protection is a fair question to suppliers there.",
+      open: "The interviews were in garment factories, not in home textiles.",
+      next: "Request data", added: "2026-12-29",
+      src: [["Outlook India on the AP report", "https://www.outlookindia.com/international/pakistans-garment-workers-suffer-as-global-brands-safety-pledges-fall-short"]]
+    },
+    /* ---------- companies for wool, down and leather */
+    {
+      stream: "business", company: "Bremworth", kind: "Results", date: "2026-12-16", region: "Oceania", mats: ["wool"], uses: ["rug"],
+      title: "Wool carpet maker Bremworth withdraws its forecasts",
+      what: "The New Zealand company says sales volumes are not improving as expected. Investor David Ferrier took a majority stake this autumn.",
+      why: "Wool carpet sells slowly even though the raw material is in demand.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["NBR", "https://www.nbr.co.nz/investment/bremworth-pulls-forecasts-as-sales-lag/"]]
+    },
+    {
+      stream: "business", company: "Huaying", kind: "Results", date: "2026-10-29", region: "Asia", mats: ["down"], uses: ["bedding"],
+      title: "Chinese duck and down producer Huaying makes a loss",
+      what: "Sales for January to September rose 7% to 4.06 billion yuan, but the company lost about 36 million yuan.",
+      why: "Down is a by-product of duck meat. When the meat side loses money, the supply of down can shrink.",
+      open: "The report does not split the result between meat and down.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Sing Tao (Chinese)", "https://m.stnn.cc/detail/6ae321908f9d2b19dd00a665.html"]]
+    },
+    {
+      stream: "business", company: "Bonaudo and Siva", kind: "Acquisition", date: "2026-09-14", region: "EU", mats: ["leather"], uses: ["sofas"],
+      title: "Italian tannery Bonaudo buys furniture leather maker Siva",
+      what: "Bonaudo took control of Siva, which makes leather for luxury furniture, cars and yachts. The founding family stays involved.",
+      why: "Italian tanneries keep merging, now also for upholstery leather.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["La Conceria", "https://www.laconceria.it/en/tannery/bonaudo-announces-the-acquisition-of-siva/"]]
     }
   ],
 
@@ -1106,6 +1278,34 @@ window.CONTENT = {
 
   /* ------------------------------------------------ LEGAL TRACKER: WORLDWIDE */
   legal: [
+    {
+      region: "EU", title: "Ban on vague green claims and labels", status: "In force", date: "2026-09-27", dateLabel: "Applies since",
+      what: "Directive 2024/825 bans general claims such as \"eco-friendly\", \"green\" or \"climate friendly\" unless excellent performance is proven. Sustainability labels need a certification scheme or a public authority behind them. Claims of climate neutrality based on offsets are banned. Some countries are late with their national law. The separate Green Claims Directive is being withdrawn.",
+      why: "Affects product names, labels, websites and catalogues for every category. Words like \"sustainable\" now need proof next to them.",
+      materials: ["All materials"], uses: ["home", "mattress", "rug", "bedding", "sofas"], check: "official",
+      src: [["EU directive", "https://eur-lex.europa.eu/eli/dir/2024/825/oj"], ["ESG Today on the withdrawn directive", "https://www.esgtoday.com/eu-commission-scraps-green-claims-directive/"]]
+    },
+    {
+      region: "UK", title: "Fines for misleading green claims", status: "In force", date: "2025-04-06", dateLabel: "Since",
+      what: "The competition authority CMA can fine companies up to 10% of their global turnover without going to court. In January 2026 it explained that brands, retailers, manufacturers and suppliers can all be responsible for the same claim.",
+      why: "A shop can be liable for a claim that a supplier put on the product. Ask for the evidence first.",
+      materials: ["All materials"], uses: ["home", "mattress", "rug", "bedding", "sofas"], check: "official",
+      src: [["CMA on supply chains", "https://www.gov.uk/government/publications/making-green-claims-getting-it-right-across-the-supply-chain"], ["CMA on fines", "https://www.gov.uk/government/news/cma-to-boost-consumer-and-business-confidence-as-new-consumer-protection-regime-comes-into-force"]]
+    },
+    {
+      region: "EU", title: "Supply chain due diligence (CSDDD)", status: "Adopted", date: "2029-07-26", dateLabel: "Applies from",
+      what: "Very large companies must find and address human rights and environmental harm in their supply chains. After the changes of February 2026 it covers companies with more than 5,000 employees and €1.5 billion turnover.",
+      why: "Fewer companies are covered than first planned, but large retailers will still ask their suppliers for information on working conditions.",
+      materials: ["All materials"], uses: ["home", "mattress", "rug", "bedding", "sofas"], check: "official",
+      src: [["EU directive 2026/470", "https://eur-lex.europa.eu/eli/dir/2026/470/oj/eng"]]
+    },
+    {
+      region: "Asia", title: "China: new standard for down and feather", status: "In force", date: "2026-09-01", dateLabel: "Since",
+      what: "GB/T 17685-2026 replaces the version from 2016. It sets separate quality requirements for new and for recycled down, and new labelling rules.",
+      why: "Recycled down now has its own quality rules in the largest producing country. Update test and label requirements for goods sold there.",
+      materials: ["Down and feather"], uses: ["bedding", "sofas"], check: "secondary",
+      src: [["SGS", "https://www.sgs.com/en-hk/news/2026/05/safeguards-06226-china-releases-updated-national-standard-gb-t-17685-2026-down-and-feather"]]
+    },
     {
       region: "EU", title: "Dumping case on mattresses from China and Türkiye", status: "In preparation", date: "2027-07-27", dateLabel: "Provisional duties by",
       what: "The Commission opened the investigation on 27 November 2026 and has up to 14 months to finish it. Provisional duties are possible within eight months. Imports will be registered, so duties may later be charged on them as well. The complaint claims dumping of 137–193% for China and 161–180% for Türkiye.",
@@ -1307,7 +1507,7 @@ window.CONTENT = {
   /* ------------------------------------------------ LEFT OUT ON PURPOSE */
   held: [
     ["India's quality rules for imported polyester yarn", "Sources disagree on whether the rules are withdrawn or back in force after court rulings in 2026."],
-    ["Producer responsibility in Türkiye, Pakistan, Bangladesh, Vietnam and Japan", "Nothing usable was found for these countries yet. That does not mean there is nothing."],
+    ["Producer responsibility in Australia, Japan, South Korea, Türkiye, Pakistan, Bangladesh and Vietnam", "Australia has a voluntary scheme for clothing. For the others no law in force was found yet. That does not mean there is nothing."],
     ["China's plan for textile recycling, 2026–2030", "The five-year plan mentions textiles, but only a summary was checked, not the official text."]
   ]
 };
