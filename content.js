@@ -272,6 +272,78 @@ window.CONTENT = {
      background: true = older than the period, kept because it still matters */
   news: [
     {
+      stream: "business", kind: "Capacity", date: "2026-11-16", region: "Europe", company: "Circulose", mats: ["cotton", "mmcf"], uses: ["home"], route: "chemical",
+      title: "Circulose restarts its cotton recycling plant", stage: "running",
+      what: "The plant in Sundsvall, Sweden makes pulp again from discarded cotton textiles. Fibre makers turn it into viscose or lyocell. The company says 16 brands have committed to volumes and aims for 60,000 tonnes a year.",
+      why: "One of the few large sources of recycled raw material for MMCF is back.",
+      open: "The volume produced since the restart is not known. The chief executive left on 1 December.",
+      next: "Request data", added: "2026-12-29",
+      src: [["FashionUnited", "https://fashionunited.uk/news/business/circulose-restarts-commercial-scale-textile-recycling-production-names-interim-ceo/2026111691399"]]
+    },
+    {
+      stream: "business", kind: "Capacity", date: "2026-11-24", region: "Europe", company: "Spinnova", mats: ["mmcf"], label: "Wood-based fibre", uses: ["home"],
+      title: "Spinnova produces fibre again at its demo factory", stage: "pilot",
+      what: "The first batches from the factory in Jyväskylä, Finland are ready for customers. The fibre is made from wood pulp and side streams. A planned stock listing in the USA was postponed on 17 December.",
+      why: "Samples in larger amounts may become available again in 2027.",
+      open: "Use so far is mainly in clothing. Prices and volumes are not given.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Spinnova on production", "https://spinnovagroup.com/releases/spinnova-starts-production-runs-at-etelaportti-demo-factory/"], ["Spinnova on the listing", "https://spinnovagroup.com/releases/spinnova-postpones-its-planned-u-s-initial-public-offering-and-dual-listing-on-the-nasdaq-capital-market/"]]
+    },
+    {
+      stream: "business", kind: "Capacity", date: "2026-12-21", region: "Asia", company: "Loop and Ester Industries", mats: ["polyester"], uses: ["home", "mattress", "bedding", "sofas"], route: "chemical",
+      title: "Loop plans polyester recycling plant in India", stage: "planned",
+      what: "The Canadian company Loop and India's Ester Industries put the cost of their plant in Gujarat at $146 million (€136 million). It should recycle 45,000 tonnes of polyester textiles and PET plastic a year.",
+      why: "Would add recycled polyester from textiles close to large textile mills.",
+      open: "The start of building and the financing are not confirmed.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["TexSPACE Today", "https://www.texspacetoday.com/loop-industries-and-ester-industries-plan-us146m-polyester-recycling-facility-in-india/"]]
+    },
+    {
+      stream: "business", kind: "Capacity", date: "2026-09-21", region: "Europe", company: "Igers", mats: ["cotton", "polyester"], uses: ["home"], route: "mechanical",
+      title: "Italy's first complete textile recycling plant opens", stage: "running",
+      what: "The site near Novara sorts used textiles with infrared light and tears them into fibre for spinning mills in one process. It may handle up to 19,200 tonnes of textile waste a year.",
+      why: "A new European source of mechanically recycled fibre.",
+      open: "Fibre quality and the buyers are not named.",
+      next: "Request data", added: "2026-12-29",
+      src: [["STADLER", "https://w-stadler.com/company/news/detail/from-textile-waste-to-spinning-grade-fiber-stadler-group-engineers-integrated-sorting-solution-for-igers-in-italy"]]
+    },
+    {
+      stream: "business", kind: "Investment", date: "2026-09-17", region: "North America", company: "Ravel", mats: ["polyester", "cotton"], uses: ["home"], route: "chemical",
+      title: "US start-up Ravel raises money to recycle blends", stage: "pilot",
+      what: "The Seattle company raised $8.2 million (€7.1 million) to scale up from its pilot plant. It says its process purifies mixed textiles, such as polyester with elastane, into single fibres.",
+      why: "Blends are the main obstacle in textile recycling.",
+      open: "All claims come from the company, and it works with clothing first.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["OSF", "https://ouispeakfashion.com/ravel-8-2-million-textile-recycling"]]
+    },
+    {
+      stream: "business", kind: "Company", date: "2026-09-04", region: "Europe", company: "Purtiso", mats: ["foam"], uses: ["mattress", "sofas"], route: "chemical",
+      title: "Belgian spin-off plans pilot for foam recycling", stage: "planned",
+      what: "Purtiso, from the university KU Leuven, wants to start industrial trials in the Netherlands in 2027. It says its process recovers both polyol and isocyanate from flexible foam, good enough to replace new material.",
+      why: "Most foam recycling today recovers only the polyol.",
+      open: "The figures come from the company. A larger demonstration plant is only an intention.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["PU Magazine", "https://www.pu-magazine.com/pu/news/meldungen/20260904-purtiso.php"]]
+    },
+    {
+      stream: "business", kind: "Investment", date: "2026-12-17", region: "Europe", company: "Next-Gen Leather", mats: ["leather"], uses: ["sofas"],
+      title: "Leather alternative from bacteria gets €2.6 million", stage: "pilot",
+      what: "The Spanish start-up grows a cellulose material with bacteria at a pilot plant near Madrid. The money pays for tests, prototypes and the design of a factory. Furniture is one of its target markets.",
+      why: "Another alternative to leather to watch for upholstery.",
+      open: "Wear and light resistance for sofas are not reported.",
+      next: "Monitor", added: "2026-12-29",
+      src: [["Very Frontier", "https://www.veryfrontier.com/news/next-gen-leather-2-6m-biomaterials"]]
+    },
+    {
+      stream: "innovation", kind: "Institute project", date: "2026-10-01", mats: ["foam"], uses: ["mattress", "sofas"],
+      title: "Soft foam made more than 90% from renewable materials",
+      what: "Fraunhofer LBF replaced both main chemicals of polyurethane foam, polyol and isocyanate, with bio-based versions. A partner cut the blocks into sofa cushions.",
+      why: "Designed for existing machines, which would make a switch easier.",
+      open: "Made in laboratory blocks so far. Cost and long-term wear are not given.",
+      next: "Request data", added: "2026-12-29",
+      src: [["Fraunhofer", "https://www.fraunhofer.de/en/press/research-news/2026/october-2026/sustainable-comfort.html"], ["Fraunhofer LBF release", "https://news.europawire.eu/fraunhofer-lbf-develops-over-90-bio-based-polyurethane-foam-for-upholstery-mattresses-and-vehicle-seating/eu-press-release/2026/10/01/19/55/03/181644/"]]
+    },
+    {
       stream: "business", kind: "Trade", date: "2026-12-16", region: "Global", mats: ["cotton", "polyester", "bast", "wool", "mmcf", "leather"], uses: ["home", "sofas"],
       title: "EU and India sign free trade agreement",
       what: "The agreement was signed in Brussels on 16 December. EU import duties of up to 12% on Indian textiles, including home textiles, fall to zero when it takes effect. Duties on leather also go. The start is planned for summer 2027.",
@@ -391,7 +463,7 @@ window.CONTENT = {
     },
     {
       stream: "innovation", kind: "Industry review", date: "2026-12-10", mats: ["foam"], uses: ["mattress", "sofas"],
-      title: "Five companies push mattress foam recycling forward", route: "chemical",
+      title: "Five companies push mattress foam recycling forward", stage: "mixed", route: "chemical",
       what: "An industry review compares five routes. The largest plant, in Semoy, France, opened in 2021 and is designed for up to 200,000 mattresses a year. Covestro and Evonik aim to recover more of the original chemicals.",
       why: "Foam with polyol from old mattresses is already used in products, not only tested.",
       open: "Collection, transport and energy costs remain significant hurdles.", next: "Request data",
@@ -407,7 +479,7 @@ window.CONTENT = {
     },
     {
       stream: "innovation", kind: "Pilot project", date: "2026-12-07", mats: ["mmcf"], uses: ["home", "mattress", "bedding"],
-      title: "Birla tests straw pulp for viscose and lyocell",
+      title: "Birla tests straw pulp for viscose and lyocell", stage: "pilot",
       what: "The two-year Sambandh project with Sweden's Lixea will spin pulp from wheat straw and sugar cane residue on Birla's pilot lines.",
       why: "Farm residue could reduce the dependence on wood and its deforestation risk.",
       open: "Both fibres have been spun in the lab. Pilot results are still to come.", next: "Monitor",
@@ -487,7 +559,7 @@ window.CONTENT = {
     },
     {
       stream: "innovation", kind: "Production trial", date: "2026-06-25", mats: ["polyester"], uses: ["rug"],
-      title: "Old polyester carpet spun into new carpet yarn", route: "mechanical",
+      title: "Old polyester carpet spun into new carpet yarn", stage: "pilot", route: "mechanical",
       what: "Barmag, Object Carpet and the textile institute in Augsburg melted used single-material polyester carpet and spun it into carpet yarn, without adding virgin material.",
       why: "Shows that rugs made from one material can be recycled into rugs again.",
       open: "A production-scale trial, not yet a running recycling system.", next: "Explore a trial", background: true,
@@ -496,7 +568,7 @@ window.CONTENT = {
     /* ---------- business */
     {
       stream: "business", company: "Filatex", kind: "Capacity", date: "2026-11-13", region: "Asia", mats: ["polyester"], uses: ["home", "mattress", "bedding", "sofas"],
-      title: "Indian polyester textile recycling plant nears start", route: "chemical",
+      title: "Indian polyester textile recycling plant nears start", stage: "planned", route: "chemical",
       what: "Filatex plans to start its 27,000-tonne chemical recycling plant for polyester textiles from the end of December 2026.",
       why: "Would add an Asian source of textile-based recycled polyester besides China.",
       open: "A start date from the company. No start-up had been confirmed.", next: "Request data",
@@ -512,7 +584,7 @@ window.CONTENT = {
     },
     {
       stream: "business", company: "Reju", kind: "Company", date: "2026-10-01", region: "Global", mats: ["polyester"], uses: ["home", "mattress", "bedding", "sofas"],
-      title: "Reju expects its first full-size plant around 2029", route: "chemical",
+      title: "Reju expects its first full-size plant around 2029", stage: "planned", route: "chemical",
       what: "The polyester recycler expects its first commercial plant, in the Netherlands, by the end of 2028 or in 2029. Plants in New York State and France come later.",
       why: "Large volumes of textile-based polyester from Europe are at least two years away.",
       next: "Monitor", background: true,
@@ -520,7 +592,7 @@ window.CONTENT = {
     },
     {
       stream: "business", kind: "Capacity", date: "2026-08-15", dateText: "2026", region: "Asia", mats: ["polyester"], uses: ["home", "mattress", "bedding", "sofas"],
-      title: "Chinese recycler runs 50,000-tonne polyester line", route: "chemical",
+      title: "Chinese recycler runs 50,000-tonne polyester line", stage: "running", route: "chemical",
       what: "Jiaren reports that the first line of a planned 150,000-tonne site runs at over 90% of capacity, turning polyester textiles into new raw material. It already ran a 30,000-tonne plant.",
       why: "The largest textile-to-textile polyester volume found for this page.",
       open: "Company figures from a conference abstract, not independently confirmed.", next: "Request data", background: true,
@@ -528,7 +600,7 @@ window.CONTENT = {
     },
     {
       stream: "business", kind: "Capacity", date: "2026-12-13", region: "North America", mats: ["bast"], label: "Hemp", uses: ["home", "rug", "sofas"],
-      title: "US hemp processors move to ready-to-spin fibre",
+      title: "US hemp processors move to ready-to-spin fibre", stage: "running",
       what: "IND HEMP added a line in Montana and now offers softened hemp fibre for spinners and nonwoven makers. Renaissance Fiber raised about $2.2 million (€2.0 million) for its first commercial plant in North Carolina.",
       why: "Processing is the bottleneck for textile hemp, so new lines matter more than new fields.",
       open: "The Renaissance plant was still being built. Volumes and prices are not given.", next: "Request data",
@@ -560,7 +632,7 @@ window.CONTENT = {
     },
     {
       stream: "business", company: "H&M", kind: "Company", date: "2026-12-22", region: "Global", mats: ["polyester"], uses: ["home", "mattress", "rug", "bedding", "sofas"],
-      title: "H&M ends $600 million Syre polyester deal", route: "chemical",
+      title: "H&M ends $600 million Syre polyester deal", stage: "stopped", route: "chemical",
       what: "H&M is selling its stake in the textile-to-textile recycler and ending a seven-year purchase agreement worth $600 million (€561 million). Syre dropped a planned US plant and still pursues one in Vietnam.",
       why: "Announced purchase deals are not secured supply. Check plans that count on textile-based polyester before 2030.",
       open: "The reasons given are general: differing views on strategy.", next: "Monitor",
@@ -568,7 +640,7 @@ window.CONTENT = {
     },
     {
       stream: "business", company: "On", kind: "Company", date: "2026-12-21", region: "Global", mats: ["polyester"], uses: ["home", "sofas"],
-      title: "Swiss brand On launches 90% textile-to-textile shirt", route: "chemical",
+      title: "Swiss brand On launches 90% textile-to-textile shirt", stage: "running", route: "chemical",
       what: "On's first high-volume product arrives in January 2027 with fibre from Cyclone. It also signed a multi-year deal with Loop Industries.",
       why: "More than one supplier can deliver volume, even after the Syre setback.",
       open: "Price and tonnage are not disclosed.", next: "Request data",
@@ -600,7 +672,7 @@ window.CONTENT = {
     },
     {
       stream: "business", company: "Circulose", kind: "Company", date: "2026-12-14", region: "Europe", mats: ["cotton", "mmcf"], uses: ["home"],
-      title: "Circulose turns cotton-rich waste into viscose pulp", route: "chemical",
+      title: "Circulose turns cotton-rich waste into viscose pulp", stage: "running", route: "chemical",
       what: "The European Commission profiled the Swedish company, which removes dyes and polyester from cotton-rich textiles and sells the rest as pulp for new fibres.",
       why: "A route to recycled content in viscose bed linen and curtains.",
       open: "Recyclers still struggle to compete with cheap virgin cotton.", next: "Request data",
@@ -866,7 +938,7 @@ window.CONTENT = {
     },
     {
       stream: "business", company: "Carbios and Wankai", kind: "Capacity", date: "2026-11-26", region: "Asia", mats: ["polyester"], uses: ["home", "mattress", "bedding", "sofas"],
-      title: "Plan for Chinese enzyme recycling plant dropped", route: "chemical",
+      title: "Plan for Chinese enzyme recycling plant dropped", stage: "stopped", route: "chemical",
       what: "Carbios and the Chinese polyester producer Wankai ended their partnership. It was to build China's first industrial plant that recycles polyester with enzymes. Wankai wants to focus on new polyester.",
       why: "Another large recycling plan is gone. Enzyme recycling at scale moves further away.",
       open: "Read in the trade press, which cites a Carbios statement.",
@@ -884,7 +956,7 @@ window.CONTENT = {
     },
     {
       stream: "business", company: "PureCycle", kind: "Supply deal", date: "2026-11-16", region: "North America", mats: ["pp"], uses: ["rug", "sofas"],
-      title: "PureCycle secures old polypropylene for three years", route: "chemical",
+      title: "PureCycle secures old polypropylene for three years", stage: "running", route: "chemical",
       what: "The US recycler signed a three-year contract with waste company WM for about 2 million pounds of polypropylene bales a month, roughly 11,000 tonnes a year.",
       why: "Steady supply of waste is a condition for recycled polypropylene of high purity.",
       open: "The sources are mainly packaging. Use in carpet yarn was not mentioned.",
@@ -918,7 +990,7 @@ window.CONTENT = {
     },
     {
       stream: "business", company: "KPX Chemical", kind: "Capacity", date: "2026-07-06", region: "Asia", mats: ["foam"], uses: ["mattress", "sofas"],
-      title: "South Korean firm plans foam recycling plant", route: "chemical",
+      title: "South Korean firm plans foam recycling plant", stage: "planned", route: "chemical",
       what: "KPX Chemical will turn soft foam scrap into recycled polyol with technology from the German company H&S. Operations are planned from June 2027. The company says it can replace up to 30% of new polyol.",
       why: "Would be the first use of this German technology in Asia.",
       open: "All figures come from the company.",
@@ -993,7 +1065,7 @@ window.CONTENT = {
     },
     {
       stream: "innovation", kind: "Pilot project", date: "2026-11-23", region: "North America", mats: ["polyester", "cotton"], uses: ["home"],
-      title: "Automatic sorting for old textiles in North Carolina", route: "general",
+      title: "Automatic sorting for old textiles in North Carolina", stage: "planned", route: "general",
       what: "New machines will identify the fibre mix and colour of used textiles with infrared light. They should start in early 2027 and could sort up to 16 million kg a year.",
       why: "Sorting by fibre is the step that textile recycling still lacks.",
       open: "The volume is the maximum capacity, not a plan.",
@@ -1002,7 +1074,7 @@ window.CONTENT = {
     },
     {
       stream: "innovation", kind: "Product launch", date: "2026-11-19", region: "North America", mats: ["cotton"], uses: ["home"],
-      title: "Recycled long-staple cotton with proof of origin", route: "mechanical",
+      title: "Recycled long-staple cotton with proof of origin", stage: "planned", route: "mechanical",
       what: "Recycler Recover and the US cotton organisation Supima will turn Pima cotton waste into fibre that can be traced with digital and laboratory methods.",
       why: "Longer fibres could allow finer yarns with recycled cotton.",
       open: "It is made for clothing first. Yarn data were not published.",
@@ -1011,7 +1083,7 @@ window.CONTENT = {
     },
     {
       stream: "innovation", kind: "Pilot project", date: "2026-11-18", region: "Asia", mats: ["polyester"], uses: ["home"],
-      title: "Korean city turns old banners into textiles", route: "chemical",
+      title: "Korean city turns old banners into textiles", stage: "pilot", route: "chemical",
       what: "SK Chemicals and the city of Seogwipo will break used polyester banners down chemically and make new banners, clothing and uniforms from them. Trials started in November.",
       why: "A clean, known source of polyester textile waste makes chemical recycling easier.",
       open: "No volumes were given.",
