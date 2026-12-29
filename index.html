@@ -32,8 +32,12 @@ header h1{font-size:clamp(28px,3.4vw,40px);max-width:none;white-space:nowrap;ove
 fieldset{border:0;margin:0;padding:0}legend{padding:0;font-weight:650;margin-bottom:8px}
 .pick{display:flex;flex-wrap:wrap;gap:8px}
 .pick button{color:#fff;border-color:#7c88bd;flex:1 1 auto;max-width:100%;text-align:center;line-height:1.2}
-/* rows of equal length: two rows in columns when there is room, otherwise every row is stretched to the full width */
-@media(min-width:1180px){.pick{display:grid;grid-template-columns:repeat(5,auto)}#uses{grid-template-columns:repeat(3,auto)}.pick button{padding-inline:10px;white-space:nowrap}}
+/* rows of equal length and never one button alone: fixed groups when narrow, columns when there is room */
+fieldset{container-type:inline-size}.pick{flex-direction:column}.row{display:flex;flex-wrap:wrap;gap:inherit}.pick button{padding-inline:8px;white-space:nowrap}
+@container (min-width:530px){#mats{display:grid;grid-template-columns:repeat(5,auto)}#mats .row{display:contents}}
+@container (max-width:314px){#uses{display:grid;grid-template-columns:repeat(2,auto)}#uses .row{display:contents}#uses button{font-size:14px;padding-inline:4px}}
+@container (min-width:366px){#uses{display:grid;grid-template-columns:repeat(3,auto)}#uses .row{display:contents}}
+@container (min-width:640px){#uses{grid-template-columns:repeat(6,auto)}}
 .pick button:hover{border-color:#fff}
 .pick button[aria-pressed=true]{background:#fff;color:#1b2142;border-color:#fff}
 .pick button:disabled{opacity:.38;cursor:not-allowed;border-color:#5a669c}
@@ -134,7 +138,7 @@ h2.sub{font-size:22px;margin-top:44px}
 footer{border-top:1px solid var(--line);padding-block:26px 44px;font-size:14px;color:var(--soft)}
 footer p{max-width:80ch}
 @media(max-width:860px){
- .ways{grid-template-columns:minmax(0,1fr);gap:16px}.pick{gap:6px}.pick button{padding:0 10px;min-height:42px}
+ .ways{grid-template-columns:minmax(0,1fr);gap:16px}.pick{gap:6px}.pick button{padding:0 8px;min-height:42px}
  .now2{grid-template-columns:minmax(0,1fr)}.rec{grid-template-columns:minmax(0,1fr)}.rec.th{display:none}.rt{display:block;font-size:14px;color:var(--soft)}
  .list{grid-template-columns:minmax(0,1fr)}#copy{display:none}
  .tabs{flex:1;justify-content:space-between;gap:0;margin-inline:-6px}.tabs button,.tabs button:first-child{font-size:clamp(11.5px,3.25vw,15px);padding:4px 2px 0;margin:0}.tabs span{display:block;margin:0;font-size:13px;line-height:1.1}
@@ -300,8 +304,9 @@ function head(){
   const nx=lawList().find(l=>rank(l)===0&&!l.dateText&&!(ms.length&&l.noDeadline&&ms.every(m=>l.noDeadline.includes(m.id))));
   const ne=evList()[0];
   $('next').innerHTML=(nx?`<span>Next legal date: ${esc(fmt(nx.date))}, <button type="button" id="goLaw">${esc(nx.title)}</button></span>`:'')+(ne?`<span>Next event: ${esc(ne.dateText)}, <button type="button" id="goEv">${esc(ne.title)}</button></span>`:'');
-  $('mats').innerHTML=chip('mat','all','All',!v.mat.size)+C.materials.map(x=>chip('mat',x.id,short(x),v.mat.has(x.id),!matOk(x.id),x.name)).join('');
-  $('uses').innerHTML=chip('use','all','All',!v.use.size)+Object.entries(C.uses).map(([k,n])=>chip('use',k,n,v.use.has(k),!useOk(k))).join('');
+  const inRows=(l,...n)=>n.map(k=>`<div class="row">${l.splice(0,k).join('')}</div>`).join('')+l.join('');
+  $('mats').innerHTML=inRows([chip('mat','all','All',!v.mat.size),...C.materials.map(x=>chip('mat',x.id,short(x),v.mat.has(x.id),!matOk(x.id),x.name))],4,3,3);
+  $('uses').innerHTML=inRows([chip('use','all','All',!v.use.size),...Object.entries(C.uses).map(([k,n])=>chip('use',k,n,v.use.has(k),!useOk(k)))],4,2);
   const count={innovation:newsList('innovation').length,market:newsList('market').length,companies:newsList('companies').length,recycled:recList().length,laws:lawList().length};
   for(const b of $('tabs').children){const c=String(count[b.dataset.t]??''),e=b.lastElementChild;if(e.textContent!==c)e.textContent=c}
   $('recTitle').textContent=ms.length||us.length?`Recycling: ${low(t)}`:'Recycling';
