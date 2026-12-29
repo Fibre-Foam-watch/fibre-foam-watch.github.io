@@ -155,9 +155,9 @@ window.CONTENT = {
   sourcing: [
     {
       id: "polyester", next: "2027-01-25", name: "Polyester", uses: ["home", "mattress", "rug", "bedding", "sofas"],
-      volume: "82.5 million t of fibre", measure: "Share of production",
-      from: { vol: ["Textile Exchange, 2025", ["Textile Exchange 2026"]], bar: ["ITMF via Fashionating World, 2024", ["ITMF figures, Fashionating World"]] },
-      shares: [["China", 65]], leadLabel: "China, over 65%",
+      volume: "82.5 million t of fibre", measure: "Share of polyester capacity for all uses, estimate",
+      from: { vol: ["Textile Exchange, 2025", ["Textile Exchange 2026"]], bar: ["Polyestertime, May 2026", ["Polyestertime"]] },
+      shares: [["China", 62.5, "60–65%"], ["India", 7.5, "7–8%"], ["Vietnam, Indonesia, Thailand", 6.5, "6–7%"], ["Türkiye", 3.5, "3–4%"], ["EU", 2.5, "2–3%"], ["USA", 2.5, "2–3%"]], leadLabel: "China, 60–65%",
       concentration: "High", supply: "Ample", supplyNote: "Plenty of virgin fibre. Textile-to-textile recycled fibre is scarce.",
       made: "China leads by far. India follows with about 7–8% of world capacity, Vietnam, Indonesia and Thailand together with 6–7%, and Türkiye with 3–4%.",
       processed: "Yarn and fabric are made in the same countries. In 2024, 95% of new polyester fibre and filament equipment went to China.",

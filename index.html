@@ -74,8 +74,11 @@ summary h3::after{content:"+";color:var(--soft);font-weight:400;margin-inline-st
 details[open] summary h3::after{content:"–"}
 .small{font-size:14px;line-height:1.4;color:var(--soft)}
 .track{display:flex;height:36px;background:var(--panel);border-radius:3px;overflow:hidden}
-.seg{display:flex;align-items:center;padding-inline:9px;font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;color:#fff;background:#4a5699;border-inline-end:2px solid var(--bg)}
-.seg:nth-child(n+3){background:#6470b0}.seg:nth-child(n+5){background:#8d97c9}.seg.cn{background:var(--gold-fill);color:#1b1d2e}
+.seg{display:flex;align-items:center;padding-inline:9px;font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;color:var(--t);background:var(--c);border-inline-end:2px solid var(--bg)}
+/* one colour per region, the same in every bar */
+.cn{--c:var(--gold-fill);--t:#1b1d2e}.as{--c:light-dark(#6389dc,#6f93e6);--t:#14162a}.eu{--c:light-dark(#a3dcf5,#a6e0f7);--t:#14162a}.na{--c:light-dark(#23398b,#3451b8);--t:#fff}.ot{--c:#7f7667;--t:#fff}
+.seg.rw{flex:1;background:none;color:var(--soft);border:0;font-weight:500}
+.key{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:12px;font-size:14px;color:var(--soft)}.key i{display:inline-block;width:13px;height:13px;border-radius:3px;margin-inline-end:7px;vertical-align:-1px;background:var(--c)}.key .rw{background:var(--panel);box-shadow:inset 0 0 0 1px var(--soft)}
 .seg.bare{padding:0}
 .supply b{display:block}
 .facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 32px;padding:6px 0 24px}
@@ -173,7 +176,8 @@ footer p{max-width:80ch}
   <div class="evs" id="evs"></div>
   <div id="ov"></div>
   <h2 class="sub" id="srcTitle"></h2>
-  <p class="lead" style="margin-top:8px">Each bar shows the largest producers, with China in gold. What is measured differs and is stated under each bar. Open a row for processing countries, supply limits and data quality.</p>
+  <p class="lead" style="margin-top:8px">Each bar shows the largest producers, coloured by region. What is measured differs and is stated under each bar. Open a row for processing countries, supply limits and data quality.</p>
+  <p class="key"><span><i class="cn"></i>China</span><span><i class="as"></i>Rest of Asia</span><span><i class="eu"></i>Europe</span><span><i class="na"></i>North America</span><span><i class="ot"></i>South America and Oceania</span><span><i class="rw"></i>RoW = rest of world</span></p>
   <div class="rows" id="rows"></div>
 </div></section>
 
@@ -215,7 +219,7 @@ footer p{max-width:80ch}
 <p style="margin-top:10px">Amounts in other currencies are converted to euro with the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener">European Central Bank reference rate</a> of the day of the price or news.</p>
 <p style="margin-top:10px">Drafted with AI and checked before publishing. © 2026 Fibre Foam watch. All rights reserved. Independent page, not connected to any company or organisation named on it.</p></div></footer>
 
-<script src="content.js?v=f9d80a25"></script>
+<script src="content.js?v=9029f24b"></script>
 <script>
 {
 const C=window.CONTENT,$=id=>document.getElementById(id);
@@ -374,11 +378,14 @@ $('ov').addEventListener('click',e=>{
   if(b.dataset.mat){v.mat.clear();v.mat.add(b.dataset.mat);draw();scrollTo({top:0,behavior:'instant'})}
   else{kind='all';step='all';news();tab(b.dataset.go);const h=[...document.querySelectorAll('#'+b.dataset.go+' h3')].find(x=>x.textContent===b.dataset.title);if(h){const d=h.closest('details');if(d){d.open=true;showRest(d)}h.scrollIntoView({block:'center'})}}
 });
+const REGION={China:'cn'};for(const [k,l] of Object.entries({as:'India,Pakistan,Bangladesh,Uzbekistan,Türkiye,North Korea,Rest of Asia,Vietnam, Indonesia, Thailand'.split(/,(?! )/),eu:['Western Europe','Europe','EU','France','Netherlands'],na:['USA','North America'],ot:['Brazil','Argentina','Australia','New Zealand']}))for(const c of l)REGION[c]=k;
+const pct=([,p,t])=>t||Math.round(p)+'%';   /* a share can have its own text, such as 60–65% */
 function sourcing(){
   const list=srcRows();
   $('rows').innerHTML=list.map(m=>{
-    const segs=m.shares.map(([c,p],i)=>{const lab=i===0?m.leadLabel:`${c} ${Math.round(p)}%`;
-      return `<span class="seg${c==='China'?' cn':''}" data-full="${esc(lab)}" data-c="${esc(c)}" style="width:${p}%" title="${esc(c)} ${p}%">${esc(lab)}</span>`}).join('');
+    const rest=100-m.shares.reduce((a,x)=>a+x[1],0),exact=/^[^\d,]+ \d+%$/.test(m.leadLabel),row=exact?`RoW ${Math.round(rest)}%`:'RoW';
+    const segs=m.shares.map((x,i)=>{const [c,p]=x,lab=i===0?m.leadLabel:`${c} ${pct(x)}`;if(!REGION[c])console.error('No region for',c);
+      return `<span class="seg ${REGION[c]||'ot'}" data-full="${esc(lab)}" data-c="${esc(c)}" style="width:${p}%" title="${esc(i===0?m.leadLabel:lab)}">${esc(lab)}</span>`}).join('')+(rest>.5?`<span class="seg rw" data-full="${row}" data-c="RoW" title="Rest of world${exact?` ${Math.round(rest)}%`:': the source gives no more countries'}">${row}</span>`:'');
     return `<details id="m-${m.id}"${list.length===1?' open':''}><summary>
       <div><h3>${esc(m.name)}</h3><div class="small">${esc(m.volume)}</div>${cite(m.src,...m.from.vol)}</div>
       <div class="mid"><div class="track">${segs}</div><div class="small">${esc(m.measure)}</div>${cite(m.src,...m.from.bar)}</div>
@@ -387,7 +394,7 @@ function sourcing(){
       <div><dt>Grown or made in</dt><dd>${esc(m.made)}</dd></div>
       <div><dt>Processed in</dt><dd>${esc(m.processed)}</dd></div>
       <div><dt>What limits supply</dt><dd>${esc(m.limits)}</dd></div>
-      <div><dt>Dependence on few countries: ${esc(low(m.concentration))}</dt><dd>${m.shares.length>1?esc(m.shares.map(([c,p])=>`${c} ${Math.round(p)}%`).join(', '))+'.':'Only the leading country has a usable figure.'}</dd></div>
+      <div><dt>Dependence on few countries: ${esc(low(m.concentration))}</dt><dd>${m.shares.length>1?esc(m.shares.map(x=>`${x[0]} ${pct(x)}`).join(', '))+'.':'Only the leading country has a usable figure.'}</dd></div>
       <div><dt>Data quality: ${esc(low(m.quality))}</dt><dd>${esc(m.qualityNote)}</dd></div>
       <div><dt>Used in</dt><dd>${esc(useText(m.uses))}</dd></div>
       <div>${links(m.src)}</div></dl></details>`}).join('');
