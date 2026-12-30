@@ -4,7 +4,7 @@
    check:  "official" = read in the official text or on the authority's own page
            "secondary" = taken from trade press, a law firm or an industry body */
 window.CONTENT = {
-  updated: "2026-12-29",
+  updated: "2026-12-30",
   first: "2026-12-29",   /* date of the first issue: nothing is marked "New" in it */
 
   uses: { home: "Home textiles", mattress: "Mattresses", rug: "Rugs", bedding: "Duvets and pillows", sofas: "Sofas and armchairs" },
@@ -41,7 +41,7 @@ window.CONTENT = {
       raw: "Polyester is made from about 73% PTA and 27% MEG by weight, both mostly from oil. In China, part of the MEG is made from coal.",
       watch: ["Whether the new recycling plant in India starts as planned", "Duty reviews in Indonesia, which change the cost by country of origin", "EU ecodesign rules for textiles: consultation open until 9 March 2027"],
       src: [["ITMF figures, Fashionating World", "https://www.fashionatingworld.com/new1-2/the-polyester-pipeline-why-the-world-still-weaves-through-china"], ["Textile Exchange", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["CEIC, Zhengzhou exchange", "https://www.ceicdata.com/en/china/zhengzhou-commodity-exchange-commodity-futures-settlement-price-daily/cn-settlement-price-zce-polyester-staple-fiber-1st-month"], ["Polyestertime", "https://www.polyestertime.com/polyester-staple-fiber-price-surge/"]] },
-    { mat: "foam", checked: "2026-12-29", status: "Ample, weak demand in Europe",
+    { mat: "foam", checked: "2026-12-29", status: "Ample, but deliveries disrupted in Europe",
       facts: [
         ["Production, Asia-Pacific", "About 2.7 million t", "Up slightly in a year", "IAL Consultants 2026, data for 2025", { t: "year", next: "2027-07-05", by: ["IAL Consultants, Asia"], note: "Our calculation from their totals and shares" }],
         ["Production, Europe, Middle East, Africa", "2 million t", "Flat", "IAL Consultants 2026, data for 2025", { t: "year", next: "2027-07-05", by: ["IAL Consultants"] }],
@@ -50,10 +50,10 @@ window.CONTENT = {
         ["Price of propylene oxide, China", "9,600 yuan per tonne (€1.35 per kg)", "Down 3% since 24 December", "SunSirs, 29 Dec 2026", { t: "price", at: "2026-12-29", by: ["SunSirs on propylene oxide"], note: "Main raw material for the polyols in foam" }],
         ["Key chemical TDI", "China, about 55%", "High dependence", "PUdaily, April 2026", { t: "year", next: "2027-07-05", by: ["PUdaily"], note: "Share of world capacity" }],
         ["Recycled share", "No figure", "Unknown", "", { t: "year", next: "2027-07-05", note: "No global data found" }]],
-      now: "Flexible polyurethane foam is made close to where it is used, so there is no single world market for it. The chemicals behind it are global, and more than half of the capacity is in China. Demand in Europe is weak, while Asia grows. Recycled polyol from old mattresses is available from a few suppliers.",
+      now: "Flexible polyurethane foam is made close to where it is used, so there is no single world market for it. The chemicals behind it are global, and more than half of the capacity is in China. Demand in Europe is weak, yet some polyol deliveries are uncertain: the low Rhine held up supply from Germany in August, and Covestro expects delays from France from early January 2027. Recycled polyol is available from a few suppliers.",
       raw: "Typical foam is made from about 60–70% polyols and 25–35% TDI by weight, plus a little water and additives. The shares change with density and firmness. Memory foam often uses MDI instead of TDI.",
-      watch: ["Possible EU duties on mattresses from China and Türkiye in 2027", "California's ban on fibreglass in mattresses and furniture from 1 January 2027", "The UK decision on replacing the open-flame test", "Share of recycled polyol that suppliers can offer without losing durability"],
-      src: [["SunSirs on TDI (in Chinese)", "https://tdi.100ppi.com/kx/"], ["SunSirs on propylene oxide", "https://www.sunsirs.com/uk/prodetail-438.html"], ["IAL Consultants, Asia", "https://news.ialconsultants.com/post/asia-pacific-s-growing-polyurethane-production-china-at-the-forefront"], ["PU Magazine", "https://www.pu-magazine.com/pu/news/meldungen/20250630_IAL.php"], ["IAL Consultants", "https://news.ialconsultants.com/post/the-evolving-landscape-of-rigid-and-flexible-polyurethane-foams-in-emea"], ["PUdaily", "https://www.pudaily.com/news/64354/the-global-south-pivot-decoding-chinas-pu-export-surge"]] },
+      watch: ["How long polyol deliveries from Covestro in France are disrupted", "Possible EU duties on mattresses from China and Türkiye in 2027", "California's ban on fibreglass in mattresses and furniture from 1 January 2027", "The UK decision on replacing the open-flame test", "Share of recycled polyol that suppliers can offer without losing durability"],
+      src: [["SunSirs on TDI (in Chinese)", "https://tdi.100ppi.com/kx/"], ["SunSirs on propylene oxide", "https://www.sunsirs.com/uk/prodetail-438.html"], ["IAL Consultants, Asia", "https://news.ialconsultants.com/post/asia-pacific-s-growing-polyurethane-production-china-at-the-forefront"], ["PU Magazine", "https://www.pu-magazine.com/pu/news/meldungen/20250630_IAL.php"], ["IAL Consultants", "https://news.ialconsultants.com/post/the-evolving-landscape-of-rigid-and-flexible-polyurethane-foams-in-emea"], ["PUdaily", "https://www.pudaily.com/news/64354/the-global-south-pivot-decoding-chinas-pu-export-surge"], ["PUdaily on the Rhine", "https://www.pudaily.com/news/66210/falling-rhine-water-levels-prompt-covestro-to-declare-force-majeure-on-polyether"], ["Everchem on Covestro", "https://everchem.com/covestro-force-majeure-in-europe/"]] },
     { mat: "cotton", checked: "2026-12-29", status: "Tightening, prices up",
       facts: [
         ["World crop 2026/27", "25.2 million t", "Down 5% in a year", "USDA forecast, 10 Dec 2026", { t: "forecast", at: "2026-12-10", next: "2027-01-18", by: ["USDA"] }],
@@ -73,10 +73,10 @@ window.CONTENT = {
         ["China's polymer capacity", "49.2 million t", "Up 71% since 2020", "Rhodium Group 2026, data for 2025", { t: "year", next: "2027-07-05", by: ["Rhodium Group"] }],
         ["Recycled share", "0.4%", "Very low", "Textile Exchange 2026, data for 2025", { t: "year", next: "2027-10-15", by: ["Textile Exchange 2026"] }]],
       chart: { title: "World fibre production, million t", data: [["2021", 3], ["2022", 3.1], ["2023", 3.1], ["2024", 3.2], ["2025", 3.3]] },
-      now: "There is more than enough capacity, above all in China, yet the price is about 39% higher than a year ago, because the closure of the Strait of Hormuz in March made raw material expensive. It eased by about 3% in December. For rugs, China and Türkiye supply most machine-made carpets. Almost no recycled material goes into fibre.",
+      now: "There is more than enough capacity, above all in China, yet the price is about 39% higher than a year ago, because the closure of the Strait of Hormuz in March made raw material expensive. It eased by about 3% in December. In Europe the low Rhine and a strike in France disrupted deliveries in autumn 2026. For rugs, China and Türkiye supply most machine-made carpets. Almost no recycled material goes into fibre.",
       raw: "Polypropylene fibre is made almost 100% from propylene, a gas that comes mostly from oil refining and petrochemical plants. Colour and additives make up the small rest.",
-      watch: ["Whether prices keep easing in early 2027", "Plant closures in Japan, Southeast Asia and Europe", "US duties on rugs, which differ by country"],
-      src: [["Trading Economics", "https://tradingeconomics.com/commodity/polypropylene"], ["Rhodium Group", "https://rhg.com/wp-content/uploads/2026/11/Chinas-Chemicals-Capacity-Buildout.pdf"], ["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"]] },
+      watch: ["Whether prices keep easing in early 2027", "Whether plants in Germany and France deliver normally again", "Plant closures in Japan, Southeast Asia and Europe", "US duties on rugs, which differ by country"],
+      src: [["Trading Economics", "https://tradingeconomics.com/commodity/polypropylene"], ["Rhodium Group", "https://rhg.com/wp-content/uploads/2026/11/Chinas-Chemicals-Capacity-Buildout.pdf"], ["Textile Exchange 2026", "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"], ["Bioplastics News", "https://bioplasticsnews.com/2026/11/25/force-majeure-who-declared-who-recovered-who-remains-affected/"], ["Bioplastics News on the strike", "https://bioplasticsnews.com/2026/12/01/strike-shuts-down-french-petrochemical-complex/"]] },
     { mat: "synth", checked: "2026-12-29", status: "Ample, mostly for rugs and stretch covers",
       facts: [
         ["Polyamide, world production", "7.3 million t", "Up 4% in a year", "Textile Exchange 2026, data for 2025", { t: "year", next: "2027-10-15", by: ["Textile Exchange 2026"] }],
@@ -328,10 +328,55 @@ window.CONTENT = {
   /* the two groups under Companies. brands = sells to consumers: own shops, or a name consumers know. producers = makes materials or products for other companies. A company that does both stands in both lists */
   companyGroups: {
     brands: ["A.H. Beard", "DFS", "Dunelm", "H&M", "H&M HOME", "Healthcare (MLILY)", "JYSK", "Kuka Home", "La-Z-Boy", "Luolai", "Maisons du Monde", "Man Wah", "Natuzzi", "On", "Pacific Lifestyle", "Romo and Jacaranda", "Sleemon (Xilinmen)", "Somnigroup", "Wayfair", "XXXLutz and Porta"],
-    producers: ["Aquafil", "Belysse", "Bonaudo and Siva", "Bremworth", "Carbios and Wankai", "Circulose", "Epoch Biodesign", "Filatex", "Gruber Polstermöbel", "Healthcare (MLILY)", "Hilding Anders", "Huaying", "Hyosung", "Igers", "KPX Chemical", "Kuka Home", "Lenzing", "Loop and Ester Industries", "Man Wah", "Nau Verde", "Next-Gen Leather", "Oriental Weavers", "Pacific Lifestyle", "Polipol", "PureCycle", "Purtiso", "Ravel", "Reju", "Romo and Jacaranda", "Somnigroup", "Spinnova", "Syntetica", "Tarkett", "Trident", "Victoria and Balta", "Welspun", "Westbridge"]
+    producers: ["Aquafil", "Belysse", "Bonaudo and Siva", "Braskem", "Bremworth", "Carbios and Wankai", "Circulose", "Covestro", "Epoch Biodesign", "Filatex", "Gruber Polstermöbel", "Healthcare (MLILY)", "Hilding Anders", "Huaying", "Hyosung", "Igers", "KPX Chemical", "Kuka Home", "Lenzing", "Loop and Ester Industries", "Man Wah", "Nau Verde", "Next-Gen Leather", "Oriental Weavers", "Pacific Lifestyle", "Polipol", "PureCycle", "Purtiso", "Ravel", "Reju", "Romo and Jacaranda", "Somnigroup", "Spinnova", "Syntetica", "Tarkett", "Trident", "Velogy", "Victoria and Balta", "Welspun", "Westbridge"]
   },
 
   news: [
+    {
+      stream: "business", kind: "Supply", company: "Covestro", date: "2026-12-23", region: "Europe", mats: ["foam"], uses: ["mattress", "bedding", "sofas"],
+      title: "Covestro warns of late polyol deliveries from France",
+      what: "Covestro has declared force majeure on some polyether polyols from Fos-sur-Mer, which means it cannot guarantee deliveries. The supply of a raw material was disrupted. From early January 2027 it expects considerable delays, smaller volumes and interruptions.",
+      why: "Polyols are the main raw material of foam. It is worth asking foam producers in Europe now whether they are affected.",
+      open: "How long it lasts, how much is missing and which products are affected is not public. Trade press reports it from a letter to customers.",
+      next: "Request data", added: "2026-12-30",
+      src: [["Everchem, 27 December", "https://everchem.com/covestro-force-majeure-in-europe/"]]
+    },
+    {
+      stream: "business", kind: "Supply", company: "Velogy", date: "2026-12-18", region: "Europe", mats: ["pp"], uses: ["mattress", "rug", "sofas"],
+      title: "Month-long strike stopped French polypropylene plant",
+      what: "Workers at Velogy in Berre-l'Étang, until May part of LyondellBasell, went on strike on 19 November, and the units were shut down in late November. The site can make 300,000 tonnes of polypropylene a year. On 18 December an agreement was reported, with work to resume that evening.",
+      why: "Polypropylene from this site was missing in Europe while deliveries from Germany were uncertain too.",
+      open: "No report was found that production is running again. The trade press has seen a letter that declares force majeure to customers from 19 November.",
+      next: "Monitor", added: "2026-12-30",
+      src: [["Maritima, 18 December (in French)", "https://maritima.fr/actualites/economie/berre-letang/17571/berre-letang-sortie-de-crise-et-fin-de-la-greve-sur-le-site-petrochimique-velogy"], ["Bioplastics News, 1 December", "https://bioplasticsnews.com/2026/12/01/strike-shuts-down-french-petrochemical-complex/"], ["KunststoffWeb (in German)", "https://www.kunststoffweb.de/branchen-news/velogy_streik_legt_standort_berre-l_etang_in_frankreich_lahm_t261576"]]
+    },
+    {
+      stream: "business", kind: "Supply", company: "Braskem", date: "2026-10-13", region: "Europe", mats: ["pp"], uses: ["mattress", "rug", "sofas"],
+      title: "Braskem warns of delayed polypropylene deliveries in Europe",
+      what: "Braskem declared force majeure on polypropylene in Europe from 13 October, because the low Rhine held up raw materials for its German plants. It planned to fulfil confirmed orders, but possibly late and not in full. The plants in Cologne and Schkopau can make 620,000 tonnes a year together.",
+      why: "Polypropylene is used in rugs and in nonwovens for mattresses and sofas.",
+      open: "No end had been announced by late November. The reports do not say whether grades for fibre are affected.",
+      next: "Monitor", added: "2026-12-30",
+      src: [["PlasInsight, 18 October", "https://plasinsight.com/article/4087/EN"], ["Bioplastics News, 25 November", "https://bioplasticsnews.com/2026/11/25/force-majeure-who-declared-who-recovered-who-remains-affected/"]]
+    },
+    {
+      stream: "business", kind: "Supply risk", date: "2026-10-01", region: "Europe", mats: ["foam", "pp"], uses: ["mattress", "rug", "bedding", "sofas"],
+      title: "Record low Rhine disrupts chemical transport in Europe",
+      what: "At Kaub in Germany, the river's shallowest point, the water fell in August to its lowest level since records began in 1880, and lower still on 1 October. Most tankers could not pass. Covestro and Braskem said they could not guarantee some deliveries of foam chemicals and polypropylene.",
+      why: "Raw materials for foam and polypropylene reach some German plants by river, so low water can delay orders.",
+      open: "The level was back at 160 cm on 30 December, below the average of 208 cm. On 9 December it was only 75 cm, under the low-water mark of 77 cm.",
+      next: "Monitor", added: "2026-12-30",
+      src: [["Insurance Journal, August", "https://www.insurancejournal.com/news/international/2026/08/12/881099.htm"], ["Hellenic Shipping News, October", "https://www.hellenicshippingnews.com/rhine-water-levels-fall-to-new-record-low-stalling-fuel-logistics/"], ["German waterways authority, level at Kaub", "https://www.elwis.de/DE/dynamisch/Wasserstaende/Pegeleinzeln:KAUB"], ["Wetter.net, December (in German)", "https://www.wetter.net/wetter-news/niedrigwasser-am-rhein-regen-und-tauwetter-helfen-den-frachtern"]]
+    },
+    {
+      stream: "business", kind: "Supply", company: "Covestro", date: "2026-08-07", region: "Europe", mats: ["foam"], uses: ["mattress", "bedding", "sofas"],
+      title: "Low Rhine cuts Covestro's polyol deliveries from Germany",
+      what: "On 7 August Covestro declared force majeure on some polyether polyols from Dormagen. Propylene oxide, a key raw material, reaches the site only by ship, and the river was too low. Other plants could not fully replace the missing volume.",
+      why: "Polyols are the main raw material of foam for mattresses and sofas.",
+      open: "No report was found that the restriction has ended.",
+      next: "Monitor", added: "2026-12-30",
+      src: [["PUdaily, 8 August", "https://www.pudaily.com/news/66210/falling-rhine-water-levels-prompt-covestro-to-declare-force-majeure-on-polyether"], ["Ecotextile News, August", "https://www.ecotextile.com/2026081964978/radar/rhine-disruption-raises-pu-textile-risks/"]]
+    },
     {
       stream: "innovation", review: true, kind: "Review article", date: "2026-10-14", mats: ["synth"], uses: ["home", "rug"], label: "Polyamide",
       title: "Natural dyes on polyamide are not automatically greener", access: "free",
@@ -523,13 +568,13 @@ window.CONTENT = {
       src: [["Textile Research Journal", "https://doi.org/10.1177/00405175231210239"]]
     },
     {
-      stream: "business", kind: "Prices", date: "2026-12-29", region: "Global", mats: ["polyester", "pp", "foam", "synth"], uses: ["home", "mattress", "rug", "bedding", "sofas"],
+      stream: "business", kind: "Prices", date: "2026-12-29", fx: ["2026-11-13", "2026-12-29"], region: "Global", mats: ["polyester", "pp", "foam", "synth"], uses: ["home", "mattress", "rug", "bedding", "sofas"],
       title: "Hormuz crisis keeps raw material costs unstable",
-      what: "The Strait of Hormuz, a main route for oil and chemicals, was closed in March because of the war with Iran. Polypropylene rose 24% that month. After new tanker attacks in December, oil is back at about $91 (€85) per barrel.",
+      what: "The Strait of Hormuz, a main route for oil and chemicals, was closed in March because of the war with Iran. Polypropylene rose 24% that month. Oil averaged $96 (€87) a barrel in November, far less than in October, and cost about $91 (€85) in late December. Attacks on ships keep it unstable.",
       why: "Polyester, polypropylene, polyamide and foam all start from oil, so quotes may change quickly.",
       open: "Each material reacts differently, and too much capacity in China holds prices down.",
       next: "Monitor", added: "2026-12-29",
-      src: [["Polyestertime, 29 December", "https://www.polyestertime.com/oil-prices-us-iran-war-3/"], ["Manufacturing Dive, March", "https://www.manufacturingdive.com/news/manufacturers-brace-price-increases-strait-of-hormuz-closure-oil-petrochemicals/815661/"], ["Textiles Resources, June", "https://www.textilesresources.com/news/crude-linked-cost-surge-reshaping-polyester-staple-fibre-pricing-across-asia/"]]
+      src: [["Polyestertime, 29 December", "https://www.polyestertime.com/oil-prices-us-iran-war-3/"], ["US energy agency EIA via Oil & Gas Journal, 8 December", "https://www.ogj.com/general-interest/economics-markets/news/55423792/eia-brent-to-average-85-bbl-in-2027-as-global-oil-inventories-build"], ["Manufacturing Dive, March", "https://www.manufacturingdive.com/news/manufacturers-brace-price-increases-strait-of-hormuz-closure-oil-petrochemicals/815661/"], ["Textiles Resources, June", "https://www.textilesresources.com/news/crude-linked-cost-surge-reshaping-polyester-staple-fibre-pricing-across-asia/"]]
     },
     {
       stream: "business", kind: "Trade", date: "2026-12-17", region: "Global", mats: "all", uses: ["home", "mattress", "rug", "bedding", "sofas"],

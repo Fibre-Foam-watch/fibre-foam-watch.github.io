@@ -230,7 +230,7 @@ footer p{max-width:80ch}
 <p style="margin-top:10px">Amounts in other currencies are converted to euro with the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener">European Central Bank reference rate</a> of the day of the price or news.</p>
 <p style="margin-top:10px">Drafted with AI and checked before publishing. © 2026 Fibre Foam watch. All rights reserved. Independent page, not connected to any company or organisation named on it.</p></div></footer>
 
-<script src="content.js?v=1ccd9d84"></script>
+<script src="content.js?v=8cb55d67"></script>
 <script>
 {
 const C=window.CONTENT,$=id=>document.getElementById(id);
@@ -331,7 +331,7 @@ const mark=n=>fresh(n)?'<span class="new">New</span> ':changed(n)?'<span class="
 /* what the latest update brought, on top of the Overview: news and laws for the chosen materials and categories */
 let allNew=false;
 function latest(){
-  const l=[...C.news.filter(n=>fresh(n)&&hit(n)).sort((a,b)=>day(b.date)-day(a.date)).map(n=>({t:n.title,g:homeTab(n),s:[matNames(n),n.review?'Review article':TABS[homeTab(n)]],m:''})),...lawList().filter(n=>fresh(n)||changed(n)).map(n=>({t:n.title,g:'laws',s:[n.region,'Laws',changed(n)?n.change:''],m:changed(n)?mark(n):''}))];
+  const l=[...C.news.filter(n=>fresh(n)&&hit(n)).sort((a,b)=>day(b.date)-day(a.date)).map(n=>({t:n.title,g:homeTab(n),s:[matNames(n),n.review?'Review article':TABS[homeTab(n)],daysOld(n)>14&&!n.review?day(n.date).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'}):''],m:''})),...lawList().filter(n=>fresh(n)||changed(n)).map(n=>({t:n.title,g:'laws',s:[n.region,'Laws',changed(n)?n.change:''],m:changed(n)?mark(n):''}))];
   const cut=innerWidth>860?10:6,show=allNew||l.length<=cut+1?l:l.slice(0,cut);
   $('fresh').innerHTML=C.updated===C.first?'':`<div class="evh"><h2>New this week</h2><span class="small">Update of ${esc(day(C.updated).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'}))}</span></div>`+
     (l.length?`<div class="heads fresh">${show.map(x=>`<p>${x.m}<button type="button" data-go="${x.g}" data-title="${esc(x.t)}">${esc(x.t)}</button><span class="small">${x.s.filter(Boolean).map(esc).join('. ')}</span></p>`).join('')}</div>${show.length<l.length?`<button type="button" class="restb" id="moreNew">Show all ${l.length}</button>`:''}`:'<p class="quiet">Nothing new for this choice.</p>')}
