@@ -116,6 +116,7 @@ article .small{margin:0 0 4px}article .small b{color:var(--ink)}article .src{mar
 .watch{margin:0;padding-inline-start:18px}.watch li{margin-bottom:6px;font-size:15.5px}
 .heads button,.mcard button{all:unset;cursor:pointer;color:var(--blue);font-weight:600;text-decoration:underline;text-underline-offset:3px}.heads button:hover,.mcard button:hover{color:var(--gold)}
 .heads button:focus-visible,.mcard button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.fresh{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px;margin-top:10px}.fresh .small{display:block;margin-top:2px}#fresh{margin-bottom:38px;padding-bottom:26px;border-bottom:1px solid var(--line)}#fresh:empty{display:none}#moreNew{margin-block:14px 0}
 .heads p{padding-block:9px;border-top:1px solid var(--line);font-size:15.5px}
 .mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:0 32px;margin-top:14px}
 .mcard{padding-block:14px;border-top:1px solid var(--line)}.mcard button{font-size:18px}.mcard p{font-size:15px;margin-top:3px}
@@ -150,6 +151,7 @@ footer p{max-width:80ch}
  .now2{grid-template-columns:minmax(0,1fr)}.rec{grid-template-columns:minmax(0,1fr)}.rec.th{display:none}.rt{display:block;font-size:14px;color:var(--soft)}
  .list{grid-template-columns:minmax(0,1fr)}#copy{display:none}
  .tabs{flex:1;justify-content:space-between;gap:0;margin-inline:-6px}.tabs button,.tabs button:first-child{font-size:clamp(11.5px,3.25vw,15px);padding:4px 2px 0;margin:0}.tabs span{display:block;min-width:0;text-align:center;margin:0;font-size:13px;line-height:1.1}
+ .fresh{grid-template-columns:minmax(0,1fr)}
  summary{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}summary .mid{grid-column:1/-1;grid-row:2}.urow{grid-template-columns:minmax(0,1fr)}
  .facts{grid-template-columns:minmax(0,1fr)}
  .evm{grid-template-columns:minmax(0,1fr);gap:9px}.evm>div{display:grid;grid-template-columns:140px minmax(0,1fr);column-gap:8px}.evm b{grid-row:1/3;line-height:1.5;font-size:14.5px}.evm{min-height:162px;grid-auto-rows:48px;align-content:start}.evm a{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px}.wide{display:none}.top{grid-template-columns:minmax(0,1fr);gap:2px}.side{display:contents}.upd{order:-1;margin-bottom:0}.next{font-size:14px}.next>span{justify-content:flex-start}
@@ -177,6 +179,7 @@ footer p{max-width:80ch}
 <main>
 <section id="p-overview" role="tabpanel" aria-labelledby="t-overview"><div class="wrap">
   <div class="evs" id="evs"></div>
+  <div id="fresh"></div>
   <div id="ov"></div>
   <h2 class="sub" id="srcTitle"></h2>
   <p class="lead" style="margin-top:8px">Each bar shows the largest producers, coloured by region. What is measured differs and is stated under each bar. Open a row for processing countries, supply limits and data quality.</p>
@@ -323,9 +326,17 @@ function head(){
   $('recTitle').textContent=ms.length||us.length?`Recycling: ${low(t)}`:'Recycling';
   $('srcTitle').textContent=ms.length===1?`Where ${low(short(ms[0]))} ${/s$|^MMCF$/.test(short(ms[0]))?'come':'comes'} from`:ms.length>1?`Where ${ms.length>3?'these materials':and(ms.map(m=>low(short(m))))} come from`:us.length?`Where the materials for ${and(us.map(low))} come from`:'Where the materials come from';
 }
-const fresh=n=>n.added===C.updated&&C.updated!==C.first;
+const fresh=n=>n.added===C.updated&&C.updated!==C.first,changed=n=>!fresh(n)&&n.changed===C.updated&&C.updated!==C.first;
+const mark=n=>fresh(n)?'<span class="new">New</span> ':changed(n)?'<span class="new">Law change</span> ':'';
+/* what the latest update brought, on top of the Overview: news and laws for the chosen materials and categories */
+let allNew=false;
+function latest(){
+  const l=[...C.news.filter(n=>fresh(n)&&hit(n)).sort((a,b)=>day(b.date)-day(a.date)).map(n=>({t:n.title,g:homeTab(n),s:[matNames(n),n.review?'Review article':TABS[homeTab(n)]],m:''})),...lawList().filter(n=>fresh(n)||changed(n)).map(n=>({t:n.title,g:'laws',s:[n.region,'Laws',changed(n)?n.change:''],m:changed(n)?mark(n):''}))];
+  const cut=innerWidth>860?10:6,show=allNew||l.length<=cut+1?l:l.slice(0,cut);
+  $('fresh').innerHTML=C.updated===C.first?'':`<div class="evh"><h2>New this week</h2><span class="small">Update of ${esc(day(C.updated).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'}))}</span></div>`+
+    (l.length?`<div class="heads fresh">${show.map(x=>`<p>${x.m}<button type="button" data-go="${x.g}" data-title="${esc(x.t)}">${esc(x.t)}</button><span class="small">${x.s.filter(Boolean).map(esc).join('. ')}</span></p>`).join('')}</div>${show.length<l.length?`<button type="button" class="restb" id="moreNew">Show all ${l.length}</button>`:''}`:'<p class="quiet">Nothing new for this choice.</p>')}
 const card=n=>`<article>
-      <div class="small">${fresh(n)?'<span class="new">New</span> ':''}${n.stage?`<span class="stage">${STAGE[n.stage]}</span> `:''}${n.review?`<span class="stage">${n.access==='free'?'Free to read':'Paid'}</span> `:''}<b>${esc(matNames(n))}</b>. ${esc(n.kind)}, ${esc(n.dateText||fmt(n.date))}${n.region?', '+esc(n.region):''}</div>
+      <div class="small">${mark(n)}${n.stage?`<span class="stage">${STAGE[n.stage]}</span> `:''}${n.review?`<span class="stage">${n.access==='free'?'Free to read':'Paid'}</span> `:''}<b>${esc(matNames(n))}</b>. ${esc(n.kind)}, ${esc(n.dateText||fmt(n.date))}${n.region?', '+esc(n.region):''}</div>
       <h3>${esc(n.title)}</h3><p>${esc(n.what)}</p>${n.concl?`<p><b>Main conclusion:</b> ${esc(n.concl)}</p>`:''}<p class="why"><b>Why it matters:</b> ${esc(n.why)}</p>
       ${n.open?`<p><b>Still open:</b> ${esc(n.open)}</p>`:''}
       <div class="small" style="margin-top:8px">${n.review?'Written from the published summary. ':''}${n.next==='Monitor'?'':`Next step: ${esc(low(n.next))}. `}${esc(useText(n.uses))}</div>${links(n.src)}</article>`;
@@ -383,11 +394,12 @@ function overview(){
       <h3 style="margin-top:24px">Latest news</h3><div class="heads">${news.map(n=>headline(n)).join('')||'<p>Nothing recent.</p>'}</div></div></div>`;
   }else $('ov').innerHTML=`<h2>Where the materials stand</h2>${list.length?'<p class="gi"><b>General information.</b> Prices come from the source and date shown and are not quotes. Changes in percent are in the original currency.</p>':''}<div class="mgrid">${list.map(o=>`<div class="mcard"><button type="button" data-mat="${o.mat}">${esc(short(M[o.mat]))}</button><p><b>${esc(o.status)}</b></p>${pair(o).map(([a,b,c,d,x])=>`<p>${esc(a)}: ${esc(b)}. <span class="${dir(c)}">${esc(c)}</span> <span class="small">(${esc(d+(x.note?'. '+x.note:''))})</span></p>`).join('')}</div>`).join('')}</div>`+companies();
 }
-$('ov').addEventListener('click',e=>{
+const go=e=>{if(e.target.id==='moreNew'){allNew=true;latest();return}
   const b=e.target.closest('button');if(!b)return;
   if(b.dataset.mat){v.mat.clear();v.mat.add(b.dataset.mat);draw();scrollTo({top:0,behavior:'instant'})}
-  else{kind='all';step='all';side='all';news();tab(b.dataset.go);const h=[...document.querySelectorAll('#'+b.dataset.go+' h3')].find(x=>x.textContent===b.dataset.title);if(h){const d=h.closest('details');if(d){d.open=true;showRest(d)}h.scrollIntoView({block:'center'})}}
-});
+  else{kind='all';step='all';side='all';news();if(b.dataset.go==='laws'){regions.clear();laws()}tab(b.dataset.go);const h=[...document.querySelectorAll('#'+b.dataset.go+' h3')].find(x=>x.textContent===b.dataset.title);if(h){const d=h.closest('details');if(d){d.open=true;showRest(d)}h.scrollIntoView({block:'center'})}}
+};
+$('ov').addEventListener('click',go);$('fresh').addEventListener('click',go);
 const REGION={China:'cn'};for(const [k,l] of Object.entries({as:'India,Pakistan,Bangladesh,Uzbekistan,Türkiye,North Korea,Rest of Asia,Vietnam, Indonesia, Thailand'.split(/,(?! )/),eu:['Western Europe','Europe','EU','France','Netherlands'],na:['USA','North America'],sa:['Brazil','Argentina'],oc:['Australia','New Zealand']}))for(const c of l)REGION[c]=k;
 const SHORTER={'New Zealand':'NZ','North America':'N. Am.','Vietnam, Indonesia, Thailand':'SE Asia'};
 const pct=([,p,t])=>t||Math.round(p)+'%';   /* a share can have its own text, such as 60–65% */
@@ -432,9 +444,9 @@ function laws(){
     const n=l.date&&!l.dateText?Math.round((day(l.date)-now)/864e5):null;
     const soon=n!==null&&n>=0&&n<=90?`<span class="small soon">${n===0?'today':n===1?'tomorrow':`in ${n} days`}</span>`:'';
     const status=l.status==='Adopted'&&l.dateLabel==='Applies from'&&day(l.date)<=now?'In force':l.status;
-    return `<details class="law"><summary><div class="when"><span class="small">${esc(l.dateLabel)}</span><b>${esc(l.dateText||fmt(l.date))}</b>${soon}</div>
+    return `<details class="law"><summary><div class="when"><span class="small">${mark(l)}${esc(l.dateLabel)}</span><b>${esc(l.dateText||fmt(l.date))}</b>${soon}</div>
       <div><h3>${esc(l.title)}</h3><p class="small">${esc(l.region)}. ${esc(status)}</p></div><p>${esc(l.why)}</p></summary>
-      <div class="body"><p>${esc(l.what)}</p><p class="small" style="margin-top:7px">${esc(l.materials.join(', '))}. ${esc(useText(l.uses))}. ${l.check==='official'?'Checked against the official source':'From a secondary source'}.</p>${links(l.src)}</div></details>`}).join('')||none('No laws or standards match this choice of region.');
+      <div class="body">${changed(l)?`<p><b>What changed:</b> ${esc(l.change)}</p>`:''}<p>${esc(l.what)}</p><p class="small" style="margin-top:7px">${esc(l.materials.join(', '))}. ${esc(useText(l.uses))}. ${l.check==='official'?'Checked against the official source':'From a secondary source'}.</p>${links(l.src)}</div></details>`}).join('')||none('No laws or standards match this choice of region.');
 }
 /* fairs: a slim strip with the next three at the top of the overview, all of them with details on request */
 function events(){
@@ -455,7 +467,7 @@ function tab(t,focus){
   const top=document.querySelector('header').offsetHeight;if(scrollY>top)scrollTo({top,behavior:'instant'});
   save();
 }
-function draw(){head();overview();news();recycled();sourcing();usedFor();laws();events();tab(v.tab)}
+function draw(){head();latest();overview();news();recycled();sourcing();usedFor();laws();events();tab(v.tab)}
 const flip=(set,x)=>{if(x==='all')set.clear();else if(set.has(x))set.delete(x);else set.add(x)};
 document.querySelector('.ways').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;flip(v[k],b.dataset.v);
